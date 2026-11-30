@@ -54,40 +54,42 @@
         }
     }
 
-    // IMÁGENES
-    .image-frame {
-        padding: 0.8rem;
-        border: 1px solid $primary;
-        background-color: $white;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
-
-        .image-placeholder {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 350px;
-            padding: 2rem;
-            background: linear-gradient(135deg,
-                    $primary-light,
-                    $secondary-light );
-            color: $gray-dark;
-            font-family: $subtitle-font-family;
-            font-size: 1.1rem;
-            font-style: italic;
-        }
-    }
-
-    .image-frame-main {
-        transform: rotate(1deg);
-    }
-
-    .image-frame-result {
-        transform: rotate(-1deg);
-
-        .image-placeholder {
-            min-height: 420px;
-        }
-    }
+           // IMÁGENES
+           .image-frame {
+               position: relative;
+               width: 100%;
+               max-width: 350px;
+               margin: 0 auto;
+               padding: 0.75rem;
+               border: 1px solid rgba($secondary-dark, 0.45);
+               background-color: $white;
+               box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    
+               &::before {
+                   content: '';
+                   position: absolute;
+                   inset: 0.35rem;
+                   border: 1px solid rgba($primary-light, 0.8);
+                   pointer-events: none;
+                   z-index: 1;
+               }
+    
+               img {
+                   display: block;
+                   width: 100%;
+                   height: auto;
+                   aspect-ratio: 3 / 4;
+                   object-fit: cover;
+               }
+           }
+    
+           .image-frame-main {
+               transform: rotate(1deg);
+           }
+    
+           .image-frame-result {
+               transform: rotate(-1deg);
+           }
 
     // PROCESO
     .painting-process {
@@ -157,12 +159,15 @@
         }
     }
 
-         // BLOQUE 4: Marco
-         .painting-frame {
-             background-color: $primary-light;
-             padding: 5rem 2rem;
-    
-         }
+                 // BLOQUE 4: MARCO
+                 .painting-frame {
+                     background-color: $primary-light;
+                     padding: 5rem 2rem;
+        
+                     .frame-image {
+                         padding: 1.5rem 2rem;
+                     }
+                 }
 
     // FRASE FINAL
     .painting-quote {
@@ -218,17 +223,6 @@
             }
         }
 
-        .image-frame {
-            .image-placeholder {
-                min-height: 260px;
-            }
-        }
-
-        .image-frame-result {
-            .image-placeholder {
-                min-height: 300px;
-            }
-        }
 
         .painting-process {
             margin-top: 2rem;
@@ -265,4 +259,27 @@
             }
         }
     }
+
+        // ANIMACIÓN DE IMÁGENES EN TABLET Y MÓVIL
+        @media (max-width: 991.98px) {
+    
+            .image-reveal {
+                opacity: 0;
+                transform: translateX(-5rem);
+                transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+            }
+    
+            .image-reveal.is-visible {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+    
+        @media (prefers-reduced-motion: reduce) {
+            .image-reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
 }

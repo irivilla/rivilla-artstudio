@@ -64,6 +64,15 @@ export const REVIEWS: Review[] =
     "image":"",
     "avatarLetter":"M",
     "avatarColor":"#0f8cdf"
+  },
+  {
+    "author":"Fatima VR",
+    "rating":5,
+    "comment":"Contratar a Inés para el Live Art de nuestra boda fue todo un acierto. Estamos encantados tanto nosotros como nuestros invitados. Fue una experiencia preciosa y muy especial, y tener un recuerdo tan único y personalizado de un día tan importante para nosotros es algo que valoramos muchísimo.",
+    "commentEn": "Hiring Inés for the Live Art at our wedding was a great decision. We are thrilled, as are our guests. It was a beautiful and very special experience, and having such a unique and personalized memento of such an important day for us is something we value greatly.",
+    "image":"",
+    "avatarLetter":"F",
+    "avatarColor":"#1d4138"
   }
 
 ]
