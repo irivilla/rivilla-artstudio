@@ -1,56 +1,128 @@
 <div class="wrapper">
     <div class="container-fluid p-0 m-0">
-        <nav class="navbar  navbar-expand-lg header-navbar" [class.scrolled]="scrolled" [class.home-header]="isHome">
+        <nav class="navbar navbar-expand-lg header-navbar" [class.scrolled]="scrolled" [class.home-header]="isHome">
+
             <div class="container-fluid">
-                <a class="nav-link " href="#">
-                    <img src="../../../assets/img/logo/logo1.webp" alt="">
+
+                <!-- Logo principal -->
+                <a class="nav-link" [routerLink]="'/'" aria-label="Inicio">
+                    <img src="../../../assets/img/logo/logo1.webp" alt="Rivilla Art Studio">
                 </a>
-                <button #navbarToggler class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
-                    aria-label="Toggle navigation">
+
+                <!-- Botón hamburguesa: tablet y móvil -->
+                <button class="navbar-toggler" type="button" aria-controls="navbarNav" [attr.aria-expanded]="menuOpen"
+                    aria-label="Abrir menú" (click)="toggleMenu()">
+
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
-                <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Menú de navegación -->
+                <div class="navbar-collapse" id="navbarNav" [class.menu-open]="menuOpen">
+
+                    <!-- Cabecera del menú móvil -->
+                    <div class="mobile-menu-header">
+                        <div class="mobile-menu-logo"></div>
+
+                        <button class="mobile-menu-close" type="button" aria-label="Cerrar menú" (click)="closeMenu()">
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+
                     <div class="links">
                         <ul class="navbar-nav">
-                            <li class="nav-item">
-                                <a class="nav-link menu-a" [routerLink]="'/live-art'" routerLinkActive="active-link"
-                                    [routerLinkActiveOptions]="{ exact: false }" (click)="closeMenu()">
-                                    {{ 'MENU.LIVE-ART' | translate }}
-                                </a>
+
+                            <!-- LIVE ART -->
+                            <li class="nav-item live-art-item">
+
+                                <div class="nav-link-row">
+                                    <a class="nav-link menu-a" [routerLink]="'/live-art'" routerLinkActive="active-link"
+                                        [routerLinkActiveOptions]="{ exact: false }" (click)="closeMenu()">
+                                        {{ 'MENU.LIVE-ART' | translate }}
+                                    </a>
+
+                                    <button class="submenu-toggle" type="button"
+                                        aria-label="Desplegar opciones de Live Art" [attr.aria-expanded]="liveArtOpen"
+                                        (click)="toggleLiveArt()">
+                                        <span></span>
+                                    </button>
+                                </div>
+
+                                <!-- Submenú -->
+                                <ul class="submenu" [class.submenu-open]="liveArtOpen">
+
+                                    <li>
+                                        <a [routerLink]="'/live-art/ilustracion'" routerLinkActive="active-link"
+                                            (click)="closeMenu()">
+                                            {{ 'PAGES.LIVE-ART.ILLUSTRATIONS.TITLE' | translate }}
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a [routerLink]="'/live-art/cuadro'" routerLinkActive="active-link"
+                                            (click)="closeMenu()">
+                                            {{ 'PAGES.LIVE-ART.PAINTING.TITLE' | translate }}
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a [routerLink]="'/live-art/silhouettes'" routerLinkActive="active-link"
+                                            (click)="closeMenu()">
+                                            {{ 'PAGES.LIVE-ART.SILHOUETTES.TITLE' | translate }}
+                                        </a>
+                                    </li>
+
+                                </ul>
                             </li>
+
+                            <!-- INVITACIONES -->
                             <li class="nav-item">
-                                <a class="nav-link  menu-a" [routerLink]="'/invitaciones'"
-                                    routerLinkActive="active-link" [routerLinkActiveOptions]="{ exact: false }"
-                                    (click)="closeMenu()">
+                                <a class="nav-link menu-a" [routerLink]="'/invitaciones'" routerLinkActive="active-link"
+                                    [routerLinkActiveOptions]="{ exact: false }" (click)="closeMenu()">
                                     {{ 'MENU.INVITATIONS' | translate }}
                                 </a>
                             </li>
+
+                            <!-- PAPELERÍA -->
                             <li class="nav-item">
                                 <a class="nav-link menu-a" [routerLink]="'/papeleria'" routerLinkActive="active-link"
                                     [routerLinkActiveOptions]="{ exact: false }" (click)="closeMenu()">
                                     {{ 'MENU.CRAFTS' | translate }}
                                 </a>
                             </li>
-                            <li class="nav-item">
 
+                            <!-- ENCARGOS -->
+                            <li class="nav-item">
                                 <a class="nav-link menu-a" [routerLink]="'/encargos'" routerLinkActive="active-link"
                                     [routerLinkActiveOptions]="{ exact: false }" (click)="closeMenu()">
                                     {{ 'MENU.COMMISSIONS' | translate }}
                                 </a>
                             </li>
+
+                            <!-- EVENTOS -->
                             <li class="nav-item">
-                                <a class="nav-link  menu-a" [routerLink]="'/contact'" routerLinkActive="active-link"
+                                <a class="nav-link menu-a" [routerLink]="'/eventos'" routerLinkActive="active-link"
+                                    [routerLinkActiveOptions]="{ exact: false }" (click)="closeMenu()">
+                                    {{ 'MENU.EVENTS' | translate }}
+                                </a>
+                            </li>
+
+                            <!-- CONTACTO -->
+                            <li class="nav-item">
+                                <a class="nav-link menu-a" [routerLink]="'/contact'" routerLinkActive="active-link"
                                     [routerLinkActiveOptions]="{ exact: false }" (click)="closeMenu()">
                                     {{ 'MENU.CONTACT' | translate }}
                                 </a>
                             </li>
+
                         </ul>
                     </div>
                 </div>
             </div>
         </nav>
 
+        <!-- Fondo oscuro detrás del menú -->
+        <button *ngIf="menuOpen" class="menu-backdrop" type="button" aria-label="Cerrar menú" (click)="closeMenu()">
+        </button>
     </div>
 </div>

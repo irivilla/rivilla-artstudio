@@ -1,12 +1,10 @@
 <div class="wrapper">
     <main class="container">
         <div class="row title-error">
-
-
             <section class="under-construction" aria-labelledby="under-construction-title">
 
-                <a class="nav-link logo" href="#">
-                    <img src="../../../assets/img/logo/logo1.webp" alt="">
+                <a class="nav-link logo" routerLink="/" aria-label="Volver a Rivilla Art Studio">
+                    <img src="../../../assets/img/logo/logo1.webp" alt="Rivilla Art Studio">
                 </a>
 
                 <h1 id="under-construction-title">
@@ -16,15 +14,14 @@
                 <p>
                     {{ 'PAGES.ERROR.P1' | translate }}
                 </p>
+
                 <p>{{ 'PAGES.ERROR.P2' | translate }}</p>
 
                 <app-button type="primary" buttonType="button" [text]="'BUTTON.CONTACT' | translate"
                     (click)="navigateToContact()">
                 </app-button>
 
-
             </section>
         </div>
     </main>
-
 </div>

@@ -9,11 +9,12 @@ import { Accordion } from "../../shared/components/accordion/accordion";
 import {LanguageService} from '../../shared/services/languageService/language-service';
 import { CardBudget } from '../../shared/components/card-budget/card-budget';
 import { Conocenos } from '../comun/conocenos/conocenos';
+import { HomeHero } from '../../shared/components/home-hero/home-hero';
 
 
 @Component({
   selector: 'app-home',
-  imports: [CommonModule, TranslateModule, Carrousel, CardPhoto, Reviews, Accordion, CardBudget, Conocenos],
+  imports: [CommonModule, TranslateModule, Carrousel, CardPhoto, Reviews, Accordion, CardBudget, Conocenos, HomeHero],
   templateUrl: './home.html',
   styleUrl: './home.scss'
 })

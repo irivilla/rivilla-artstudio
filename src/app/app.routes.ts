@@ -11,6 +11,7 @@ import { Papel } from './pages/invitaciones/papel/papel';
 import { Papeleria } from './pages/papeleria/papeleria';
 import { Contacto } from './pages/comun/contacto/contacto';
 import { Error} from './pages/comun/error/error';
+import { Events } from './pages/events/events';
 
 export const routes: Routes = [
 
@@ -48,6 +49,7 @@ export const routes: Routes = [
     }, */
     /* { path: 'encargos', component: Encargos }, */
     { path: 'encargos', component: Error },
+    /* { path: 'eventos', component: Events }, */
     { path: 'about', component: Conocenos },
     { path: 'contact', component: Contacto },
     { path: 'politica-cookies', component: PoliticaCookies },

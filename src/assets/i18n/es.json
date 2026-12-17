@@ -10,7 +10,8 @@
     "CRAFTS": "PAPELERÍA",
     "COMMISSIONS": "ENCARGOS",
     "ABOUT": "CONÓCENOS",
-    "CONTACT": "CONTACTO"
+    "CONTACT": "CONTACTO",
+    "EVENTS": "EVENTOS"
 
 },"LISTADO-BLOQUES": {
     "LIVE-ART": "Live-Art",
@@ -46,7 +47,12 @@
         "SLOGAN2":"Deja que el arte en vivo eleve tus celebraciones",
         "SERVICES-TITLE":"SERVICIOS DESTACADOS",
         "QUESTIONS":"PREGUNTAS FRECUENTES",
-        "REVIEWS":"RESEÑAS"
+        "REVIEWS":"RESEÑAS",
+        "HERO":{
+            "EYEBROW":"RIVILLA art studio",
+            "TITLE":"ARTE EN VIVO",
+            "DESCRIPTION":"Ilustraciones personalizadas y papelería para bodas y eventos privados en Castilla-La Mancha y Madrid"
+        }
     },
     "LIVE-ART" :{
         "TITLE":"LIVE ART",
@@ -234,6 +240,14 @@
         "Q3": "¿Qué fotografías o información debo enviar?",
         "A3": "Puedes enviarme las fotografías por correo electrónico, WhatsApp, WeTransfer u otro medio acordado. Es recomendable que las imágenes tengan buena calidad y permitan ver bien los detalles importantes. Si tienes alguna preferencia sobre la composición o el resultado, puedes comentármela al solicitar el presupuesto."
       },
+      "RETURNS": {
+        "TITLE": "Cambios y devoluciones",
+        "Q1": "¿Puedo devolver un encargo personalizado?",
+        "A1": "Dado que los encargos personalizados se realizan según las especificaciones del cliente, no se aceptan devoluciones ni cambios una vez que el trabajo ha comenzado. Por eso es importante revisar todos los detalles antes de confirmar el encargo.",
+        "A1.1": "Se enviarán previamente ejemplos previos, fotomontajes o bocetos para que el cliente pueda aprobar el diseño antes de iniciar la ilustración final. Esto asegura llegar al resultado deseado.",
+        "Q2": "¿Qué ocurre si el resultado no es el esperado?",
+        "A2": "Antes de la entrega final, se enviarán imágenes del trabajo en progreso para que el cliente pueda revisar y aprobar el resultado. Si hay algún detalle que no cumpla con lo acordado, se podrán realizar ajustes dentro de lo razonable antes de finalizar la ilustración, siempre que la técnica lo permita. Para cambios significativos o revisiones extensas, se acordará un presupuesto adicional."
+      },
 
       "MATERIALS": {
         "TITLE": "Materiales y compromiso con el medio ambiente",
@@ -359,6 +373,7 @@
         "CLOSE": "CERRAR",
         "SUBMIT": "ENVIAR",
         "CLEAR": "LIMPIAR",
-        "CONTACT": "CONTACTO"
+        "CONTACT": "CONTACTO",
+        "REQUEST-INFO": "SOLICITA INFORMACIÓN"
     }
 }

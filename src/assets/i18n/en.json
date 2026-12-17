@@ -10,7 +10,8 @@
     "CRAFTS": "CRAFTS",
     "COMMISSIONS": "COMMISSIONS",
     "ABOUT": "ABOUT US",
-    "CONTACT": "CONTACT US"
+    "CONTACT": "CONTACT US",
+    "EVENTS": "EVENTS"
 
 },"LISTADO-BLOQUES": {
     "LIVE-ART": "Live-Art",
@@ -46,7 +47,12 @@
         "SLOGAN2":"Let live art elevate your celebrations",
         "SERVICES-TITLE":"FEATURED SERVICES",
         "QUESTIONS":"FREQUENT QUESTIONS",
-        "REVIEWS":"REVIEWS"
+        "REVIEWS":"REVIEWS",
+         "HERO":{
+            "EYEBROW":"RIVILLA art studio",
+            "TITLE":"LIVE ART",
+            "DESCRIPTION":"Live illustration, bespoke artwork for weddings and private events in Castilla-La Mancha and Madrid"
+        }
     },
     "LIVE-ART" :{
         "TITLE":"LIVE-ART",
@@ -233,6 +239,14 @@
             "Q3": "What photographs or information should I provide?",
             "A3": "You can send me your photographs by email, WhatsApp, WeTransfer or another agreed method. Ideally, the images should be good quality and show the important details clearly. If you have any preferences regarding the composition or final result, feel free to let me know when requesting your quote."
         },
+      "RETURNS": {
+        "TITLE": "Changes and Returns",
+        "Q1": "Can I return a custom order?",
+        "A1": "Since custom orders are created according to the client's specifications, returns and changes are not accepted once the work has started. That's why it's important to review all details before confirming the order.",
+        "A1.1": "Previous examples, photomontages or sketches will be sent so the client can approve the design before starting the final illustration. This ensures reaching the desired result.",
+        "Q2": "What happens if the result is not as expected?",
+        "A2": "Before the final delivery, progress images will be sent so the client can review and approve the result. If there is any detail that does not meet the agreed upon, adjustments can be made within reasonable limits before finalising the illustration, provided the technique allows it. For significant changes or extensive revisions, a additional budget will be agreed upon."
+      },
 
         "MATERIALS": {
             "TITLE": "Materials and Environmental Commitment",
@@ -359,7 +373,8 @@
         "CLOSE": "CLOSE",
         "SUBMIT": "SUBMIT",
         "CLEAR": "CLEAR",
-        "CONTACT": "CONTACT"
+        "CONTACT": "CONTACT",
+        "REQUEST-INFO": "REQUEST INFO"
     }
 
 }

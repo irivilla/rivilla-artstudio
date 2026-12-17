@@ -1,0 +1,351 @@
+@import '../../../../styles/colors.scss';
+@import '../../../../styles/fonts.scss';
+
+:host {
+    display: block;
+    width: 100%;
+}
+
+.home-hero {
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    height: 82vh;
+    height: 82svh;
+    min-height: 620px;
+    max-height: 900px;
+    overflow: hidden;
+    background-color: $gray-dark;
+    color: #fff;
+}
+
+// Fotografías
+.hero-slides,
+.hero-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-slide {
+    opacity: 0;
+    visibility: hidden;
+    transition:
+        opacity 1s ease,
+        visibility 1s ease;
+
+    &.active {
+        opacity: 1;
+        visibility: visible;
+        z-index: 1;
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        transform: scale(1);
+        transition: transform 7s linear;
+    }
+
+    &.active img {
+        transform: scale(1.045);
+    }
+}
+
+// Degradado para legibilidad
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+
+    background:
+        linear-gradient(90deg,
+            rgba(0, 0, 0, 0.48) 0%,
+            rgba(0, 0, 0, 0.24) 42%,
+            transparent 75%),
+        linear-gradient(0deg,
+            rgba(0, 0, 0, 0.48) 0%,
+            transparent 55%);
+}
+
+// Texto de portada
+.hero-content {
+    position: absolute;
+    z-index: 3;
+    left: clamp(3rem, 8vw, 8rem);
+    bottom: clamp(5rem, 11vh, 8rem);
+    width: min(580px, 48%);
+    color: #fff;
+    text-align: left;
+
+    .hero-eyebrow {
+        display: block;
+        margin-bottom: 1.2rem;
+        font-family: $base-font-family;
+        font-size: .85rem;
+        letter-spacing: .2em;
+        text-transform: uppercase;
+        font-weight: 500;
+        color: $primary-dark;
+    }
+
+    h1 {
+        max-width: 100%;
+        margin: 0 0 1.1rem;
+        font-family: $title-font-family;
+        font-size: clamp(4rem, 6vw, 6rem);
+        line-height: 1;
+        font-weight: 400;
+        color: #fff;
+    }
+
+    p {
+        max-width: 400px;
+        margin: 0 0 2rem;
+        font-family: $base-font-family;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, .94);
+    }
+}
+
+// Botón
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.2rem;
+
+    padding: 0.9rem 1.4rem;
+
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    background: transparent;
+
+    text-decoration: none;
+    font-size: 0.9rem;
+
+    transition:
+        color 0.3s ease,
+        background-color 0.3s ease,
+        border-color 0.3s ease;
+
+    span {
+        font-size: 1.1rem;
+        transition: transform 0.3s ease;
+    }
+
+    &:hover {
+        color: $gray-dark;
+        background-color: #fff;
+        border-color: #fff;
+
+        span {
+            transform: translate(3px, -3px);
+        }
+    }
+}
+
+// Controles
+.hero-controls {
+    position: absolute;
+    z-index: 4;
+
+    right: clamp(2rem, 5vw, 5rem);
+    bottom: 3rem;
+
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.hero-arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 38px;
+    height: 38px;
+
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 50%;
+
+    background: transparent;
+    color: #fff;
+
+    font-size: 1.2rem;
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+
+    &:hover {
+        background-color: #fff;
+        color: $gray-dark;
+    }
+}
+
+.hero-indicators {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+
+    button {
+        width: 7px;
+        height: 7px;
+
+        padding: 0;
+        border: none;
+        border-radius: 50%;
+
+        background: rgba(255, 255, 255, 0.5);
+        cursor: pointer;
+
+        transition:
+            width 0.3s ease,
+            background-color 0.3s ease;
+
+        &.active {
+            width: 24px;
+            border-radius: 5px;
+            background: #fff;
+        }
+    }
+}
+
+
+// ==========================================
+// TABLET
+// ==========================================
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+
+    .home-hero {
+        height: 75vh;
+        height: 75svh;
+        min-height: 560px;
+    }
+
+    .hero-content {
+        left: 6%;
+        bottom: 6.5rem;
+        width: 75%;
+
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+        }
+
+        p {
+            max-width: 440px;
+        }
+    }
+
+    .hero-controls {
+        right: 6%;
+        bottom: 2rem;
+    }
+
+    .hero-overlay {
+        background:
+            linear-gradient(0deg,
+                rgba(0, 0, 0, 0.65) 0%,
+                rgba(0, 0, 0, 0.12) 80%);
+    }
+}
+
+
+// ==========================================
+// MÓVIL
+// ==========================================
+
+@media (max-width: 575.98px) {
+
+    .home-hero {
+        height: 76vh;
+        height: 76svh;
+        min-height: 530px;
+        max-height: 720px;
+    }
+
+    .hero-slide img {
+        // Ajustaremos la posición según el contenido
+        // de cada fotografía.
+        object-position: center center;
+    }
+
+    .hero-overlay {
+        background:
+            linear-gradient(0deg,
+                rgba(0, 0, 0, 0.78) 0%,
+                rgba(0, 0, 0, 0.42) 48%,
+                rgba(0, 0, 0, 0.05) 100%);
+    }
+
+    .hero-content {
+        left: 7%;
+        right: 7%;
+        bottom: 6.5rem;
+
+        width: auto;
+
+        .hero-eyebrow {
+            margin-bottom: 0.8rem;
+            font-size: 0.68rem;
+            letter-spacing: 0.17em;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 9vw, 3.2rem);
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 1.3rem;
+        }
+    }
+
+    .hero-button {
+        padding: 0.8rem 1rem;
+        font-size: 0.85rem;
+    }
+
+    .hero-controls {
+        left: 7%;
+        right: 7%;
+        bottom: 1.8rem;
+
+        justify-content: space-between;
+        gap: 0.8rem;
+    }
+
+    .hero-arrow {
+        width: 34px;
+        height: 34px;
+    }
+}
+
+
+// Reducir animaciones si el usuario lo solicita
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-slide,
+    .hero-slide img,
+    .hero-button,
+    .hero-arrow,
+    .hero-indicators button {
+        transition: none !important;
+    }
+
+    .hero-slide.active img {
+        transform: none;
+    }
+}

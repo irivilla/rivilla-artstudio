@@ -1,0 +1,63 @@
+<section class="home-hero" aria-label="Rivilla Art Studio">
+
+    <!-- Fotografías del carrusel -->
+    <div class="hero-slides">
+
+        <div class="hero-slide" *ngFor="let slide of slides; let i = index" [class.active]="i === currentSlide"
+            [attr.aria-hidden]="i !== currentSlide">
+
+            <img [src]="slide.image" [alt]="slide.alt" [style.object-position]="slide.position"
+                [attr.fetchpriority]="i === 0 ? 'high' : 'auto'" [attr.loading]="i === 0 ? 'eager' : 'lazy'">
+
+        </div>
+
+    </div>
+
+    <!-- Degradado para facilitar la lectura -->
+    <div class="hero-overlay"></div>
+
+    <!-- Texto de portada -->
+    <div class="hero-content">
+
+        <span class="hero-eyebrow">
+            {{ 'PAGES.HOME.HERO.EYEBROW' | translate }}
+        </span>
+
+        <h1>
+            {{ 'PAGES.HOME.HERO.TITLE' | translate }}
+        </h1>
+
+        <p>
+            {{ 'PAGES.HOME.HERO.DESCRIPTION' | translate }}
+        </p>
+
+        <a class="hero-button" routerLink="/contact">
+            {{ 'BUTTON.REQUEST-INFO' | translate }}
+            <span aria-hidden="true">↗</span>
+        </a>
+
+    </div>
+
+    <!-- Controles del carrusel -->
+    <div class="hero-controls">
+
+        <button type="button" class="hero-arrow" aria-label="Fotografía anterior" (click)="previousSlide()">
+            ←
+        </button>
+
+        <div class="hero-indicators">
+
+            <button *ngFor="let slide of slides; let i = index" type="button" [class.active]="i === currentSlide"
+                [attr.aria-label]="'Ver fotografía ' + (i + 1)" [attr.aria-current]="i === currentSlide ? 'true' : null"
+                (click)="goToSlide(i)">
+            </button>
+
+        </div>
+
+        <button type="button" class="hero-arrow" aria-label="Fotografía siguiente" (click)="nextSlide()">
+            →
+        </button>
+
+    </div>
+
+</section>

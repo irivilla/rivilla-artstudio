@@ -8,7 +8,7 @@ import {LanguageService} from '../../shared/services/languageService/language-se
 import { Breadcrumb } from '../../shared/components/breadcrumb/breadcrumb';
 @Component({
   selector: 'app-live-art',
-  imports: [CommonModule, TranslateModule, CardService, Button,Breadcrumb ],
+  imports: [CommonModule, TranslateModule, CardService, Breadcrumb ],
   templateUrl: './live-art.html',
   styleUrl: './live-art.scss'
 })
