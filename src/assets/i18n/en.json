@@ -356,6 +356,7 @@
          "ERRORS":{
             "REQUIRED": "This field is required",
             "INVALID-EMAIL": "Invalid email address",
+            "INVALID-PHONE": "Invalid phone number",
             "INVALID-GUESTS": "Number of guests must be at least 1",
             "INVALID-COPIES": "Number of copies must be at least 15",
             "INVALID-DATE": "A date is required"

@@ -357,6 +357,7 @@
         "ERRORS":{
             "REQUIRED": "Este campo es obligatorio",
             "INVALID-EMAIL": "Correo electrónico inválido",
+            "INVALID-PHONE": "Número de teléfono inválido",
             "INVALID-GUESTS": "El número de invitados debe ser al menos 1",
             "INVALID-COPIES": "El número de copias debe ser al menos 15",
             "INVALID-DATE": "Se necesita una fecha"
