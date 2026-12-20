@@ -36,6 +36,7 @@ import { ToastService } from '../../services/toastService/toast-service';
 
 import { SweetAlertIcon } from 'sweetalert2';
 import { Router } from '@angular/router';
+import { TranslateService } from '@ngx-translate/core';
 
 
 @Component({
@@ -77,7 +78,8 @@ export class FormPresupuestoTest implements OnInit {
         private languageService: LanguageService,
         private presupuestoService: PresupuestoService,
         private toastService: ToastService,
-        private router: Router
+        private router: Router,
+        private translate: TranslateService
     ) {
 
         this.formulario = this.fb.group({
@@ -244,50 +246,44 @@ export class FormPresupuestoTest implements OnInit {
 
     }
 
+// =====================================================
+// ENVÍO DEL FORMULARIO
+// =====================================================
 
-    // =====================================================
-    // ENVÍO DEL FORMULARIO
-    // =====================================================
+onSubmit(): void {
 
-    onSubmit(): void {
+    this.isSubmitted = true;
 
-        this.isSubmitted = true;
+    if (this.formulario.invalid) {
+        this.formulario.markAllAsTouched();
+        return;
+    }
 
-        if (this.formulario.invalid) {
+    const servicio = this.formulario.value.servicio;
 
-            this.isValid = false;
-            this.formulario.markAllAsTouched();
+    this.translate.get(servicio.nombre).subscribe(nombreTraducido => {
 
-            console.error('Formulario inválido');
-
-            return;
-        }
-
-        this.isValid = true;
-
-        // Los campos desactivados NO se incluyen en .value
-        const datosFormulario = this.formulario.value;
-
-        console.log('Formulario válido:', datosFormulario);
+        const datosFormulario = {
+            ...this.formulario.value,
+            servicio: {
+                ...servicio,
+                nombre: nombreTraducido
+            }
+        };
 
         this.presupuestoService.enviar(datosFormulario)
             .pipe(takeUntilDestroyed(this.destroyRef))
             .subscribe({
-
                 next: (respuesta) => {
-
-                    console.log('Respuesta API:', respuesta);
-
                     this.mostrarAlerta(
                         'success',
                         'TOASTS.SUCCESS',
                         'TOASTS.SUCCESS.SUBTITLE'
                     );
 
+                    this.clear();
                 },
-
                 error: (error) => {
-
                     console.error(error);
 
                     this.mostrarAlerta(
@@ -295,13 +291,11 @@ export class FormPresupuestoTest implements OnInit {
                         'TOASTS.ERROR',
                         'TOASTS.ERROR.SUBTITLE'
                     );
-
                 }
-
             });
 
-    }
-
+    });
+}
 
     // =====================================================
     // LIMPIEZA
