@@ -1,235 +1,380 @@
 
 import { CommonModule } from '@angular/common';
-import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
-import { FormBuilder, FormsModule, FormGroup,  ReactiveFormsModule, Validators } from '@angular/forms';
-import {Button} from '../button/button';
-import { SERVICIOS } from '../../data/servicios.data';
-import { Servicio } from '../../models/servicio.model';
+import {
+    Component,
+    DestroyRef,
+    Inject,
+    Input,
+    OnInit,
+    PLATFORM_ID,
+    inject
+} from '@angular/core';
+
+import {
+    FormBuilder,
+    FormGroup,
+    FormsModule,
+    ReactiveFormsModule,
+    Validators,
+    ValidatorFn
+} from '@angular/forms';
+
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { isPlatformBrowser } from '@angular/common';
+
+import { Button } from '../button/button';
 import { Select } from 'primeng/select';
 import { DatePickerModule } from 'primeng/datepicker';
+import { TranslateModule } from '@ngx-translate/core';
+
+import { SERVICIOS } from '../../data/servicios.data';
+import { Servicio } from '../../models/servicio.model';
+
 import { LanguageService } from '../../services/languageService/language-service';
-import {TranslateModule} from '@ngx-translate/core';
 import { PresupuestoService } from '../../services/presupuestoService/presupuesto-service';
 import { ToastService } from '../../services/toastService/toast-service';
+
 import { SweetAlertIcon } from 'sweetalert2';
-import {Router} from '@angular/router';
+import { Router } from '@angular/router';
+import { TranslateService } from '@ngx-translate/core';
 
 
 @Component({
-  selector: 'app-form-presupuesto',
-  imports: [CommonModule, ReactiveFormsModule, Button, Select, DatePickerModule, FormsModule, TranslateModule],
-  templateUrl: './form-presupuesto.html',
-  styleUrl: './form-presupuesto.scss'
+    selector: 'app-form-presupuesto',
+    imports: [
+        CommonModule,
+        ReactiveFormsModule,
+        Button,
+        Select,
+        DatePickerModule,
+        FormsModule,
+        TranslateModule
+    ],
+    templateUrl: './form-presupuesto.html',
+    styleUrl: './form-presupuesto.scss'
 })
-export class FormPresupuesto implements OnInit{
+export class FormPresupuesto implements OnInit {
 
-  formulario: FormGroup;
-  // Get today's date in dd/mm/aaaa format for default value of the date input
-  today = new Date();
+    private destroyRef = inject(DestroyRef);
 
-  //cuando se pasa el ID d un servicio seleccionado desde el componente padre, se asigna a esta propiedad
-  @Input() servicioId?: number;
-  servicios: Servicio[] = SERVICIOS;
+    @Input() servicioId?: number;
 
-  mostrarNumeroInvitados: boolean = false;
-  mostrarNumeroCopias: boolean = false;
-  requireLugar: boolean = false;
-  isValid: boolean = true;
-  isSubmitted: boolean = false;
+    servicios: Servicio[] = SERVICIOS;
 
-  constructor(private fb: FormBuilder, private languageService: LanguageService, private presupuestoService: PresupuestoService, private toastService: ToastService, private router: Router ) {
-    this.formulario = this.fb.group({
-      nombre: ['', Validators.required],
-      email: ['', [Validators.required, Validators.email]],
-      telefono: ['', [Validators.required, Validators.pattern('^[0-9]+$')]],
-      servicio: [null, Validators.required],
-      fecha: [this.today, Validators.required],
-      lugar: ['', Validators.required],
-      mensaje: [''],
-      numeroInvitados: ['100', [Validators.pattern('^[0-9]+$'), Validators.min(1), Validators.required]], // Default value set to 100
-      numeroCopias: ['15', [Validators.pattern('^[0-9]+$'), Validators.min(15), Validators.required]] // Default value set to 1
-    });
-  }
+    formulario: FormGroup;
 
-  ngOnInit(): void {
+    today = new Date();
 
-    // Si el componente padre indica un servicio por defecto
-    if (this.servicioId) {
+    // Visibilidad de los campos dinámicos
+    mostrarNumeroInvitados = false;
+    mostrarNumeroCopias = false;
+    requireLugar = false;
 
-      const servicio = this.servicios.find(s => s.id === this.servicioId);
+    isValid = true;
+    isSubmitted = false;
 
-      if (servicio) {
+    constructor(
+        private fb: FormBuilder,
+        private languageService: LanguageService,
+        private presupuestoService: PresupuestoService,
+        private toastService: ToastService,
+        private router: Router,
+        private translate: TranslateService
+    ) {
 
-        // Seleccionamos el servicio en el formulario
-        this.formulario.patchValue({
-          servicio
+        this.formulario = this.fb.group({
+
+            // Campos comunes
+            nombre: ['', Validators.required],
+
+            email: ['', [
+                Validators.required,
+                Validators.email
+            ]],
+
+            telefono: ['', [
+                Validators.required,
+                Validators.pattern(/^[0-9]+$/)
+            ]],
+
+            servicio: [null, Validators.required],
+
+            fecha: [this.today, Validators.required],
+
+            mensaje: [''],
+
+            // Campos dinámicos: inicialmente desactivados
+            lugar: [{
+                value: '',
+                disabled: true
+            }],
+
+            numeroInvitados: [{
+                value: '100',
+                disabled: true
+            }],
+
+            numeroCopias: [{
+                value: '15',
+                disabled: true
+            }]
+
         });
+    }
 
-        // Configuramos el formulario según el servicio
-        this.actualizarFormulario(servicio);
 
-      }
+    ngOnInit(): void {
+
+        // Escuchamos los cambios de servicio
+        this.formulario.get('servicio')?.valueChanges
+            .pipe(takeUntilDestroyed(this.destroyRef))
+            .subscribe((servicio: Servicio | null) => {
+
+                this.actualizarFormulario(servicio);
+
+            });
+
+
+        // Servicio inicial recibido desde el componente padre
+        if (this.servicioId !== undefined) {
+
+            const servicioInicial = this.servicios.find(
+                servicio => servicio.id === this.servicioId
+            );
+
+            if (servicioInicial) {
+
+                this.formulario.patchValue({
+                    servicio: servicioInicial
+                });
+
+            }
+
+        }
 
     }
 
-    // Escuchamos los cambios del selector de servicios
-    this.formulario.get('servicio')?.valueChanges.subscribe((servicio: Servicio) => {
 
-      if (servicio) {
-        this.actualizarFormulario(servicio);
-      }
+    // =====================================================
+    // CONFIGURACIÓN DE CAMPOS DINÁMICOS
+    // =====================================================
 
-    });
+    private actualizarFormulario(servicio: Servicio | null): void {
 
-  }
+        // Determinamos qué campos necesita el servicio
+        this.mostrarNumeroInvitados = !!servicio?.requiereNumeroInvitados;
+        this.mostrarNumeroCopias = !!servicio?.requiereNumeroCopias;
+        this.requireLugar = !!servicio?.requiereLugar;
 
 
+        // Configuramos cada campo
+        this.configurarCampo(
+            'numeroInvitados',
+            this.mostrarNumeroInvitados,
+            '100',
+            [
+                Validators.required,
+                Validators.pattern(/^[0-9]+$/),
+                Validators.min(1)
+            ]
+        );
 
-  onSubmit(): void {
+        this.configurarCampo(
+            'numeroCopias',
+            this.mostrarNumeroCopias,
+            '15',
+            [
+                Validators.required,
+                Validators.pattern(/^[0-9]+$/),
+                Validators.min(15)
+            ]
+        );
+
+        this.configurarCampo(
+            'lugar',
+            this.requireLugar,
+            '',
+            [
+                Validators.required
+            ]
+        );
+
+    }
+
+
+    /**
+     * Activa o desactiva un campo dinámico
+     * y configura sus validadores según el servicio.
+     */
+    private configurarCampo(
+        nombre: string,
+        activo: boolean,
+        valorInicial: string,
+        validadores: ValidatorFn[]
+    ): void {
+
+        const control = this.formulario.get(nombre);
+
+        if (!control) return;
+
+        if (activo) {
+
+            // Activamos el campo
+            control.enable({ emitEvent: false });
+
+            // Asignamos sus validadores
+            control.setValidators(validadores);
+
+            // Recuperamos el valor inicial si está vacío
+            if (control.value === null || control.value === '') {
+                control.setValue(valorInicial, { emitEvent: false });
+            }
+
+        } else {
+
+            // Limpiamos validadores y contenido
+            control.clearValidators();
+
+            control.reset(valorInicial, { emitEvent: false });
+
+            // Desactivamos el campo
+            control.disable({ emitEvent: false });
+
+        }
+
+        control.updateValueAndValidity({ emitEvent: false });
+
+    }
+
+// =====================================================
+// ENVÍO DEL FORMULARIO
+// =====================================================
+
+onSubmit(): void {
+
     this.isSubmitted = true;
 
-  if (this.formulario.invalid) {
-    // controlar errores 
-    this.isValid = false;
-    this.formulario.markAllAsTouched();
-    console.error('Formulario inválido', this.formulario.errors);
-    return;
-  }else{
-    this.isValid = true;
-    console.log('Formulario válido', this.formulario.value);
-    this.presupuestoService.enviar(this.formulario.value).subscribe({
+    if (this.formulario.invalid) {
+        this.formulario.markAllAsTouched();
+        return;
+    }
 
-      next: (respuesta) => {
-        console.log('Respuesta API:', respuesta);
+    const servicio = this.formulario.value.servicio;
 
-         this.mostrarAlerta(
-          'success',
-          'TOASTS.SUCCESS',
-          'TOASTS.SUCCESS.SUBTITLE'
+    this.translate.get(servicio.nombre).subscribe(nombreTraducido => {
+
+      //cambiamos el formato de la fecha a dd/mm/yyyy para que sea más legible en el correo
+      const fechaOriginal = this.formulario.value.fecha;
+
+      const fechaFormateada = fechaOriginal
+    ? new Date(fechaOriginal).toLocaleDateString('es-ES', {
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric',
+        timeZone: 'Europe/Madrid'
+    })
+    : '';
+        
+    //ponemos el nombre del servicio traducido a espanol
+      const datosFormulario = {
+            ...this.formulario.value,
+            fecha: fechaFormateada,
+            servicio: {
+                ...servicio,
+                nombre: nombreTraducido
+            }
+        };
+
+        this.presupuestoService.enviar(datosFormulario)
+            .pipe(takeUntilDestroyed(this.destroyRef))
+            .subscribe({
+                next: (respuesta) => {
+                    this.mostrarAlerta(
+                        'success',
+                        'TOASTS.SUCCESS',
+                        'TOASTS.SUCCESS.SUBTITLE'
+                    );
+
+                    this.clear();
+                },
+                error: (error) => {
+                    console.error(error);
+
+                    this.mostrarAlerta(
+                        'error',
+                        'TOASTS.ERROR',
+                        'TOASTS.ERROR.SUBTITLE'
+                    );
+                }
+            });
+
+    });
+}
+
+    // =====================================================
+    // LIMPIEZA
+    // =====================================================
+
+    public clear(): void {
+
+        this.formulario.reset({
+
+            nombre: '',
+            email: '',
+            telefono: '',
+            servicio: null,
+            fecha: this.today,
+            lugar: '',
+            mensaje: '',
+            numeroInvitados: '100',
+            numeroCopias: '15'
+
+        });
+
+        // Dejamos todos los campos dinámicos desactivados
+        this.actualizarFormulario(null);
+
+        this.formulario.markAsPristine();
+        this.formulario.markAsUntouched();
+
+        this.isValid = true;
+        this.isSubmitted = false;
+
+    }
+
+
+    // =====================================================
+    // UTILIDADES
+    // =====================================================
+
+    get selectedLang(): string {
+        return this.languageService.getCurrentLanguage();
+    }
+
+    get form() {
+        return this.formulario.controls;
+    }
+
+
+    private mostrarAlerta(
+        icon: SweetAlertIcon,
+        mensaje: string,
+        text: string
+    ): void {
+
+        this.toastService.showAlertWithSubtitle(
+            'center',
+            icon,
+            mensaje,
+            text,
+            4000
         );
-      },
 
-      error: (error) => {
-        console.error(error);
-          this.mostrarAlerta(
-            'error',
-            'TOASTS.ERROR',
-            'TOASTS.ERROR.SUBTITLE'
-          );
-      }
-
-    });
-  }
-
-}
-
-  get selectedLang(): string {
-    return this.languageService.getCurrentLanguage();
-  }
-    get necesitaInvitados(): boolean {
-    return this.servicioId === 1;
-  }
-
-  //cuando se selecciona un servicio
- private actualizarFormulario(servicio: Servicio): void {
-
-  const invitados = this.formulario.get('numeroInvitados');
-  const copias = this.formulario.get('numeroCopias');
-  const lugar = this.formulario.get('lugar');
-
-  // Reiniciamos el estado del formulario dinámico
-  this.mostrarNumeroInvitados = false;
-  this.mostrarNumeroCopias = false;
-  this.requireLugar = true;
-
-  invitados?.clearValidators();
-  copias?.clearValidators();
-  lugar?.clearValidators();
-
-  // Configuración para servicios que requieren número de invitados
-  if (servicio.requiereNumeroInvitados) {
-
-    this.mostrarNumeroInvitados = true;
-
-    invitados?.setValidators([
-      Validators.required,
-      Validators.min(1)
-    ]);
-
-  }
-
-  // Configuración para servicios que requieren número de copias
-  if (servicio.requiereNumeroCopias) {
-    //no necesita lugar de evento, para que no de error de validacion
-
-    this.mostrarNumeroCopias = true;
-    copias?.setValidators([
-      Validators.required,
-      Validators.min(15)
-    ]);
-  }
-
-  if (servicio.requiereLugar) {
-    this.requireLugar = true;
-    lugar?.setValidators([
-      Validators.required
-    ]);
-  }else{
-    this.requireLugar = false;
-    this.formulario.get('lugar')?.setValue('-'); //no es necesario
-  }
+    }
 
 
+    navigate(): void {
+        this.router.navigate(['/politica-privacidad']);
+    }
 
-
-  invitados?.updateValueAndValidity();
-
-}
-
-  public clear(): void {
-    //     Reset the form to its initial state, including the default value for numeroInvitados and pristine state for the form controls  
-
-
-    this.formulario.reset({
-      nombre: '',
-      email: '',
-      telefono: '',
-      servicio: null,
-      fecha: this.today,
-      lugar: '',
-      mensaje: '',
-      numeroInvitados: '100', // Reset to default value
-      numeroCopias: '15' // Reset to default value
-    });
-
-      this.formulario.markAsPristine();
-      this.formulario.markAsUntouched();
-      
-
-  this.isSubmitted = false;
-   this.mostrarNumeroInvitados = false;
-  this.mostrarNumeroCopias= false;
-  this.requireLugar = false;
-  }
-
-
-  //para validar errores en html
-  get form() {
-  return this.formulario.controls;
-}
-
-private mostrarAlerta(icon: SweetAlertIcon, mensaje: string, text: string): void {
-  this.toastService.showAlertWithSubtitle(
-    'center',
-    icon,
-    mensaje,
-    text,
-    4000
-  );
-}
-
-navigate(): void {
- this.router.navigate(['/politica-privacidad']);
-
-}
 }
