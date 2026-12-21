@@ -79,15 +79,15 @@
     "ALT":"Live illustration by Rivilla Art Studio, image {{count}}"
 },"PLANS": {
   "EYEBROW": "OPTIONS",
-  "TITLE": "A keepsake tailored to your wedding",
+  "TITLE": "A keepsake tailored to your guests",
   "INTRO": "We illustrate around 10 people per hour live. Choose the time according to how many guests you'd like portrayed.",
   "COL_TIME": "Live",
   "COL_GUESTS": "We illustrate",
   "HOURS": "{{count}} hours",
   "GUESTS": "{{count}} guests",
-  "BEFORE_TITLE": "Before the wedding",
+  "BEFORE_TITLE": "Before the event",
   "BEFORE_TEXT": "Illustrated place cards: each guest finds their seat with their own portrait.",
-  "AFTER_TITLE": "After the wedding",
+  "AFTER_TITLE": "After the event",
   "AFTER_TEXT": "Would you like no one to miss out? We extend the service with any remaining illustrations.",
   "NOTE": "Travel included up to 30 km from Puertollano. Your date is booked with a 20% deposit."
 },

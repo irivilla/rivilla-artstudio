@@ -80,15 +80,15 @@
 },
             "PLANS": {
   "EYEBROW": "MODALIDADES",
-  "TITLE": "Un detalle a la medida de vuestra boda",
+  "TITLE": "Un detalle a la medida de vuestros invitados",
   "INTRO": "Ilustramos en directo a unas 10 personas por hora. Elegid el tiempo según los invitados que queráis retratar.",
   "COL_TIME": "En directo",
   "COL_GUESTS": "Ilustramos a",
   "HOURS": "{{count}} horas",
   "GUESTS": "{{count}} invitados",
-  "BEFORE_TITLE": "Antes de la boda",
+  "BEFORE_TITLE": "Antes del evento",
   "BEFORE_TEXT": "Marcasitios ilustrados: cada invitado encuentra su sitio con su propio retrato.",
-  "AFTER_TITLE": "Después de la boda",
+  "AFTER_TITLE": "Después del evento",
   "AFTER_TEXT": "¿Os gustaría que nadie se quede sin la suya? Ampliamos el servicio con las ilustraciones que falten.",
   "NOTE": "Desplazamiento incluido hasta 30 km de Puertollano. La fecha se reserva con un anticipo del 20 %."
 },
@@ -174,8 +174,7 @@
         "TITLE": "¿Cuánto tiempo necesitáis?",
         "INTRO": "Una orientación según el número de invitados.",
         "HOURS": "{{count}} horas",
-        "GUESTS": "unos {{count}} invitados",
-        "NOTE": "Desplazamiento incluido hasta 30 km de Puertollano. La fecha se reserva con un anticipo del 20 %."
+        "GUESTS": "unos {{count}} invitados"
     },
     "GALLERY":{ "TITLE": "Nuestras siluetas" },
     "BLOCK3":{
