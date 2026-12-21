@@ -60,6 +60,76 @@
 
             </div>
         </section>
+        <!-- GALERÍA -->
+        <section class="illustration-gallery">
+            <div class="section-heading">
+                <span class="section-eyebrow">{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.GALLERY.EYEBROW' | translate }}</span>
+                <h2>{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.GALLERY.TITLE' | translate }}</h2>
+            </div>
+
+            <ul class="gallery-list" tabindex="0"
+                [attr.aria-label]="'PAGES.LIVE-ART.ILLUSTRATIONS.GALLERY.TITLE' | translate">
+                @for (image of galleryImages; track image) {
+                <li>
+                    <img [src]="'assets/img/service/illustration/' + image" width="600" height="800" loading="lazy"
+                        [alt]="'PAGES.LIVE-ART.ILLUSTRATIONS.GALLERY.ALT' | translate: { count: $index + 1 }">
+                </li>
+                }
+            </ul>
+        </section>
+
+
+        <!-- MODALIDADES -->
+        <section class="illustration-plans">
+            <div class="section-heading">
+                <span class="section-eyebrow">{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.EYEBROW' | translate }}</span>
+                <h2>{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.TITLE' | translate }}</h2>
+                <p>{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.INTRO' | translate }}</p>
+            </div>
+
+            <div class="plans-card">
+                <table>
+                    <caption class="visually-hidden">{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.TITLE' | translate }}
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.COL_TIME' | translate }}</th>
+                            <th scope="col">{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.COL_GUESTS' | translate }}</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.HOURS' | translate: { count: 4 } }}
+                            </th>
+                            <td>{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.GUESTS' | translate: { count: 40 } }}</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.HOURS' | translate: { count: 5 } }}
+                            </th>
+                            <td>{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.GUESTS' | translate: { count: 50 } }}</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.HOURS' | translate: { count: 6 } }}
+                            </th>
+                            <td>{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.GUESTS' | translate: { count: 60 } }}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="row g-4 justify-content-center plans-extras">
+                <div class="col-md-6 col-lg-5 col-12">
+                    <h3>{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.BEFORE_TITLE' | translate }}</h3>
+                    <p>{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.BEFORE_TEXT' | translate }}</p>
+                </div>
+                <div class="col-md-6 col-lg-5 col-12">
+                    <h3>{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.AFTER_TITLE' | translate }}</h3>
+                    <p>{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.AFTER_TEXT' | translate }}</p>
+                </div>
+            </div>
+
+            <p class="plans-note">{{ 'PAGES.LIVE-ART.ILLUSTRATIONS.PLANS.NOTE' | translate }}</p>
+        </section>
 
         <!-- BLOQUE 2: TRES VALORES -->
         <section class="illustration-values">

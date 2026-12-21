@@ -69,10 +69,30 @@
                 "TEXT2" : "Cada ilustración se realiza con dedicación, cuidando los pequeños detalles para crear una pieza propia, llena de personalidad y con la que revivir un día especial."
             },
             "BLOCK2":{
-                "TITLE":"LE DAMOS EL VALOR AL DETALLE",
-                "SUBTITLE":"Mucho más que una ilustración",
-                "TEXT1":"Una experiencia artística pensada para sorprender, emocionar y conservar."
-            },
+    "TITLE":"ANTES DE RESERVAR",
+    "SUBTITLE":"Lo que conviene saber",
+    "TEXT1":"Cómo funciona, qué necesitamos en el lugar y cuánto tiempo reservar."
+},
+"GALLERY":{
+    "EYEBROW":"NUESTRO TRABAJO",
+    "TITLE":"Momentos pintados en directo",
+    "ALT":"Ilustración en directo de Rivilla Art Studio, imagen {{count}}"
+},
+            "PLANS": {
+  "EYEBROW": "MODALIDADES",
+  "TITLE": "Un detalle a la medida de vuestra boda",
+  "INTRO": "Ilustramos en directo a unas 10 personas por hora. Elegid el tiempo según los invitados que queráis retratar.",
+  "COL_TIME": "En directo",
+  "COL_GUESTS": "Ilustramos a",
+  "HOURS": "{{count}} horas",
+  "GUESTS": "{{count}} invitados",
+  "BEFORE_TITLE": "Antes de la boda",
+  "BEFORE_TEXT": "Marcasitios ilustrados: cada invitado encuentra su sitio con su propio retrato.",
+  "AFTER_TITLE": "Después de la boda",
+  "AFTER_TEXT": "¿Os gustaría que nadie se quede sin la suya? Ampliamos el servicio con las ilustraciones que falten.",
+  "NOTE": "Desplazamiento incluido hasta 30 km de Puertollano. La fecha se reserva con un anticipo del 20 %."
+},
+            
             "CARD1-TITLE":"¿Cómo funciona el live art?",
             "CARD1-TEXT":"Live art o arte en directo es un servicio por el cual se ilustran a los asistentes de un evento en el mismo momento. Se pueden utilizar distintas técnicas como la acuarela o la ilustración digital.",
             "CARD2-TITLE":"¿Qué necesitamos?",
@@ -80,17 +100,17 @@
             "CARD3-TITLE":"¿Cuánto tiempo se recomienda?",
              "CARD3-TEXT":"Las ilustraciones tienen un tamaño de 13 x 18cm y se dedica para cada una de ellas entre 6 y 10 minutos por persona. Por lo que dependiendo del número de asistentes se recomienda ajustar el tiempo total a ti.",
              "BLOCK3":{
-                "TITLE":"HECHO A MANO",
+                "TITLE":"HECHO A MANO Y PERSONALIZADO",
                 "SUBTITLE":"Un recuerdo que permanece",
                 "TEXT1":" Cada ilustración tiene su propia personalidad. El papel seleccionado y cortado a mano, colores de alta calidad y los pequeños detalles hacen que cada pieza sea especial y diferente.",
-                "TEXT2":"Porque los mejores recuerdos merecen algo más que una fotografía: una obra creada para conservarlos."
+                "TEXT2":"Si lo deseas, también es posible preparar el papel con vuestros nombres y la fecha del evento o algún otro detalle."
 
              },
              "BLOCK4":{
-                "TITLE":"LA ENTREGA Y PERSONALIZACIÓN",
+                "TITLE":"LA ENTREGA ",
                 "SUBTITLE":"Un recuerdo que permanece",
                 "TEXT1":"Las ilustraciones se entregan en una funda de plástico. De esta manera, cada invitado se lleva consigo, protegida para su conservación.",
-                "TEXT2":"Si lo deseas, también es posible preparar el papel con vuestros nombres y la fecha del evento o algún otro detalle."
+                "TEXT2":"Las ilustraciones que no se puedan entregar durante la celebración, se enviarán posteriormente por correo postal a la dirección que nos indiques, así nadie se quedará sin la suya."
              },
              "FRASE":"El arte no es algo que se pueda tomar y dejar. Es necessario para vivir"
         },

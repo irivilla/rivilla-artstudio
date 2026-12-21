@@ -25,6 +25,15 @@ export class Ilustracion implements AfterViewInit, OnDestroy {
 
   private observer?: IntersectionObserver;
 
+  readonly galleryImages = [
+  'gallery1.webp',
+  'gallery2.webp',
+  'gallery3.webp',
+  'gallery4.webp',
+  'gallery5.webp',
+  'gallery6.webp'
+];
+
   constructor(
     private languageService: LanguageService,
     private elementRef: ElementRef,
@@ -36,31 +45,23 @@ export class Ilustracion implements AfterViewInit, OnDestroy {
   }
 
   ngAfterViewInit(): void {
+  if (!isPlatformBrowser(this.platformId)) return;
 
-    if (!isPlatformBrowser(this.platformId)) return;
+  const images = this.elementRef.nativeElement.querySelectorAll('.image-reveal');
 
-    if (window.matchMedia('(max-width: 991.98px)').matches) {
+  this.observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        this.observer?.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.15
+  });
 
-      const images = this.elementRef.nativeElement.querySelectorAll('.image-reveal');
-
-      this.observer = new IntersectionObserver((entries) => {
-
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            this.observer?.unobserve(entry.target);
-          }
-        });
-
-      }, {
-        threshold: 0.15
-      });
-
-      images.forEach((image: Element) => {
-        this.observer?.observe(image);
-      });
-    }
-  }
+  images.forEach((image: Element) => this.observer?.observe(image));
+}
 
   ngOnDestroy(): void {
     this.observer?.disconnect();

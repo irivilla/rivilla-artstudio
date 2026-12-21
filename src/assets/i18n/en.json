@@ -68,11 +68,29 @@
                 "TEXT1":"Imagine your guests receiving a portrait made especially for them. During the celebration, we draw live and turn that moment into an experience they can take with them.",
                 "TEXT2" : "Each illustration is created with dedication, paying attention to the small details to create a unique piece, full of personality and with which to relive a special day."
             },
-            "BLOCK2":{
-                "TITLE":"WE GIVE VALUE TO THE DETAILS",
-                "SUBTITLE":"Much more than just an illustration",
-                "TEXT1":"An artistic experience designed to surprise, excite, and preserve."
-            },
+           "BLOCK2":{
+    "TITLE":"BEFORE YOU BOOK",
+    "SUBTITLE":"Good to know",
+    "TEXT1":"How it works, what we need at the venue and how much time to book."
+},
+"GALLERY":{
+    "EYEBROW":"OUR WORK",
+    "TITLE":"Moments painted live",
+    "ALT":"Live illustration by Rivilla Art Studio, image {{count}}"
+},"PLANS": {
+  "EYEBROW": "OPTIONS",
+  "TITLE": "A keepsake tailored to your wedding",
+  "INTRO": "We illustrate around 10 people per hour live. Choose the time according to how many guests you'd like portrayed.",
+  "COL_TIME": "Live",
+  "COL_GUESTS": "We illustrate",
+  "HOURS": "{{count}} hours",
+  "GUESTS": "{{count}} guests",
+  "BEFORE_TITLE": "Before the wedding",
+  "BEFORE_TEXT": "Illustrated place cards: each guest finds their seat with their own portrait.",
+  "AFTER_TITLE": "After the wedding",
+  "AFTER_TEXT": "Would you like no one to miss out? We extend the service with any remaining illustrations.",
+  "NOTE": "Travel included up to 30 km from Puertollano. Your date is booked with a 20% deposit."
+},
             "CARD1-TITLE":"How does live art work?",
             "CARD1-TEXT":"Live art or live painting is a service where we illustrate the attendees of an event at the same time. Different techniques can be used such as watercolor or digital illustration.",
             "CARD2-TITLE":"What do we need?",
@@ -83,14 +101,14 @@
                 "TITLE":"HANDMADE ILLUSTRATIONS",
                 "SUBTITLE":"An unforgettable memory",
                 "TEXT1":"Each illustration has its own personality. The selected and hand-cut paper, high-quality colors, and small details make each piece special and unique.",
-                "TEXT2":"Because the best memories deserve something more than a photograph: a work created to preserve them."
+                "TEXT2":"If you wish, it is also possible to prepare the paper with your names and the date of the event or any other detail."
 
              },
              "BLOCK4":{
                 "TITLE":"DELIVERY AND PERSONALIZATION",
                 "SUBTITLE":"A memory that lasts",
                 "TEXT1":"The illustrations are delivered in a plastic sleeve. In this way, each guest takes it with them, protected for its conservation.",
-                "TEXT2":"If you wish, it is also possible to prepare the paper with your names and the date of the event or any other detail."
+                "TEXT2":"The illustrations that cannot be delivered during the celebration will be sent later by postal mail to the address you provide, so no one will be left without theirs."
              },
              "FRASE":"The art is not something that can be taken and left. It is necessary for life"
         },
