@@ -24,7 +24,6 @@
         letter-spacing: 0.2rem;
     }
 
-    // INTRODUCCIÓN
     .silhouette-intro {
         padding: 3rem 1rem 4rem;
 
@@ -36,60 +35,51 @@
         }
     }
 
-    // PRESENTACIÓN DEL SERVICIO
     .silhouette-experience {
         padding: 3rem 2rem;
-
-        .silhouette-text {
-            padding: 2rem 3rem;
-            text-align: left;
-
-            h2 {
-                margin-bottom: 1.5rem;
-            }
-        }
-
-        .silhouette-image {
-            padding: 1.5rem 2rem;
-        }
     }
 
-        // MARCOS DE IMAGEN
-        .silhouette-frame {
-            position: relative;
+    .silhouette-gallery {
+        padding: 5rem 2rem;
+    }
+
+    .silhouette-text,
+    .gallery-text {
+        padding: 2rem 3rem;
+        text-align: left;
+    }
+
+    .silhouette-image,
+    .gallery-image {
+        padding: 1.5rem 2rem;
+    }
+
+    .silhouette-frame {
+        position: relative;
+        max-width: 350px;
+        margin: 0 auto;
+        padding: 0.75rem;
+        border: 1px solid rgba($secondary-dark, 0.45);
+        background-color: $white;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+        &::before {
+            content: '';
+            position: absolute;
+            inset: 0.35rem;
+            border: 1px solid rgba($primary-light, 0.8);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        img {
+            display: block;
             width: 100%;
-            max-width: 350px;
-            margin: 0 auto;
-            padding: 0.75rem;
-            border: 1px solid rgba($secondary-dark, 0.45);
-            background-color: $white;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
-    
-            &::before {
-                content: '';
-                position: absolute;
-                inset: 0.35rem;
-                border: 1px solid rgba($primary-light, 0.8);
-                pointer-events: none;
-                z-index: 1;
-            }
-    
-            img {
-                display: block;
-                width: 100%;
-                height: auto;
-                aspect-ratio: 3 / 4;
-                object-fit: cover;
-            }
+            height: auto;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
         }
-    
-        .silhouette-frame-main {
-            transform: rotate(1deg);
-        }
-    
-        .silhouette-frame-result {
-            transform: rotate(-1deg);
-        }
+    }
 
     .silhouette-frame-main {
         transform: rotate(1deg);
@@ -97,13 +87,8 @@
 
     .silhouette-frame-result {
         transform: rotate(-1deg);
-
-        .image-placeholder {
-            min-height: 420px;
-        }
     }
 
-    // PROCESO
     .silhouette-process {
         margin-top: 4rem;
         padding: 5rem 2rem;
@@ -112,10 +97,6 @@
         .section-heading {
             max-width: 700px;
             margin: 0 auto 3rem;
-
-            p {
-                color: $gray-dark;
-            }
         }
 
         .process-cards {
@@ -128,23 +109,11 @@
         }
 
         .process-card {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: flex-start;
             width: 100%;
-            min-height: 230px;
             padding: 2.5rem 2rem;
             background-color: $white;
             border: 1px solid rgba($primary-dark, 0.3);
             border-radius: 4px;
-
-            .process-number {
-                margin-bottom: 1.5rem;
-                color: $primary;
-                font-size: 0.85rem;
-                letter-spacing: 0.2rem;
-            }
 
             h3 {
                 margin-bottom: 1rem;
@@ -157,23 +126,77 @@
         }
     }
 
-    // GALERÍA DE RETRATOS
-    .silhouette-gallery {
-        padding: 5rem 2rem;
+    .silhouette-plans {
+        padding: 5rem 0.5rem 0;
 
-        .gallery-image {
+        .plans-card {
+            max-width: 480px;
+            margin: 1.5rem auto;
             padding: 1.5rem 2rem;
+            border: 1px solid rgba($secondary-dark, 0.45);
+            background-color: $white;
         }
 
-        .gallery-text {
-            padding: 2rem 3rem;
+        table {
+            width: 100%;
+        }
+
+        th,
+        td {
+            padding: 1rem 0;
+            border-bottom: 1px dotted rgba($secondary-dark, 0.5);
+            color: $primary-dark;
+            font-family: $subtitle-font-family;
+            font-size: 1.25rem;
+            font-weight: 400;
+        }
+
+        th {
             text-align: left;
         }
+
+        td {
+            text-align: right;
+        }
+
+        tr:last-child>* {
+            border-bottom: 0;
+        }
+
+                .plans-extras {
+                    margin-top: 2rem;
+        
+                    p {
+                        color: $gray-dark;
+                    }
+                }
+        
+                .plans-note {
+                    margin: 2rem 0 0;
+                    color: $secondary-dark;
+                    font-size: 0.95rem;
+                }
     }
 
-    // BLOQUE ESTÉTICO
+    /* GALERÍA: activar junto con el HTML
+    .silhouette-photos {
+        padding: 2rem 0 4rem;
+
+        ul {
+            display: flex;
+            gap: 1rem;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            padding: 0 0 1rem;
+            list-style: none;
+        }
+
+        li { flex: 0 0 min(78%, 300px); scroll-snap-align: center; }
+        img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+    }
+    */
+
     .silhouette-detail {
-        position: relative;
         margin: 1rem 0;
         padding: 4rem 2rem;
         background-color: $primary-light;
@@ -181,24 +204,18 @@
         .detail-content {
             max-width: 750px;
             margin: 0 auto;
-
-            p {
-                color: $gray-dark;
-            }
         }
     }
 
-        .img-deco {
-    
-            padding: 0;
-            margin: 2rem 0 0 0;
-            height: auto;
-            max-height: 60%;
-            min-height: 30%;
-    
-        }
+    .budget-section {
+        margin-top: 1rem;
+    }
 
-    // FRASE FINAL
+    .img-deco {
+        margin-top: 2rem;
+        height: auto;
+    }
+
     .silhouette-quote {
         padding: 4rem 2rem 5rem;
 
@@ -214,94 +231,65 @@
         span {
             color: $secondary-dark;
             font-size: 0.8rem;
-            letter-spacing: 0.15rem;
         }
     }
 
-    .budget-section {
-        margin-top: 1rem;
-    }
-
-    // MÓVIL Y TABLET
     @media (max-width: 767.98px) {
-
         .silhouette-intro {
             padding: 2rem 1rem 3rem;
         }
 
-        .silhouette-experience {
+        .silhouette-experience,
+        .silhouette-gallery {
             padding: 2rem 0.5rem;
+        }
 
-            .silhouette-text {
-                padding: 1.5rem;
-                text-align: center;
-            }
+        .silhouette-text,
+        .gallery-text {
+            padding: 1.5rem;
+            text-align: center;
+        }
 
-            .silhouette-image {
-                padding: 1rem;
-            }
+        .silhouette-image,
+        .gallery-image {
+            padding: 1rem;
         }
 
         .silhouette-process {
             margin-top: 2rem;
             padding: 3rem 0.5rem;
-
-            .process-column {
-                padding: 0.75rem;
-            }
-
-            .process-card {
-                min-height: auto;
-                padding: 2rem 1.5rem;
-            }
         }
 
-        .silhouette-gallery {
-            padding: 3rem 0.5rem;
-
-            .gallery-image {
-                padding: 1rem;
-            }
-
-            .gallery-text {
-                padding: 1.5rem;
-                text-align: center;
-            }
+        .silhouette-plans {
+            padding-top: 3rem;
         }
 
-        .silhouette-detail {
-            padding: 3rem 1.5rem;
-        }
-
+        .silhouette-detail,
         .silhouette-quote {
             padding: 3rem 1.5rem;
-
-            p {
-                font-size: 1.3rem;
-            }
         }
     }
 
-        // ANIMACIÓN DE IMÁGENES EN TABLET Y MÓVIL
-        @media (max-width: 991.98px) {
-    
-            .image-reveal {
-                opacity: 0;
-                transform: translateX(5rem);
-                transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-            }
-    
-            .image-reveal.is-visible {
-                opacity: 1;
-                transform: translateX(0);
-            }
+    @media (max-width: 991.98px) {
+        overflow-x: clip;
+
+        .image-reveal {
+            opacity: 0;
+            transform: translateX(40%);
+            transition: opacity 0.9s ease-out, transform 0.9s ease-out;
         }
-    
-        @media (prefers-reduced-motion: reduce) {
-            .image-reveal {
-                opacity: 1;
-                transform: none;
-                transition: none;
-            }
+
+        .image-reveal.is-visible {
+            opacity: 1;
+            transform: translateX(0);
         }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .image-reveal {
+            opacity: 1;
+            transform: none;
+            transition: none;
+        }
+    }
 }

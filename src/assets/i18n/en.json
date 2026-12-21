@@ -167,6 +167,14 @@
              "CARD2-TEXT":"To be able to work properly, we need a long table (if possible) with two chairs. It should be in a very bright place and if it's outdoors, the table should be in the shade.",
             "CARD3-TITLE":"How much time is recommended?",
              "CARD3-TEXT":"The silhouettes have a size of 10 x 15cm and we dedicate between 3 and 5 minutes per person. So depending on the number of attendees, it is recommended to adjust the total time accordingly.",
+             "PLANS":{
+        "TITLE": "How much time do you need?",
+        "INTRO": "A guideline based on the number of guests.",
+        "HOURS": "{{count}} hours",
+        "GUESTS": "around {{count}} guests",
+        "NOTE": "Travel included up to 30 km from Puertollano. The date is reserved with a 20% deposit."
+    },
+    "GALLERY":{ "TITLE": "Our Silhouettes" },
              "BLOCK3":{
                 "TITLE":"A PERSONAL DETAIL",
                 "SUBTITLE":"A memory that speaks of each guest",

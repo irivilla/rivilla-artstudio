@@ -57,7 +57,8 @@ export class Ilustracion implements AfterViewInit, OnDestroy {
       }
     });
   }, {
-    threshold: 0.15
+    threshold: 0.15,
+    rootMargin: '0px 0px -20% 0px'
   });
 
   images.forEach((image: Element) => this.observer?.observe(image));

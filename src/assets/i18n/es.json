@@ -100,7 +100,7 @@
             "CARD3-TITLE":"¿Cuánto tiempo se recomienda?",
              "CARD3-TEXT":"Las ilustraciones tienen un tamaño de 13 x 18cm y se dedica para cada una de ellas entre 6 y 10 minutos por persona. Por lo que dependiendo del número de asistentes se recomienda ajustar el tiempo total a ti.",
              "BLOCK3":{
-                "TITLE":"HECHO A MANO Y PERSONALIZADO",
+                "TITLE":"HECHO A MANO",
                 "SUBTITLE":"Un recuerdo que permanece",
                 "TEXT1":" Cada ilustración tiene su propia personalidad. El papel seleccionado y cortado a mano, colores de alta calidad y los pequeños detalles hacen que cada pieza sea especial y diferente.",
                 "TEXT2":"Si lo deseas, también es posible preparar el papel con vuestros nombres y la fecha del evento o algún otro detalle."
@@ -149,42 +149,49 @@
                 "FRASE":"«El objetivo del arte no es representar la apariencia externa de las cosas, sino su significado interior».",
                 "AUTOR":"-Aristóteles"
         },
-        "SILHOUETTES":{
-            "TITLE": "SILHOUETTES",
-            "SUBTITLE": "Siluetas en vivo a estilo victoriano para bodas y eventos",
-            "TITLE_PAGE": "SILUETAS VICTORIANAS",
-            "BLOCK1":{
-                "TITLE":"UN RETRATO CON HISTORIA",
-                "SUBTITLE":"La elegancia de un retrato victoriano",
-                "TEXT1":"Inspiradas en los tradicionales retratos franceses de perfil del siglo XVIII. Las siluetas victorianas tan populares en reuniones y fiestas, recuperan una forma de retratar llena de encanto y personalidad.",
-                "TEXT2" : "Durante la celebración, cada invitado se convierte en protagonista de una pequeña obra de arte: su propio perfil transformado en un recuerdo personalizado y atemporal."
-            },
-            "BLOCK2":{
-                "TITLE":"ARTE EN DIRECTO",
-                "SUBTITLE":"Un pequeño retrato con mucha historia",
-                "TEXT1":"Una experiencia diferente para sorprender a tus invitados y regalarles un recuerdo hecho especialmente para ellos."
-            },
-            "CARD1-TITLE":"El perfil",
-            "CARD1-TEXT":"Cada invitado posa brevemente para capturar los rasgos y la personalidad de su perfil. Para crear un ambiente más realista a como se hacían los perfiles en el s. XVIII Colocamos una tela para hacer la foto de referencia",
-            "CARD2-TITLE":"¿Qué necesitamos?",
-             "CARD2-TEXT":" Para poder trabajar adecuadamente, necesitamos una mesa alargada (si es posible) con dos sillas. Esta debe de estar en un lugar muy luminoso y si es al aire libre, la mesa debe de estar en sombra.",
-            "CARD3-TITLE":"¿Cuánto tiempo se recomienda?",
-             "CARD3-TEXT":"Las siluetas tienen un tamaño de 10 x 15cm y se dedica para cada una de ellas entre 3 y 5 minutos por persona. Por lo que dependiendo del número de asistentes se recomienda ajustar el tiempo total a ti.",
-             "BLOCK3":{
-                "TITLE":"UN DETALLE PERSONAL",
-                "SUBTITLE":"Un recuerdo que habla de cada invitado",
-                "TEXT1":"No hay dos perfiles iguales. Cada silueta recoge los rasgos de una persona y los transforma en un retrato sencillo, elegante y lleno de carácter.",
-                "TEXT2":"Una alternativa original a los detalles tradicionales de boda, perfecta para quienes buscan sorprender a sus invitados con una experiencia artística diferente a lo antes visto."
-             },
-             "BLOCK4":{
-                "TITLE":"CLÁSICO · DELICADO · PERSONALIZADO",
-                "SUBTITLE":"La belleza de lo atemporal",
-                "TEXT1":"Las siluetas victorianas tienen algo especial: su sencillez permite reconocer a una persona  a través de unos pocos trazos. Una pequeña pieza artística que conserva el encanto de otra época."
-             },
-                "FRASE":"«El arte no cambia nada, el arte te cambia a ti»",
-                    "AUTOR":"-David Lynch"
-
-        }
+       "SILHOUETTES":{
+    "TITLE": "SILUETAS",
+    "SUBTITLE": "Siluetas en vivo a estilo victoriano para bodas y eventos",
+    "TITLE_PAGE": "SILUETAS VICTORIANAS",
+    "BLOCK1":{
+        "TITLE": "UN RETRATO CON HISTORIA",
+        "SUBTITLE": "La elegancia de un retrato victoriano",
+        "TEXT1": "Inspiradas en los retratos de perfil del siglo XVIII, muy populares también en la época victoriana, recuperan una forma de retratar llena de encanto.",
+        "TEXT2": "Durante la celebración, cada invitado se convierte en protagonista de una pequeña obra de arte: su propio perfil transformado en un recuerdo personalizado y atemporal."
+    },
+    "BLOCK2":{
+        "TITLE": "ARTE EN DIRECTO",
+        "SUBTITLE": "Lo que conviene saber",
+        "TEXT1": "Una experiencia diferente para sorprender a tus invitados y regalarles un recuerdo hecho especialmente para ellos."
+    },
+    "CARD1-TITLE": "El perfil",
+    "CARD1-TEXT": "Cada invitado posa unos instantes para que captemos los rasgos de su perfil. Como en el siglo XVIII, colocamos una tela de fondo y hacemos una foto de referencia.",
+    "CARD2-TITLE": "El espacio",
+    "CARD2-TEXT": "Una mesa alargada (si es posible) y dos sillas, en un lugar muy luminoso. Al aire libre, la mesa debe estar a la sombra.",
+    "CARD3-TITLE": "El tiempo",
+    "CARD3-TEXT": "Las siluetas miden 10 x 15 cm y dedicamos de 3 a 5 minutos a cada invitado.",
+    "PLANS":{
+        "TITLE": "¿Cuánto tiempo necesitáis?",
+        "INTRO": "Una orientación según el número de invitados.",
+        "HOURS": "{{count}} horas",
+        "GUESTS": "unos {{count}} invitados",
+        "NOTE": "Desplazamiento incluido hasta 30 km de Puertollano. La fecha se reserva con un anticipo del 20 %."
+    },
+    "GALLERY":{ "TITLE": "Nuestras siluetas" },
+    "BLOCK3":{
+        "TITLE": "UN DETALLE PERSONAL",
+        "SUBTITLE": "Un recuerdo que habla de cada invitado",
+        "TEXT1": "No hay dos perfiles iguales. Cada silueta recoge los rasgos de una persona y los transforma en un retrato sencillo, elegante y lleno de carácter.",
+        "TEXT2": "Una alternativa original a los detalles tradicionales de boda, para sorprender a tus invitados con una experiencia artística diferente."
+    },
+    "BLOCK4":{
+        "TITLE": "CLÁSICO · DELICADO · PERSONALIZADO",
+        "SUBTITLE": "La belleza de lo atemporal",
+        "TEXT1": "Las siluetas victorianas tienen algo especial: su sencillez permite reconocer a una persona a través de unos pocos trazos. Una pequeña pieza artística que conserva el encanto de otra época."
+    },
+    "FRASE": "«El arte no cambia nada, el arte te cambia a ti»",
+    "AUTOR": "-David Lynch"
+}
     },
     "INVITATIONS":{
         "TITLE":"INVITACIONES",
