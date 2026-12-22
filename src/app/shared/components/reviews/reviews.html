@@ -1,3 +1,21 @@
+<div class="row mt-5">
+    <div class="col-12">
+        <h2 id="home-reviews-title">
+            {{ 'PAGES.HOME.REVIEWS' | translate }}
+        </h2>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12 mb-3" aria-label="Valoración de cinco estrellas">
+        <i class="fas fa-star" aria-hidden="true"></i>
+        <i class="fas fa-star" aria-hidden="true"></i>
+        <i class="fas fa-star" aria-hidden="true"></i>
+        <i class="fas fa-star" aria-hidden="true"></i>
+        <i class="fas fa-star" aria-hidden="true"></i>
+    </div>
+</div>
+
 <p-carousel [value]="reviews" [numVisible]="3" [numScroll]="1" [circular]="true" [responsiveOptions]="responsiveOptions"
     autoplayInterval="5000">
     <ng-template let-review pTemplate="item">

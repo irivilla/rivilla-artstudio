@@ -2,6 +2,15 @@
 @import '../../../../styles/fonts.scss';
 @import '../../../../styles/base/typography.scss';
 
+.fas {
+    color: $primary-light;
+}
+#home-reviews-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: $gray-dark;
+}
+
 .review-card {
 
     padding: 1.5rem;

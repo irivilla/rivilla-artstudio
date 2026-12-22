@@ -11,13 +11,14 @@ import { isPlatformBrowser, CommonModule } from '@angular/common';
 import { TranslateModule } from '@ngx-translate/core';
 
 import { LanguageService } from '../../../shared/services/languageService/language-service';
-import { CardService } from "../../../shared/components/card-service/card-service";
 import { Breadcrumb } from '../../../shared/components/breadcrumb/breadcrumb';
 import { CardBudget } from '../../../shared/components/card-budget/card-budget';
+import { Reviews } from '../../../shared/components/reviews/reviews';
+import { SERVICIO_ID } from '../../../shared/data/servicios.data';
 
 @Component({
   selector: 'app-ilustracion',
-  imports: [CommonModule, TranslateModule, CardService, Breadcrumb, CardBudget],
+  imports: [CommonModule, TranslateModule,  Breadcrumb, CardBudget, Reviews],
   templateUrl: './ilustracion.html',
   styleUrl: './ilustracion.scss'
 })
@@ -33,6 +34,8 @@ export class Ilustracion implements AfterViewInit, OnDestroy {
   'gallery5.webp',
   'gallery6.webp'
 ];
+//resenas 
+readonly servicioId = SERVICIO_ID.ILLUSTRATIONS;
 
   constructor(
     private languageService: LanguageService,

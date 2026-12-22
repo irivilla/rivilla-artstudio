@@ -1,9 +1,9 @@
-
-{"LANG":{
+{
+  "LANG": {
     "SPANISH": "ES",
     "ENGLISH": "ENG"
-},
-"MENU":{
+  },
+  "MENU": {
     "HOME": "HOME",
     "LIVE-ART": "LIVE-ART",
     "INVITATIONS": "INVITATIONS",
@@ -12,8 +12,8 @@
     "ABOUT": "ABOUT US",
     "CONTACT": "CONTACT US",
     "EVENTS": "EVENTS"
-
-},"LISTADO-BLOQUES": {
+  },
+  "LISTADO-BLOQUES": {
     "LIVE-ART": "Live-Art",
     "INVITATION": "Invitations",
     "CRAFTS": "Crafts",
@@ -23,9 +23,8 @@
     "QUESTIONS": "Frequent Questions",
     "COOKIES": "Cookies Policy",
     "POLICIES": "Privacy Policies"
-
-},
-"LISTADO-SERVICIOS": {
+  },
+  "LISTADO-SERVICIOS": {
     "TITLE": "List of services",
     "SUBTITLE": "Discover all the services we offer for weddings and events",
     "ILLUSTRATIONS": "Guest Illustrations",
@@ -36,235 +35,255 @@
     "SEATING-PLAN": "Seating Plan",
     "MENU": "Menu",
     "OTHER": "Other services"
-},
-"PAGES" : {
+  },
+  "PAGES": {
     "HEADER-INFO": {
-        "TELEPHONE": "+34 610828491"
+      "TELEPHONE": "+34 610828491"
     },
     "HOME": {
-        "TITLE": "Home",
-        "SLOGAN1":"Two years creating unforgettable memories with more than 40 weddings and events accompanied by a lot of live art",
-        "SLOGAN2":"Let live art elevate your celebrations",
-        "SERVICES-TITLE":"FEATURED SERVICES",
-        "QUESTIONS":"FREQUENT QUESTIONS",
-        "REVIEWS":"REVIEWS",
-         "HERO":{
-            "EYEBROW":"RIVILLA art studio",
-            "TITLE":"LIVE ART",
-            "DESCRIPTION":"Live illustration, bespoke artwork for weddings and private events in Castilla-La Mancha and Madrid"
-        }
+      "TITLE": "Home",
+      "SLOGAN1": "Two years creating unforgettable memories with more than 40 weddings and events accompanied by a lot of live art",
+      "SLOGAN2": "Let live art elevate your celebrations",
+      "SERVICES-TITLE": "FEATURED SERVICES",
+      "QUESTIONS": "FREQUENT QUESTIONS",
+      "REVIEWS": "REVIEWS",
+      "HERO": {
+        "EYEBROW": "RIVILLA art studio",
+        "TITLE": "LIVE ART",
+        "DESCRIPTION": "Live illustration, bespoke artwork for weddings and private events in Castilla-La Mancha and Madrid"
+      }
     },
-    "LIVE-ART" :{
-        "TITLE":"LIVE-ART",
-        "SUBTITLE": "Check out our live art options",
-        "ILLUSTRATIONS":{
-            "TITLE": "ILUSTRATIONS",
-            "TITLE_PAGE": "LIVE ILLUSTRATIONS",
-            "SUBTITLE": "Custom illustrations of your guests live for weddings and events",
-            "SUBTITLE_PAGE": "Custom illustrations handmade in watercolor of your guests",
-             "BLOCK1":{
-                "TITLE":"ENJOY A UNIQUE EXPERIENCE",
-                "SUBTITLE":"An original gift to surprise your guests",
-                "TEXT1":"Imagine your guests receiving a portrait made especially for them. During the celebration, we draw live and turn that moment into an experience they can take with them.",
-                "TEXT2" : "Each illustration is created with dedication, paying attention to the small details to create a unique piece, full of personality and with which to relive a special day."
-            },
-           "BLOCK2":{
-    "TITLE":"BEFORE YOU BOOK",
-    "SUBTITLE":"Good to know",
-    "TEXT1":"How it works, what we need at the venue and how much time to book."
-},
-"GALLERY":{
-    "EYEBROW":"OUR WORK",
-    "TITLE":"Moments painted live",
-    "ALT":"Live illustration by Rivilla Art Studio, image {{count}}"
-},"PLANS": {
-  "EYEBROW": "OPTIONS",
-  "TITLE": "A keepsake tailored to your guests",
-  "INTRO": "We illustrate around 10 people per hour live. Choose the time according to how many guests you'd like portrayed.",
-  "COL_TIME": "Live",
-  "COL_GUESTS": "We illustrate",
-  "HOURS": "{{count}} hours",
-  "GUESTS": "{{count}} guests",
-  "BEFORE_TITLE": "Before the event",
-  "BEFORE_TEXT": "Illustrated place cards: each guest finds their seat with their own portrait.",
-  "AFTER_TITLE": "After the event",
-  "AFTER_TEXT": "Would you like no one to miss out? We extend the service with any remaining illustrations.",
-  "NOTE": "Travel included up to 30 km from Puertollano. Your date is booked with a 20% deposit."
-},
-            "CARD1-TITLE":"How does live art work?",
-            "CARD1-TEXT":"Live art or live painting is a service where we illustrate the attendees of an event at the same time. Different techniques can be used such as watercolor or digital illustration.",
-            "CARD2-TITLE":"What do we need?",
-             "CARD2-TEXT":"To work properly, we need a long table (if possible) with two chairs. This should be in a very bright place and if it's outdoors, the table should be in the shade with an accessible power outlet.",
-            "CARD3-TITLE":"How much time is recommended?",
-             "CARD3-TEXT":"The illustrations have a size of 13 x 18cm and we dedicate between 6 and 10 minutes per person. Therefore, depending on the number of attendees, it is recommended to adjust the total time accordingly.",
-             "BLOCK3":{
-                "TITLE":"HANDMADE ILLUSTRATIONS",
-                "SUBTITLE":"An unforgettable memory",
-                "TEXT1":"Each illustration has its own personality. The selected and hand-cut paper, high-quality colors, and small details make each piece special and unique.",
-                "TEXT2":"If you wish, it is also possible to prepare the paper with your names and the date of the event or any other detail."
+    "LIVE-ART": {
+      "TITLE": "LIVE-ART",
+      "SUBTITLE": "Check out our live art options",
+      "ILLUSTRATIONS": {
+        "TITLE": "ILUSTRATIONS",
+        "TITLE_PAGE": "LIVE ILLUSTRATIONS",
+        "SUBTITLE": "Custom illustrations of your guests live for weddings and events",
+        "SUBTITLE_PAGE": "Custom illustrations handmade in watercolor of your guests",
+        "BLOCK1": {
+          "TITLE": "ENJOY A UNIQUE EXPERIENCE",
+          "SUBTITLE": "An original gift to surprise your guests",
+          "TEXT1": "Imagine your guests receiving a portrait made especially for them. During the celebration, we draw live and turn that moment into an experience they can take with them.",
+          "TEXT2": "Each illustration is created with dedication, paying attention to the small details to create a unique piece, full of personality and with which to relive a special day."
+        },
+        "BLOCK2": {
+          "TITLE": "BEFORE YOU BOOK",
+          "SUBTITLE": "Good to know",
+          "TEXT1": "How it works, what we need at the venue and how much time to book."
+        },
+        "GALLERY": {
+          "EYEBROW": "OUR WORK",
+          "TITLE": "Moments painted live",
+          "ALT": "Live illustration by Rivilla Art Studio, image {{count}}"
+        },
+        "PLANS": {
+          "EYEBROW": "OPTIONS",
+          "TITLE": "A keepsake tailored to your guests",
+          "INTRO": "We illustrate around 10 people per hour live. Choose the time according to how many guests you'd like portrayed.",
+          "COL_TIME": "Live",
+          "COL_GUESTS": "We illustrate",
+          "HOURS": "{{count}} hours",
+          "GUESTS": "{{count}} guests",
+          "BEFORE_TITLE": "Before the event",
+          "BEFORE_TEXT": "Illustrated place cards: each guest finds their seat with their own portrait.",
+          "AFTER_TITLE": "After the event",
+          "AFTER_TEXT": "Would you like no one to miss out? We extend the service with any remaining illustrations.",
+          "NOTE": "Travel included up to 30 km from Puertollano. Your date is booked with a 20% deposit."
+        },
+        "CARD1-TITLE": "How does live art work?",
+        "CARD1-TEXT": "Live art or live painting is a service where we illustrate the attendees of an event at the same time. Different techniques can be used such as watercolor or digital illustration.",
+        "CARD2-TITLE": "What do we need?",
+        "CARD2-TEXT": "To work properly, we need a long table (if possible) with two chairs. This should be in a very bright place and if it's outdoors, the table should be in the shade with an accessible power outlet.",
+        "CARD3-TITLE": "How much time is recommended?",
+        "CARD3-TEXT": "The illustrations have a size of 13 x 18cm and we dedicate between 6 and 10 minutes per person. Therefore, depending on the number of attendees, it is recommended to adjust the total time accordingly.",
+        "BLOCK3": {
+          "TITLE": "HANDMADE ILLUSTRATIONS",
+          "SUBTITLE": "An unforgettable memory",
+          "TEXT1": "Each illustration has its own personality. The selected and hand-cut paper, high-quality colors, and small details make each piece special and unique.",
+          "TEXT2": "If you wish, it is also possible to prepare the paper with your names and the date of the event or any other detail."
+        },
+        "BLOCK4": {
+          "TITLE": "DELIVERY AND PERSONALIZATION",
+          "SUBTITLE": "A memory that lasts",
+          "TEXT1": "The illustrations are delivered in a plastic sleeve. In this way, each guest takes it with them, protected for its conservation.",
+          "TEXT2": "The illustrations that cannot be delivered during the celebration will be sent later by postal mail to the address you provide, so no one will be left without theirs."
+        },
+        "FRASE": "The art is not something that can be taken and left. It is necessary for life"
+      },
+      "PAINTING": {
+        "TITLE": "PAINTINGS",
+        "SUBTITLE": "Live painting sessions for weddings and events",
+        "TITLE_PAGE": "LIVE PAINTING",
+        "BLOCK1": {
+          "TITLE": "A REAL-TIME PAINTING EXPERIENCE",
+          "SUBTITLE": "A moment transformed into art",
+          "TEXT1": "There are moments that deserve to become more than just a memory. The live painting allows you to capture the essence of a celebration through a pictorial work created during the event itself. Ideal for those couples who want something more special to remember their big day and their 'yes'."
+        },
+        "GALLERY": {
+          "EYEBROW": "OUR WORK",
+          "TITLE": "How the painting is created",
+          "ALT": "Painting created live by Rivilla Art Studio, image {{count}}"
+        },
+        "BLOCK2": {
+          "TITLE": "THE CREATIVITY PROCESS",
+          "SUBTITLE": "A piece of art that is born during the celebration",
+          "TEXT1": "Your guests will be able to enjoy a unique show: the creation of a live painting, which will become an irreplaceable memory of your special day."
+        },
 
-             },
-             "BLOCK4":{
-                "TITLE":"DELIVERY AND PERSONALIZATION",
-                "SUBTITLE":"A memory that lasts",
-                "TEXT1":"The illustrations are delivered in a plastic sleeve. In this way, each guest takes it with them, protected for its conservation.",
-                "TEXT2":"The illustrations that cannot be delivered during the celebration will be sent later by postal mail to the address you provide, so no one will be left without theirs."
-             },
-             "FRASE":"The art is not something that can be taken and left. It is necessary for life"
+        "CARD1-TITLE": "What do we need?",
+        "CARD1-TEXT": "A side table with two chairs. In a very bright place and if it is outdoors, the table must be in the shade.",
+        "CARD2-TITLE": "How much time is recommended?",
+        "CARD2-TEXT": "We stop at every detail. So it usually takes between 6 and 8 hours of work. Once completed, the artwork will be delivered to the couple on the same day of the event, ready to hang.",
+        "CARD3-TITLE": "About the materials",
+        "CARD3-TEXT": "We bring all the necessary materials for the creation of the painting. Including the easel, paints and brushes.",
+        "SIZES": {
+          "TITLE": "SIZES AND TECHNIQUES",
+          "INTRO": "Choose the technique and format that best fit the place where you will hang it.",
+          "ACRYLIC_TITLE": "Acrylic on canvas",
+          "ACRYLIC_DESC": "Intense colors and great presence.",
+          "WATERCOLOR_TITLE": "Watercolor on paper",
+          "WATERCOLOR_DESC": "Luminosity and delicacy.",
+          "COL_SIZE": "Size",
+          "COL_NOTE": "Ideal for",
+          "NOTES": {
+            "A": "A special corner",
+            "B": "A wall in the living room",
+            "C": "On the sofa or bed",
+            "D": "A protagonist wall",
+            "E": "A delicate detail",
+            "F": "A painting with presence"
+          },
+
+          "NOTE": "Delivery included up to 30 km from Puertollano. The date is reserved with a 20% deposit."
         },
-        "PAINTING":{
-            "TITLE": "PAINTINGS",
-            "SUBTITLE": "Live painting sessions for weddings and events",
-            "TITLE_PAGE": "LIVE PAINTING",
-            "BLOCK1":{
-                "TITLE":"A REAL-TIME PAINTING EXPERIENCE",
-                "SUBTITLE":"A moment transformed into art",
-                "TEXT1":"There are moments that deserve to become more than just a memory. The live painting allows you to capture the essence of a celebration through a pictorial work created during the event itself. Ideal for those couples who want something more special to remember their big day and their 'yes'."
-            },"BLOCK2":{
-                "TITLE":"THE CREATIVITY PROCESS",
-                "SUBTITLE":"A piece of art that is born during the celebration",
-                "TEXT1":"Your guests will be able to enjoy a unique show: the creation of a live painting, which will become an irreplaceable memory of your special day."
-            },
-            "CARD1-TITLE":"What do we need?",
-            "CARD1-TEXT":"A side table with two chairs. In a very bright place and if it is outdoors, the table must be in the shade.",
-            "CARD2-TITLE":"How much time is recommended?",
-             "CARD2-TEXT":"We stop at every detail. So it usually takes between 6 and 8 hours of work. Once completed, the artwork will be delivered to the couple on the same day of the event, ready to hang.",
-             "CARD3-TITLE":"About the materials",
-             "CARD3-TEXT":"We bring all the necessary materials for the creation of the painting. Including the easel, paints and brushes.",
-             "BLOCK3":{
-                "TITLE":"AN IRREPLACEABLE PIECE",
-                "SUBTITLE":"A memory for a lifetime",
-                "TEXT1":"Unlike other memories of a celebration, a live painting is an original work, created especially for its protagonists.",
-                "TEXT2":"A piece that will be able to occupy a special place in their home and that, every time they contemplate it, will allow them to relive the emotion of that special day."
-             },
-                "BLOCK4":{
-                    "TITLE":"A FRAMED PAINTING",
-                    "SUBTITLE":"Add elegance and elevate your painting",
-                    "TEXT1":"To be able to deliver the painting that same day and in the best possible way, it will be delivered in a floating wooden frame and ready to hang.",
-                    "TEXT2":"If you wish, it is also possible to prepare the most elegant frame or some other detail. Ask us about the available options at those moments and we will advise you on the best possible way."
-                },
-                "FRASE":"«The goal of art is not to represent the external appearance of things, but their internal meaning».",
-                "AUTOR":"-Aristotle"
+        "BLOCK3": {
+          "TITLE": "AN IRREPLACEABLE PIECE",
+          "SUBTITLE": "A memory for a lifetime",
+          "TEXT1": "Unlike other memories of a celebration, a live painting is an original work, created especially for its protagonists.",
+          "TEXT2": "A piece that will be able to occupy a special place in their home and that, every time they contemplate it, will allow them to relive the emotion of that special day."
         },
-        "SILHOUETTES":{
-            "TITLE": "SILHOUETTES",
-            "SUBTITLE": "Victorian-style live silhouettes for weddings and events",
-            "TITLE_PAGE": "VICTORIAN SILHOUETTES",
-            "BLOCK1":{
-                "TITLE":"AN ARTWORK WITH A STORY",
-                "SUBTITLE":"The elegance of a Victorian portrait",
-                "TEXT1":"Inspired by the traditional French profile portraits of the 18th century. The Victorian silhouettes, so popular in gatherings and parties, revive a way of portraying that is full of charm and personality.",
-                "TEXT2" : "During the celebration, each guest becomes the protagonist of a small piece of art: their own profile transformed into a personalized and timeless memory."
-            },
-            "BLOCK2":{
-                "TITLE":"LIVE ART",
-                "SUBTITLE":"A small portrait with a lot of history",
-                "TEXT1":"A different experience to surprise your guests and give them a memory made especially for them."
-            },
-            "CARD1-TITLE":"The Profile",
-            "CARD1-TEXT":"Each guest poses briefly to capture the features and personality of their profile. To create a more realistic environment like the profiles made in the 18th century, we place a cloth for reference photos.",
-            "CARD2-TITLE":"What do we need?",
-             "CARD2-TEXT":"To be able to work properly, we need a long table (if possible) with two chairs. It should be in a very bright place and if it's outdoors, the table should be in the shade.",
-            "CARD3-TITLE":"How much time is recommended?",
-             "CARD3-TEXT":"The silhouettes have a size of 10 x 15cm and we dedicate between 3 and 5 minutes per person. So depending on the number of attendees, it is recommended to adjust the total time accordingly.",
-             "PLANS":{
-        "TITLE": "How much time do you need?",
-        "INTRO": "A guideline based on the number of guests.",
-        "HOURS": "{{count}} hours",
-        "GUESTS": "around {{count}} guests",
-        "NOTE": "Travel included up to 30 km from Puertollano. The date is reserved with a 20% deposit."
+        "BLOCK4": {
+          "TITLE": "A FRAMED PAINTING",
+          "SUBTITLE": "Add elegance and elevate your painting",
+          "TEXT1": "To be able to deliver the painting that same day and in the best possible way, it will be delivered in a floating wooden frame and ready to hang.",
+          "TEXT2": "If you wish, it is also possible to prepare the most elegant frame or some other detail. Ask us about the available options at those moments and we will advise you on the best possible way."
+        },
+        "FRASE": "«The goal of art is not to represent the external appearance of things, but their internal meaning».",
+        "AUTOR": "-Aristotle"
+      },
+      "SILHOUETTES": {
+        "TITLE": "SILHOUETTES",
+        "SUBTITLE": "Victorian-style live silhouettes for weddings and events",
+        "TITLE_PAGE": "VICTORIAN SILHOUETTES",
+        "BLOCK1": {
+          "TITLE": "AN ARTWORK WITH A STORY",
+          "SUBTITLE": "The elegance of a Victorian portrait",
+          "TEXT1": "Inspired by the traditional French profile portraits of the 18th century. The Victorian silhouettes, so popular in gatherings and parties, revive a way of portraying that is full of charm and personality.",
+          "TEXT2": "During the celebration, each guest becomes the protagonist of a small piece of art: their own profile transformed into a personalized and timeless memory."
+        },
+        "BLOCK2": {
+          "TITLE": "LIVE ART",
+          "SUBTITLE": "A small portrait with a lot of history",
+          "TEXT1": "A different experience to surprise your guests and give them a memory made especially for them."
+        },
+        "CARD1-TITLE": "The Profile",
+        "CARD1-TEXT": "Each guest poses briefly to capture the features and personality of their profile. To create a more realistic environment like the profiles made in the 18th century, we place a cloth for reference photos.",
+        "CARD2-TITLE": "What do we need?",
+        "CARD2-TEXT": "To be able to work properly, we need a long table (if possible) with two chairs. It should be in a very bright place and if it's outdoors, the table should be in the shade.",
+        "CARD3-TITLE": "How much time is recommended?",
+        "CARD3-TEXT": "The silhouettes have a size of 10 x 15cm and we dedicate between 3 and 5 minutes per person. So depending on the number of attendees, it is recommended to adjust the total time accordingly.",
+        "PLANS": {
+          "TITLE": "How much time do you need?",
+          "INTRO": "A guideline based on the number of guests.",
+          "HOURS": "{{count}} hours",
+          "GUESTS": "around {{count}} guests",
+          "NOTE": "Travel included up to 30 km from Puertollano. The date is reserved with a 20% deposit."
+        },
+        "GALLERY": { "TITLE": "Our Silhouettes" },
+        "BLOCK3": {
+          "TITLE": "A PERSONAL DETAIL",
+          "SUBTITLE": "A memory that speaks of each guest",
+          "TEXT1": "There are no two identical profiles. Each silhouette captures the features of a person and transforms them into a simple, elegant and character-filled portrait.",
+          "TEXT2": "An original alternative to traditional wedding details, perfect for those who want to surprise their guests with a different artistic experience."
+        },
+        "BLOCK4": {
+          "TITLE": "CLASSIC · DELICATE · CUSTOMIZED",
+          "SUBTITLE": "The beauty of the timeless",
+          "TEXT1": "The Victorian silhouettes have something special: their simplicity allows one to recognize a person through just a few strokes. A small artistic piece that preserves the charm of another era."
+        },
+        "FRASE": "«Art doesn't change anything, art changes you»",
+        "AUTOR": "-David Lynch"
+      }
     },
-    "GALLERY":{ "TITLE": "Our Silhouettes" },
-             "BLOCK3":{
-                "TITLE":"A PERSONAL DETAIL",
-                "SUBTITLE":"A memory that speaks of each guest",
-                "TEXT1":"There are no two identical profiles. Each silhouette captures the features of a person and transforms them into a simple, elegant and character-filled portrait.",
-                "TEXT2":"An original alternative to traditional wedding details, perfect for those who want to surprise their guests with a different artistic experience."
-             },
-             "BLOCK4":{
-                "TITLE":"CLASSIC · DELICATE · CUSTOMIZED",
-                "SUBTITLE":"The beauty of the timeless",
-                "TEXT1":"The Victorian silhouettes have something special: their simplicity allows one to recognize a person through just a few strokes. A small artistic piece that preserves the charm of another era."
-             },
-                "FRASE":"«Art doesn't change anything, art changes you»",
-                    "AUTOR":"-David Lynch"
-
-        }
+    "INVITATIONS": {
+      "TITLE": "INVITATIONS",
+      "PAPER": {
+        "TITLE": "PAPER",
+        "SUBTITLE": "Custom paper invitations for weddings and events"
+      },
+      "DIGITAL": {
+        "TITLE": "DIGITAL",
+        "SUBTITLE": "Custom web invitations for weddings and events"
+      }
     },
-    "INVITATIONS":{
-        "TITLE":"INVITATIONS",
-        "PAPER":{
-            "TITLE": "PAPER",
-            "SUBTITLE": "Custom paper invitations for weddings and events"
-
-        },
-        "DIGITAL":{
-            "TITLE": "DIGITAL",
-            "SUBTITLE": "Custom web invitations for weddings and events"
-
-        }
-
-    },
-    "CRAFT":{
-        "TITLE":"CRAFT",
-        "SEATING-PLAN":{
-            "TITLE": "SEATING PLAN",
-            "SUBTITLE": "Custom Seating Plan design for weddings and events"
-
-        },
-        "MENU":{
-            "TITLE": "MENU",
-            "SUBTITLE": "Custom Menu design for weddings and events"
-
-        }
-
+    "CRAFT": {
+      "TITLE": "CRAFT",
+      "SEATING-PLAN": {
+        "TITLE": "SEATING PLAN",
+        "SUBTITLE": "Custom Seating Plan design for weddings and events"
+      },
+      "MENU": {
+        "TITLE": "MENU",
+        "SUBTITLE": "Custom Menu design for weddings and events"
+      }
     },
     "COMMISSIONS": {
-        "TITLE":"COMMISSIONS"
+      "TITLE": "COMMISSIONS"
     },
     "ABOUT-US": {
-        "TITLE": "About Us"
+      "TITLE": "About Us"
     },
     "CONTACT": {
-        "TITLE": "Contact",
-        "EMAIL": "rivilla.artstudio@gmail.com"
+      "TITLE": "Contact",
+      "EMAIL": "rivilla.artstudio@gmail.com"
     },
     "FAQ": {
-        "TITLE": "Frequently Asked Questions",
-        "INTRO": "Do you have any questions about Live Art, custom illustrations or how to make a booking? If you need any further information, I'll be happy to help.",
+      "TITLE": "Frequently Asked Questions",
+      "INTRO": "Do you have any questions about Live Art, custom illustrations or how to make a booking? If you need any further information, I'll be happy to help.",
 
-        "BOOKING": {
-            "TITLE": "Bookings, Dates and Payments",
-            "Q1": "How far in advance should I book a Live Art service?",
-            "A1": "I recommend getting in touch as soon as you know your event date, especially if you're planning a wedding. Many celebrations are organised months in advance, and availability is limited. The sooner we talk, the more likely I am to be available to join you on your special day.",
-            "Q2": "How do I reserve a date, and how much is the booking deposit?",
-            "A2": "Once we've agreed on the service and you've received the quote, I'll explain the payment terms and the amount required to secure your date. The booking deposit is 20% of the total price. Your date is reserved once the agreed booking process has been completed. The deposit amount and specific terms will be included in your quote.",
-            "Q3": "How can I request a quote?",
-            "A3": "You can get in touch through the website contact form or by sending me a message. To prepare a quote tailored to your needs, I'll need to know the type of service you're interested in, the date and location, the approximate number of guests if it's an event, and any other details you think are important."
-        },
+      "BOOKING": {
+        "TITLE": "Bookings, Dates and Payments",
+        "Q1": "How far in advance should I book a Live Art service?",
+        "A1": "I recommend getting in touch as soon as you know your event date, especially if you're planning a wedding. Many celebrations are organised months in advance, and availability is limited. The sooner we talk, the more likely I am to be available to join you on your special day.",
+        "Q2": "How do I reserve a date, and how much is the booking deposit?",
+        "A2": "Once we've agreed on the service and you've received the quote, I'll explain the payment terms and the amount required to secure your date. The booking deposit is 20% of the total price. Your date is reserved once the agreed booking process has been completed. The deposit amount and specific terms will be included in your quote.",
+        "Q3": "How can I request a quote?",
+        "A3": "You can get in touch through the website contact form or by sending me a message. To prepare a quote tailored to your needs, I'll need to know the type of service you're interested in, the date and location, the approximate number of guests if it's an event, and any other details you think are important."
+      },
 
-        "LIVEART": {
-            "TITLE": "Live Art at Weddings and Events",
-            "Q1": "What is Live Art?",
-            "A1": "Live Art involves creating illustrations or an artwork live during a celebration. It's an original way to turn a special occasion into a personalised keepsake and offer guests a unique artistic experience.",
-            "Q2": "What types of Live Art can I book?",
-            "A2": "Depending on the available options, you can choose guest portraits in watercolour or digital format, personalised illustrations, or a live painting of the couple. Each service has its own features, so we can discuss which option best suits your celebration.",
-            "Q3": "What do I need to arrange for the event day?",
-            "A3": "I'll need access to the venue at least one hour before the event to set up my workspace. I usually require a table, two chairs, good lighting and access to water. We'll confirm all the details in advance to make sure everything is ready when the celebration begins.",
-            "Q4": "What happens if there isn't enough time to draw all the guests?",
-            "A4": "The number of portraits I can create depends on the time booked, the format chosen and the pace of the event. If it's not possible to complete every portrait during the celebration, we'll agree on how to finish the remaining portraits and send them by post afterwards."
-        },
+      "LIVEART": {
+        "TITLE": "Live Art at Weddings and Events",
+        "Q1": "What is Live Art?",
+        "A1": "Live Art involves creating illustrations or an artwork live during a celebration. It's an original way to turn a special occasion into a personalised keepsake and offer guests a unique artistic experience.",
+        "Q2": "What types of Live Art can I book?",
+        "A2": "Depending on the available options, you can choose guest portraits in watercolour or digital format, personalised illustrations, or a live painting of the couple. Each service has its own features, so we can discuss which option best suits your celebration.",
+        "Q3": "What do I need to arrange for the event day?",
+        "A3": "I'll need access to the venue at least one hour before the event to set up my workspace. I usually require a table, two chairs, good lighting and access to water. We'll confirm all the details in advance to make sure everything is ready when the celebration begins.",
+        "Q4": "What happens if there isn't enough time to draw all the guests?",
+        "A4": "The number of portraits I can create depends on the time booked, the format chosen and the pace of the event. If it's not possible to complete every portrait during the celebration, we'll agree on how to finish the remaining portraits and send them by post afterwards."
+      },
 
-        "COMMISSIONS": {
-            "TITLE": "Custom Illustrations and Commissions",
-            "Q1": "Can I commission a personalised illustration as a gift?",
-            "A1": "Of course! Personalised illustrations are a special way to give someone a lasting memory. We can work from reference photos or combine several people from different photographs. We'll also discuss the format and style you have in mind so the artwork suits the occasion.",
-            "Q2": "How far in advance should I order an illustration?",
-            "A2": "Ideally, you should get in touch at least one month in advance, especially if you need the illustration for a specific date. This gives us time to organise the commission, create the artwork and arrange delivery if needed. The final timeframe will depend on the complexity of the piece and my availability.",
-            "A2.1": "For more realistic commissions, such as watercolour portraits or paintings on canvas, the turnaround time may be longer. I recommend checking availability and delivery times before placing your order. For these types of commissions, at least two months' notice is recommended.",
-            "Q3": "What photographs or information should I provide?",
-            "A3": "You can send me your photographs by email, WhatsApp, WeTransfer or another agreed method. Ideally, the images should be good quality and show the important details clearly. If you have any preferences regarding the composition or final result, feel free to let me know when requesting your quote."
-        },
+      "COMMISSIONS": {
+        "TITLE": "Custom Illustrations and Commissions",
+        "Q1": "Can I commission a personalised illustration as a gift?",
+        "A1": "Of course! Personalised illustrations are a special way to give someone a lasting memory. We can work from reference photos or combine several people from different photographs. We'll also discuss the format and style you have in mind so the artwork suits the occasion.",
+        "Q2": "How far in advance should I order an illustration?",
+        "A2": "Ideally, you should get in touch at least one month in advance, especially if you need the illustration for a specific date. This gives us time to organise the commission, create the artwork and arrange delivery if needed. The final timeframe will depend on the complexity of the piece and my availability.",
+        "A2.1": "For more realistic commissions, such as watercolour portraits or paintings on canvas, the turnaround time may be longer. I recommend checking availability and delivery times before placing your order. For these types of commissions, at least two months' notice is recommended.",
+        "Q3": "What photographs or information should I provide?",
+        "A3": "You can send me your photographs by email, WhatsApp, WeTransfer or another agreed method. Ideally, the images should be good quality and show the important details clearly. If you have any preferences regarding the composition or final result, feel free to let me know when requesting your quote."
+      },
       "RETURNS": {
         "TITLE": "Changes and Returns",
         "Q1": "Can I return a custom order?",
@@ -274,134 +293,128 @@
         "A2": "Before the final delivery, progress images will be sent so the client can review and approve the result. If there is any detail that does not meet the agreed upon, adjustments can be made within reasonable limits before finalising the illustration, provided the technique allows it. For significant changes or extensive revisions, a additional budget will be agreed upon."
       },
 
-        "MATERIALS": {
-            "TITLE": "Materials and Environmental Commitment",
-            "Q1": "What materials do you use for your illustrations?",
-            "A1": "I carefully select my materials to create high-quality, long-lasting artwork, including heavyweight watercolour paper and professional-grade paints. Depending on the project, I also use professional markers and other materials suited to the technique. The choice of materials depends on the format and requirements of each commission.",
-            "Q2": "Are your materials environmentally friendly?",
-            "A2": "I aim to work responsibly by choosing local products where possible, supporting Spanish suppliers and selecting materials manufactured in Spain. I also try to minimise waste wherever possible and take care with the presentation and packaging of my artwork."
-        },
+      "MATERIALS": {
+        "TITLE": "Materials and Environmental Commitment",
+        "Q1": "What materials do you use for your illustrations?",
+        "A1": "I carefully select my materials to create high-quality, long-lasting artwork, including heavyweight watercolour paper and professional-grade paints. Depending on the project, I also use professional markers and other materials suited to the technique. The choice of materials depends on the format and requirements of each commission.",
+        "Q2": "Are your materials environmentally friendly?",
+        "A2": "I aim to work responsibly by choosing local products where possible, supporting Spanish suppliers and selecting materials manufactured in Spain. I also try to minimise waste wherever possible and take care with the presentation and packaging of my artwork."
+      },
 
-        "SHIPPING": {
-            "TITLE": "Production Times and Shipping",
-            "Q1": "How long does it take to create an illustration?",
-            "A1": "Production time depends on the number of people, the format, the level of detail and the technique chosen. When you request a quote, I'll provide an estimated timeframe tailored to your commission and the date you need it by.",
-            "Q2": "Do you offer shipping?",
-            "A2": "Yes, we can arrange delivery of your illustrations to your chosen address. Shipping costs and delivery times depend on the destination, the shipping method and the details of your order. These will be confirmed before your commission is finalised. Shipping within Spain starts at €10, with tracking and an estimated delivery time of 2–4 days, depending on the destination. For international shipments, costs and delivery times may vary depending on the destination country.",
-            "Q3": "When should I order an illustration if I need it for a special date?",
-            "A3": "I recommend placing your order well in advance to allow enough time for both creating the artwork and shipping it. If it's a gift for a wedding or another special occasion, please let me know the date from the outset so we can assess what's possible."
-        }
+      "SHIPPING": {
+        "TITLE": "Production Times and Shipping",
+        "Q1": "How long does it take to create an illustration?",
+        "A1": "Production time depends on the number of people, the format, the level of detail and the technique chosen. When you request a quote, I'll provide an estimated timeframe tailored to your commission and the date you need it by.",
+        "Q2": "Do you offer shipping?",
+        "A2": "Yes, we can arrange delivery of your illustrations to your chosen address. Shipping costs and delivery times depend on the destination, the shipping method and the details of your order. These will be confirmed before your commission is finalised. Shipping within Spain starts at €10, with tracking and an estimated delivery time of 2–4 days, depending on the destination. For international shipments, costs and delivery times may vary depending on the destination country.",
+        "Q3": "When should I order an illustration if I need it for a special date?",
+        "A3": "I recommend placing your order well in advance to allow enough time for both creating the artwork and shipping it. If it's a gift for a wedding or another special occasion, please let me know the date from the outset so we can assess what's possible."
+      }
     },
     "POLICIES": {
-        "TITLE": "Privacy Policies",
-        "P1TITLE" : "Data Protection",
-        "P1": "In compliance with the provisions of Regulation (EU) 2016/679 of the European Parliament and Council, of April 27, 2016 (GDPR), and with the Organic Law 3/2018, of December 5, on Personal Data Protection and guarantee of digital rights (LOPDGDD), we inform you about the treatment of personal data provided through this website.",
-        "P2TITLE" : "Data Controller",
-        "P2": "The data controller for the treatment of personal data is",
-        "P2-2": "You can contact the controller via email",
-        "P2-3": "or phone",
-        "P3TITLE" : "Purpose of Processing",
-        "P3": "The personal data provided by the interested party will be processed under the responsibility of Inés Rivilla López with the sole purpose of addressing requests made through the website, preparing quotes, and offering the artworks, services, or products requested.",
-        "P4TITLE" : "Legal Basis",
-        "P4": "The legal basis for processing will be the implementation of pre-contractual measures adopted at the request of the interested party, when the data is necessary to address their quote or information request and, in case, to prepare the provision of the requested services.",
-        "P5TITLE" : "Data Retention",
-        "P5": "Personal data will be retained for the time necessary to address the request made and, when applicable, for the time necessary to comply with legal obligations and determine possible responsibilities derived from the processing.",
-        "P6TITLE" : "Data Communication",
-        "P6": "Personal data will not be communicated to third parties, except when there is a legal obligation or when it is necessary for the provision of a requested service, in which case appropriate guarantees will be adopted.",
-        "P7TITLE" : "Rights of the Interested Party",
-        "P7": "The interested party may exercise, in the terms established in the applicable legislation, the rights of access, rectification, suppression, portability, limitation and opposition to the processing of their personal data.",
-        "P8TITLE" : "Right to File a Complaint",
-        "P8": "If you consider that the processing of your personal data does not comply with the current regulations, you may file a complaint with the competent control authority, the",
-        "P8-2": "Spanish Data Protection Agency (AEPD)",
-        "P9TITLE" : "Privacy Policy Update",
-        "P9": "This Privacy Policy may be updated when necessary to adapt it to legislative, jurisprudential or modifications made in the processing of personal data carried out through this website."
+      "TITLE": "Privacy Policies",
+      "P1TITLE": "Data Protection",
+      "P1": "In compliance with the provisions of Regulation (EU) 2016/679 of the European Parliament and Council, of April 27, 2016 (GDPR), and with the Organic Law 3/2018, of December 5, on Personal Data Protection and guarantee of digital rights (LOPDGDD), we inform you about the treatment of personal data provided through this website.",
+      "P2TITLE": "Data Controller",
+      "P2": "The data controller for the treatment of personal data is",
+      "P2-2": "You can contact the controller via email",
+      "P2-3": "or phone",
+      "P3TITLE": "Purpose of Processing",
+      "P3": "The personal data provided by the interested party will be processed under the responsibility of Inés Rivilla López with the sole purpose of addressing requests made through the website, preparing quotes, and offering the artworks, services, or products requested.",
+      "P4TITLE": "Legal Basis",
+      "P4": "The legal basis for processing will be the implementation of pre-contractual measures adopted at the request of the interested party, when the data is necessary to address their quote or information request and, in case, to prepare the provision of the requested services.",
+      "P5TITLE": "Data Retention",
+      "P5": "Personal data will be retained for the time necessary to address the request made and, when applicable, for the time necessary to comply with legal obligations and determine possible responsibilities derived from the processing.",
+      "P6TITLE": "Data Communication",
+      "P6": "Personal data will not be communicated to third parties, except when there is a legal obligation or when it is necessary for the provision of a requested service, in which case appropriate guarantees will be adopted.",
+      "P7TITLE": "Rights of the Interested Party",
+      "P7": "The interested party may exercise, in the terms established in the applicable legislation, the rights of access, rectification, suppression, portability, limitation and opposition to the processing of their personal data.",
+      "P8TITLE": "Right to File a Complaint",
+      "P8": "If you consider that the processing of your personal data does not comply with the current regulations, you may file a complaint with the competent control authority, the",
+      "P8-2": "Spanish Data Protection Agency (AEPD)",
+      "P9TITLE": "Privacy Policy Update",
+      "P9": "This Privacy Policy may be updated when necessary to adapt it to legislative, jurisprudential or modifications made in the processing of personal data carried out through this website."
     },
     "COOKIES": {
-        "TITLE": "Cookies Policy",
-        "P1TITLE" : "What are cookies?",
-        "P1": "Cookies are small files that can be stored on the user's device when visiting a website.",
-        "P1-2": "They can be used to enable certain functionalities, remember preferences, or collect information about navigation.",
-        "P2TITLE" : "Use of Cookies in RIVILLA art studio",
-        "P2": "Currently, this website has a primarily informational purpose and does not use its own cookies for analysis, advertising, or profiling.",
-        "P2-2": "Moreover, RIVILLA art studio does not use analytics or advertising tools based on cookies to track the navigation of website users.",
-        "P3TITLE" : "Links and Third-Party Services",
-        "P3": "This website may contain links to services and platforms of third parties, such as Instagram, Linktree, or Google Maps.",
-        "P3-2": "These links direct to external websites, and once the user accesses them, the privacy policies and cookies policies of their respective providers apply.",
-        "P3-3": "RIVILLA art studio does not control the cookies or technologies used by these external sites. It is recommended to consult their respective privacy policies and cookies policies."
+      "TITLE": "Cookies Policy",
+      "P1TITLE": "What are cookies?",
+      "P1": "Cookies are small files that can be stored on the user's device when visiting a website.",
+      "P1-2": "They can be used to enable certain functionalities, remember preferences, or collect information about navigation.",
+      "P2TITLE": "Use of Cookies in RIVILLA art studio",
+      "P2": "Currently, this website has a primarily informational purpose and does not use its own cookies for analysis, advertising, or profiling.",
+      "P2-2": "Moreover, RIVILLA art studio does not use analytics or advertising tools based on cookies to track the navigation of website users.",
+      "P3TITLE": "Links and Third-Party Services",
+      "P3": "This website may contain links to services and platforms of third parties, such as Instagram, Linktree, or Google Maps.",
+      "P3-2": "These links direct to external websites, and once the user accesses them, the privacy policies and cookies policies of their respective providers apply.",
+      "P3-3": "RIVILLA art studio does not control the cookies or technologies used by these external sites. It is recommended to consult their respective privacy policies and cookies policies."
     },
     "CONOCENOS": {
-     "TITLE": "Get to know our team",
+      "TITLE": "Get to know our team",
       "SUBTITLE": "Discover who we are and how we work to make your event something unique and unforgettable",
       "INES": {
         "NAME": "Inés Rivilla",
         "ROLE": "Artist and Founder",
         "BASED": "Puertollano (Ciudad Real)",
-         "BIOGRAPHY1": "Inés is the founder of RIVILLA art studio. She graduated from the Faculty of Fine Arts at the University of Seville and has extensive experience as a portrait artist. She has participated in numerous competitions and group and solo art exhibitions, showcasing her own work.",
+        "BIOGRAPHY1": "Inés is the founder of RIVILLA art studio. She graduated from the Faculty of Fine Arts at the University of Seville and has extensive experience as a portrait artist. She has participated in numerous competitions and group and solo art exhibitions, showcasing her own work.",
         "BIOGRAPHY2": "Her passion for art and creativity led her to found RIVILLA art studio, where she combines her artistic talent with the creation of unique experiences for her clients."
-
-      
       },
       "AROA": {
         "NAME": "Aroa Álvarez",
         "ROLE": "Illustrator",
         "BASED": "Alcalá de Henares (Madrid)",
-         "BIOGRAPHY1": "Aroa is our artist, with a diploma in Illustration and Artistic Creation from the Professional Illustration School of Madrid. She has extensive experience working with various publishers in the field of children's illustration.",
+        "BIOGRAPHY1": "Aroa is our artist, with a diploma in Illustration and Artistic Creation from the Professional Illustration School of Madrid. She has extensive experience working with various publishers in the field of children's illustration.",
         "BIOGRAPHY2": "She has been involved in weddings and events for over two years, creating personalized and unique illustrations for each occasion."
       }
     },
-    "ERROR":{ 
-        "TITLE": "This page is under construction",
-        "P1": "If you are interested in requesting information about any of these services, or if you have an idea you would like to propose",
-        "P2": "Please contact us"
+    "ERROR": {
+      "TITLE": "This page is under construction",
+      "P1": "If you are interested in requesting information about any of these services, or if you have an idea you would like to propose",
+      "P2": "Please contact us"
     },
     "FOOTER": {
-        "FOLLOW": "FOLLOW US",
-        "INFO": "MORE INFO"
+      "FOLLOW": "FOLLOW US",
+      "INFO": "MORE INFO"
     }
-   
-},
-"CARD-BUDGET": {
+  },
+  "CARD-BUDGET": {
     "TITLE": "REQUEST YOUR BUDGET",
     "SUBTITLE": "Fill out the form and we will contact you as soon as possible"
-},
- "FORM-PRESUPUESTO":{
-        "TITLE": "Budget Form",
-        "NAME": "Name and Surname",
-        "EMAIL": "Email",
-        "PHONE": "Phone",
-        "SERVICE": "Service",
-        "SELECT-SERVICE": "Select a service",
-        "NUMBER-GUESTS": "Number of Guests",
-        "NUMBER-COPIES": "Number of Units",
-        "DATE": "Event Date",
-        "LOCATION": "Event Location",
-        "MESSAGE": "Tell us your idea",
-        "NOTE": "This form ensures compliance with the",
+  },
+  "FORM-PRESUPUESTO": {
+    "TITLE": "Budget Form",
+    "NAME": "Name and Surname",
+    "EMAIL": "Email",
+    "PHONE": "Phone",
+    "SERVICE": "Service",
+    "SELECT-SERVICE": "Select a service",
+    "NUMBER-GUESTS": "Number of Guests",
+    "NUMBER-COPIES": "Number of Units",
+    "DATE": "Event Date",
+    "LOCATION": "Event Location",
+    "MESSAGE": "Tell us your idea",
+    "NOTE": "This form ensures compliance with the",
 
-        "SUCCESS": "Form submitted successfully!",
-         "ERRORS":{
-            "REQUIRED": "This field is required",
-            "INVALID-EMAIL": "Invalid email address",
-            "INVALID-PHONE": "Invalid phone number",
-            "INVALID-GUESTS": "Number of guests must be at least 1",
-            "INVALID-COPIES": "Number of copies must be at least 15",
-            "INVALID-DATE": "A date is required"
-
-
-        }
-    },
-    "TOASTS": {
-        "SUCCESS": "Form submitted successfully!",
-        "SUCCESS.SUBTITLE": "We will contact you soon.",
-        "ERROR": "Error submitting form. Please try again.",
-        "ERROR.SUBTITLE": "Please check the form and try again."
-    },
-    "BUTTON": {
-        "CLOSE": "CLOSE",
-        "SUBMIT": "SUBMIT",
-        "CLEAR": "CLEAR",
-        "CONTACT": "CONTACT",
-        "REQUEST-INFO": "REQUEST INFO"
+    "SUCCESS": "Form submitted successfully!",
+    "ERRORS": {
+      "REQUIRED": "This field is required",
+      "INVALID-EMAIL": "Invalid email address",
+      "INVALID-PHONE": "Invalid phone number",
+      "INVALID-GUESTS": "Number of guests must be at least 1",
+      "INVALID-COPIES": "Number of copies must be at least 15",
+      "INVALID-DATE": "A date is required"
     }
-
+  },
+  "TOASTS": {
+    "SUCCESS": "Form submitted successfully!",
+    "SUCCESS.SUBTITLE": "We will contact you soon.",
+    "ERROR": "Error submitting form. Please try again.",
+    "ERROR.SUBTITLE": "Please check the form and try again."
+  },
+  "BUTTON": {
+    "CLOSE": "CLOSE",
+    "SUBMIT": "SUBMIT",
+    "CLEAR": "CLEAR",
+    "CONTACT": "CONTACT",
+    "REQUEST-INFO": "REQUEST INFO"
+  }
 }

@@ -1,15 +1,15 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, Input, OnInit } from '@angular/core';
 import { Carousel } from 'primeng/carousel';
 import { ButtonModule } from 'primeng/button';
-import { Tag } from 'primeng/tag';
 import { ReviewService } from '../../services/reviewService/review-service';
 import { Review } from '../../models/review.model';
 import { LanguageService } from '../../services/languageService/language-service';
 import {Subscription} from 'rxjs';
+import { TranslateModule } from '@ngx-translate/core';
 
 @Component({
   selector: 'app-reviews',
-  imports: [Carousel, ButtonModule, Tag],
+  imports: [Carousel, ButtonModule,  TranslateModule],
   templateUrl: './reviews.html',
   styleUrl: './reviews.scss'
 })
@@ -18,6 +18,9 @@ export class Reviews implements OnInit{
     currentLanguage: string = 'es';
     private languageSubscription?: Subscription;
     responsiveOptions: any[] | undefined;
+
+    @Input() servicioId?: number;
+@Input() maxReviews: number = 5;//cogemos las primeras 5 reseñas de los 5 aleatorias que vienen
 
     constructor(private reviewService: ReviewService,
   private languageService: LanguageService) {}
@@ -77,13 +80,13 @@ private getRandomAvatarColor(): string {
 
 private getData(): void {
 
-  this.reviewService.getReviews().then((reviews) => {
+  this.reviewService.getReviews(this.servicioId).then((reviews) => {
 
  // Mezclamos las reseñas y cogemos 5 aleatorias
     const shuffledReviews = [...reviews].sort(() => Math.random() - 0.5);
 
     this.reviews = shuffledReviews
-      .slice(0, 5) //cogemos las primeras 5 reseñas de los 5 aleatorias que vienen
+      .slice(0, this.maxReviews)//cogemos las primeras 5 reseñas de los 5 aleatorias que vienen
       .map(review => {
 
         // 1. Si tiene imagen, no hacemos nada más

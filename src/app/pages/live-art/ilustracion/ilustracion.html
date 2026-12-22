@@ -256,13 +256,18 @@
                 <app-card-budget></app-card-budget>
             </div>
         </section>
-
         <div class="row g-0">
             <div class="col-12">
                 <img src="../../../assets/img/deco/flor1_doble.webp" alt="flor decorativa" class="img-fluid img-deco"
                     fetchpriority="high">
             </div>
         </div>
+
+        <section class="reviews-section" aria-label="Opiniones de clientes">
+            <app-reviews [servicioId]="servicioId" [maxReviews]="3"></app-reviews>
+        </section>
+
+
 
         <!-- CITA -->
         <section class="illustration-quote">

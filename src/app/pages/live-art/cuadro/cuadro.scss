@@ -24,6 +24,15 @@
         letter-spacing: 0.2rem;
     }
 
+    .section-heading {
+        max-width: 700px;
+        margin: 0 auto 3rem;
+
+        p {
+            color: $gray-dark;
+        }
+    }
+
     // INTRODUCCIÓN
     .painting-intro {
         padding: 3rem 1rem 4rem;
@@ -36,75 +45,126 @@
         }
     }
 
-    // PRIMER BLOQUE
+    // BLOQUES CON IMAGEN
     .painting-experience {
         padding: 3rem 2rem;
+    }
 
-        .painting-text {
-            padding: 2rem 3rem;
-            text-align: left;
+    .painting-result {
+        padding: 5rem 2rem;
+    }
 
-            h2 {
-                margin-bottom: 1.5rem;
-            }
+    .painting-text,
+    .result-text {
+        padding: 2rem 3rem;
+        text-align: left;
+    }
+
+    .painting-image,
+    .result-image,
+    .frame-image {
+        padding: 1.5rem 2rem;
+    }
+
+    // MARCOS DE IMAGEN
+    .image-frame {
+        position: relative;
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+        padding: 0.75rem;
+        border: 1px solid rgba($secondary-dark, 0.45);
+        background-color: $white;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+        &::before {
+            content: '';
+            position: absolute;
+            inset: 0.35rem;
+            border: 1px solid rgba($primary-light, 0.8);
+            pointer-events: none;
+            z-index: 1;
         }
 
-        .painting-image {
-            padding: 1.5rem 2rem;
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
         }
     }
 
-           // IMÁGENES
-           .image-frame {
-               position: relative;
-               width: 100%;
-               max-width: 350px;
-               margin: 0 auto;
-               padding: 0.75rem;
-               border: 1px solid rgba($secondary-dark, 0.45);
-               background-color: $white;
-               box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
-    
-               &::before {
-                   content: '';
-                   position: absolute;
-                   inset: 0.35rem;
-                   border: 1px solid rgba($primary-light, 0.8);
-                   pointer-events: none;
-                   z-index: 1;
-               }
-    
-               img {
-                   display: block;
-                   width: 100%;
-                   height: auto;
-                   aspect-ratio: 3 / 4;
-                   object-fit: cover;
-               }
-           }
-    
-           .image-frame-main {
-               transform: rotate(1deg);
-           }
-    
-           .image-frame-result {
-               transform: rotate(-1deg);
-           }
+    .image-frame-main {
+        transform: rotate(1deg);
+    }
+
+    .image-frame-result {
+        transform: rotate(-1deg);
+    }
+
+    // GALERÍA
+    .painting-gallery {
+        padding: 3rem 0;
+
+        .section-heading {
+            margin-bottom: 2rem;
+        }
+
+        .gallery-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 0 1.5rem;
+            list-style: none;
+        }
+
+        li {
+            padding: 0.5rem;
+            border: 1px solid rgba($secondary-dark, 0.35);
+            background-color: $white;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
+        }
+
+        @media (min-width: 768px) {
+            li:nth-child(3n + 2) {
+                transform: translateY(1.5rem);
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            padding: 2rem 0;
+
+            .gallery-list {
+                display: flex;
+                gap: 1rem;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                padding: 0 11% 1rem;
+                scroll-padding-inline: 11%;
+            }
+
+            li {
+                flex: 0 0 100%;
+                scroll-snap-align: center;
+            }
+        }
+    }
 
     // PROCESO
     .painting-process {
         margin-top: 4rem;
         padding: 5rem 2rem;
         background-color: $primary-light;
-
-        .section-heading {
-            max-width: 700px;
-            margin: 0 auto 3rem;
-
-            p {
-                color: $gray-dark;
-            }
-        }
 
         .process-cards {
             justify-content: center;
@@ -116,23 +176,12 @@
         }
 
         .process-card {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: flex-start;
             width: 100%;
             min-height: 230px;
             padding: 2.5rem 2rem;
             background-color: $white;
             border: 1px solid rgba($primary-dark, 0.3);
             border-radius: 4px;
-
-            .process-number {
-                margin-bottom: 1.5rem;
-                color: $primary;
-                font-size: 0.85rem;
-                letter-spacing: 0.2rem;
-            }
 
             h3 {
                 margin-bottom: 1rem;
@@ -145,29 +194,98 @@
         }
     }
 
-    // RESULTADO FINAL
-    .painting-result {
+        // TAMAÑOS Y RETOQUES
+        .painting-sizes {
+            padding: 5rem 0.5rem 1rem;
+    
+            .section-heading {
+                margin-bottom: 2rem;
+            }
+    
+            .sizes-card {
+                height: 100%;
+                max-width: 520px;
+                margin: 0 auto;
+                padding: 2rem 2.5rem;
+                border: 1px solid rgba($secondary-dark, 0.45);
+                outline: 1px solid $primary-light;
+                outline-offset: -0.5rem;
+                background-color: $white;
+    
+                h3 {
+                    margin-bottom: 0.5rem;
+                }
+            }
+    
+            .sizes-desc {
+                margin-bottom: 1rem;
+                color: $gray-dark;
+            }
+    
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+    
+            th,
+            td {
+                padding: 1rem 0;
+                border-bottom: 1px dotted rgba($secondary-dark, 0.5);
+            }
+    
+            th {
+                text-align: left;
+            }
+    
+            th:last-child,
+            td {
+                text-align: right;
+            }
+    
+            thead th {
+                color: $secondary-dark;
+                font-size: 0.85rem;
+                font-weight: 400;
+            }
+    
+            tbody th,
+            tbody td {
+                color: $primary-dark;
+                font-family: $subtitle-font-family;
+                font-size: 1.15rem;
+                font-weight: 400;
+            }
+    
+            tbody tr:last-child>* {
+                border-bottom: 0;
+            }
+    
+            .sizes-retouch {
+                max-width: 560px;
+                margin: 2.5rem auto 0;
+    
+                p {
+                    margin: 0 0 1rem;
+                    color: $gray-dark;
+                }
+    
+                .sizes-note {
+                    margin: 0;
+                    color: $secondary-dark;
+                    font-size: 0.95rem;
+                }
+            }
+        }
+    // MARCO
+    .painting-frame {
         padding: 5rem 2rem;
-
-        .result-image {
-            padding: 1.5rem 2rem;
-        }
-
-        .result-text {
-            padding: 2rem 3rem;
-            text-align: left;
-        }
+        background-color: $primary-light;
     }
 
-                 // BLOQUE 4: MARCO
-                 .painting-frame {
-                     background-color: $primary-light;
-                     padding: 5rem 2rem;
-        
-                     .frame-image {
-                         padding: 1.5rem 2rem;
-                     }
-                 }
+    .frame-text {
+        padding: 2rem 3rem;
+        text-align: left;
+    }
 
     // FRASE FINAL
     .painting-quote {
@@ -189,40 +307,38 @@
         }
     }
 
-        .img-deco {
-    
-            padding: 0;
-            margin: 2rem 0 0 0;
-            height: auto;
-            max-height: 60%;
-            min-height: 30%;
-    
-        }
+    .img-deco {
+        margin: 1rem 0 0;
+        height: auto;
+    }
 
     .budget-section {
         margin-top: 1rem;
     }
 
-    // MÓVIL Y TABLET
+    // MÓVIL
     @media (max-width: 767.98px) {
-
         .painting-intro {
             padding: 2rem 1rem 3rem;
         }
 
-        .painting-experience {
+        .painting-experience,
+        .painting-result {
             padding: 2rem 0.5rem;
-
-            .painting-text {
-                padding: 1.5rem;
-                text-align: center;
-            }
-
-            .painting-image {
-                padding: 1rem;
-            }
         }
 
+        .painting-text,
+        .result-text,
+        .frame-text {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .painting-image,
+        .result-image,
+        .frame-image {
+            padding: 1rem;
+        }
 
         .painting-process {
             margin-top: 2rem;
@@ -238,17 +354,21 @@
             }
         }
 
-        .painting-result {
+        .painting-sizes {
+            padding-top: 3rem;
+
+            .sizes-card {
+                padding: 1rem 1.5rem;
+            }
+
+            tbody th,
+            tbody td {
+                font-size: 1.1rem;
+            }
+        }
+
+        .painting-frame {
             padding: 3rem 0.5rem;
-
-            .result-image {
-                padding: 1rem;
-            }
-
-            .result-text {
-                padding: 1.5rem;
-                text-align: center;
-            }
         }
 
         .painting-quote {
@@ -260,26 +380,27 @@
         }
     }
 
-        // ANIMACIÓN DE IMÁGENES EN TABLET Y MÓVIL
-        @media (max-width: 991.98px) {
-    
-            .image-reveal {
-                opacity: 0;
-                transform: translateX(-5rem);
-                transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-            }
-    
-            .image-reveal.is-visible {
-                opacity: 1;
-                transform: translateX(0);
-            }
+    // ANIMACIÓN DE IMÁGENES EN TABLET Y MÓVIL
+    @media (max-width: 991.98px) {
+        overflow-x: clip;
+
+        .image-reveal {
+            opacity: 0;
+            transform: translateX(40%);
+            transition: opacity 0.9s ease-out, transform 0.9s ease-out;
         }
-    
-        @media (prefers-reduced-motion: reduce) {
-            .image-reveal {
-                opacity: 1;
-                transform: none;
-                transition: none;
-            }
+
+        .image-reveal.is-visible {
+            opacity: 1;
+            transform: translateX(0);
         }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .image-reveal {
+            opacity: 1;
+            transform: none;
+            transition: none;
+        }
+    }
 }

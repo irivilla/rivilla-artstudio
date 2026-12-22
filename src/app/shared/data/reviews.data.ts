@@ -1,4 +1,5 @@
 import { Review } from '../models/review.model';
+import { SERVICIO_ID } from './servicios.data';
 
 export const REVIEWS: Review[] =
 [
@@ -9,7 +10,8 @@ export const REVIEWS: Review[] =
     "commentEn": "Thank you so much Inés for your talent and for adding such artistry and color to our wedding. It was a true pleasure to have you with us; we were delighted, and so were our guests. ❤️",
     "image":"",
     "avatarLetter":"E",
-    "avatarColor":"#5e6777"
+    "avatarColor":"#5e6777",
+    "servicioIds": [SERVICIO_ID.ILLUSTRATIONS]
   },
   {
     "author":"Sara Alonso",
@@ -18,7 +20,8 @@ export const REVIEWS: Review[] =
     "commentEn": "A wonderful artist and a delightful person! I discovered her art through TikTok and was amazed! I placed a first order with her for something very special and meaningful, and she succeeded in portraying exactly what I wanted. This made me, without a doubt, trust her again for another order, and I'm sure I will in many more!",
     "image":"",
     "avatarLetter":"S",
-    "avatarColor":"#33FF57"
+    "avatarColor":"#33FF57",
+    "servicioIds": [SERVICIO_ID.OTHER]
   },
   {
     "author":"Laura Sabalete",
@@ -27,7 +30,28 @@ export const REVIEWS: Review[] =
     "commentEn": "An incredible experience. Watching him create the painting live was fascinating, and the final result was spectacular. Thank you so much for your talent! Highly recommended!",
     "image":"", 
     "avatarLetter":"L",
-    "avatarColor":"#ce7704"
+    "avatarColor":"#ce7704",
+    "servicioIds": [SERVICIO_ID.PAINTING]
+  },
+  {
+    "author":"Mire Burgos",
+    "rating":5,
+    "comment":"Muy buena profecional se nota le gusta lo que hace estoy encantadisima con su trabajo y mi pareja aun más al ver ese cuadro tan precioso junto a su abuela que le regalé!!",
+    "commentEn": "She's a very good professional; you can tell she loves what she does. I'm absolutely delighted with her work, and my partner even more so after seeing that beautiful painting I gave her of her grandmother!",
+    "image":"", 
+    "avatarLetter":"M",
+    "avatarColor":"#717d94",
+    "servicioIds": [SERVICIO_ID.PAINTING]
+  },
+  {
+    "author":"María Delgado Macías",
+    "rating":5,
+    "comment":"Me ha parecido verdaderamente admirable su trabajo. Se percibe el amor y la pasión que siente por el arte en cada una de sus expresiones. Es impresionante la manera en la que consigue transmitir tanto a través de él. Sinceramente, me ha dejado sin palabras.",
+    "commentEn": "I found his work truly admirable. You can feel the love and passion he has for art in every expression. It's impressive how much he manages to convey through it. Honestly, it left me speechless.",
+    "image":"", 
+    "avatarLetter":"M",
+    "avatarColor":"#717d94",
+    "servicioIds": [SERVICIO_ID.PAINTING]
   },
   {
     "author":"Paola Anguita",
@@ -36,7 +60,8 @@ export const REVIEWS: Review[] =
     "commentEn": "I can only say that it's a wonderful wonder! The illustrations are beautiful, and our wedding guests felt super special. Additionally, Inés prepared a seating plan on a hand-made painting that goes directly on the wall of our house 😍 very personal service, Inés is attentive to every detail. Complete and totally recommended!",
     "image":"", 
     "avatarLetter":"P",
-    "avatarColor":"#FF33A1"
+    "avatarColor":"#FF33A1",
+    "servicioIds": [SERVICIO_ID.ILLUSTRATIONS]
   },
   {
     "author":"Marcos Ordoñez",
@@ -45,7 +70,8 @@ export const REVIEWS: Review[] =
     "commentEn": "I hired them for my wedding. All the guests were very happy, and it was a lovely touch. Excellent work.",
     "image":"",
     "avatarLetter":"M",
-    "avatarColor":"#0b6a0a"
+    "avatarColor":"#0b6a0a",
+    "servicioIds": [SERVICIO_ID.ILLUSTRATIONS]
   },
    {
     "author":"Aurora",
@@ -54,7 +80,8 @@ export const REVIEWS: Review[] =
     "commentEn": "A wonderful professional, friendly, attentive, and very good at her job. Her colleague was fantastic, and all our guests were delighted. Thank you, Inés!",
     "image":"",
     "avatarLetter":"A",
-    "avatarColor":"#231883"
+    "avatarColor":"#231883",
+    "servicioIds": [SERVICIO_ID.ILLUSTRATIONS]
   },
   {
     "author":"Martina Hristova",
@@ -63,7 +90,8 @@ export const REVIEWS: Review[] =
     "commentEn": "We found Inés after a long search, and we were so lucky! From the very first moment, she helped us with the selection process and made everything so much easier. We commissioned pre-wedding illustrations for our most important people, and they were gorgeous!",
     "image":"",
     "avatarLetter":"M",
-    "avatarColor":"#0f8cdf"
+    "avatarColor":"#0f8cdf",
+    "servicioIds": [SERVICIO_ID.ILLUSTRATIONS]
   },
   {
     "author":"Fatima VR",
@@ -72,7 +100,8 @@ export const REVIEWS: Review[] =
     "commentEn": "Hiring Inés for the Live Art at our wedding was a great decision. We are thrilled, as are our guests. It was a beautiful and very special experience, and having such a unique and personalized memento of such an important day for us is something we value greatly.",
     "image":"",
     "avatarLetter":"F",
-    "avatarColor":"#1d4138"
+    "avatarColor":"#1d4138",
+    "servicioIds": [SERVICIO_ID.ILLUSTRATIONS]
   }
 
 ]

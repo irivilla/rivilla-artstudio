@@ -7,160 +7,154 @@
     <!-- PORTADA -->
     <div class="row mt-4 mb-4 g-0">
         <div class="col-12">
-            <img class="img-fluid" src="../../../../assets/img/service/painting/cuadro_banner.webp"
+            <img class="img-fluid" src="../../../../assets/img/service/painting/cuadro_banner.webp" fetchpriority="high"
                 alt="Cuadro en vivo para bodas y eventos - Rivilla Art Studio">
         </div>
     </div>
 
     <!-- PRESENTACIÓN -->
     <section class="painting-intro">
-        <div class="row g-0 justify-content-center">
-            <div class="col-12">
-                <span class="section-eyebrow">LIVE PAINTING · {{ 'WEB.NAME' |
-                    translate }}</span>
-
-                <h1>
-                    {{ 'PAGES.LIVE-ART.PAINTING.TITLE_PAGE' | translate }}
-                </h1>
-
-                <p class="intro-text">
-                    {{ 'PAGES.LIVE-ART.PAINTING.SUBTITLE' | translate }}
-                </p>
-            </div>
-        </div>
+        <span class="section-eyebrow">{{ 'WEB.NAME' | translate }}</span>
+        <h1>{{ 'PAGES.LIVE-ART.PAINTING.TITLE_PAGE' | translate }}</h1>
+        <p class="intro-text">{{ 'PAGES.LIVE-ART.PAINTING.SUBTITLE' | translate }}</p>
     </section>
 
     <div class="container">
 
-        <!-- BLOQUE 1: EL CUADRO EN DIRECTO -->
+        <!-- BLOQUE 1 -->
         <section class="painting-experience">
             <div class="row align-items-center g-4">
-
                 <div class="col-lg-6 col-12 painting-text">
                     <span class="section-eyebrow">{{ 'PAGES.LIVE-ART.PAINTING.BLOCK1.TITLE' | translate }}</span>
-
                     <h2>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK1.SUBTITLE' | translate }}</h2>
-
-                    <p>
-                        {{ 'PAGES.LIVE-ART.PAINTING.BLOCK1.TEXT1' | translate }}
-                    </p>
-
-                    <p>
-                        {{ 'PAGES.LIVE-ART.PAINTING.BLOCK1.TEXT2' | translate }}
-                    </p>
+                    <p>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK1.TEXT1' | translate }}</p>
+                    <p>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK1.TEXT2' | translate }}</p>
                 </div>
-
                 <div class="col-lg-6 col-12 painting-image image-reveal">
                     <div class="image-frame image-frame-main">
-
                         <img src="../../../../assets/img/service/painting/cuadro1.webp"
                             alt="Proceso de pintura de un cuadro en directo para una boda">
                     </div>
                 </div>
-
             </div>
         </section>
 
-        <!-- BLOQUE 2: EL PROCESO -->
-        <section class="painting-process">
-
+        <!-- GALERÍA -->
+        <section class="painting-gallery">
             <div class="section-heading">
-                <span class="section-eyebrow"> {{ 'PAGES.LIVE-ART.PAINTING.BLOCK2.TITLE' | translate }}</span>
-                <h2>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK2.SUBTITLE' | translate }}</h2>
-                <p>
-                    {{ 'PAGES.LIVE-ART.PAINTING.BLOCK2.TEXT1' | translate }}
-                </p>
+                <span class="section-eyebrow">{{ 'PAGES.LIVE-ART.PAINTING.GALLERY.EYEBROW' | translate }}</span>
+                <h2>{{ 'PAGES.LIVE-ART.PAINTING.GALLERY.TITLE' | translate }}</h2>
             </div>
+            <ul class="gallery-list" tabindex="0"
+                [attr.aria-label]="'PAGES.LIVE-ART.PAINTING.GALLERY.TITLE' | translate">
+                @for (image of galleryImages; track image) {
+                <li>
+                    <img [src]="'assets/img/service/painting/' + image" width="600" height="800" loading="lazy"
+                        [alt]="'PAGES.LIVE-ART.PAINTING.GALLERY.ALT' | translate: { count: $index + 1 }">
+                </li>
+                }
+            </ul>
+        </section>
 
+        <!-- BLOQUE 2 -->
+        <section class="painting-process">
+            <div class="section-heading">
+                <span class="section-eyebrow">{{ 'PAGES.LIVE-ART.PAINTING.BLOCK2.TITLE' | translate }}</span>
+                <h2>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK2.SUBTITLE' | translate }}</h2>
+                <p>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK2.TEXT1' | translate }}</p>
+            </div>
             <div class="row g-0 process-cards">
-
+                @for (card of [1, 2, 3]; track card) {
                 <div class="col-lg-4 col-md-6 col-12 process-column">
                     <article class="process-card">
-                        <span class="process-number">01</span>
-                        <h3>{{ 'PAGES.LIVE-ART.PAINTING.CARD1-TITLE' | translate }}</h3>
-                        <p>
-                            {{ 'PAGES.LIVE-ART.PAINTING.CARD1-TEXT' | translate }}
-                        </p>
+                        <h3>{{ 'PAGES.LIVE-ART.PAINTING.CARD' + card + '-TITLE' | translate }}</h3>
+                        <p>{{ 'PAGES.LIVE-ART.PAINTING.CARD' + card + '-TEXT' | translate }}</p>
                     </article>
                 </div>
-
-                <div class="col-lg-4 col-md-6 col-12 process-column">
-                    <article class="process-card">
-                        <span class="process-number">02</span>
-                        <h3>{{ 'PAGES.LIVE-ART.PAINTING.CARD2-TITLE' | translate }}</h3>
-                        <p>
-                            {{ 'PAGES.LIVE-ART.PAINTING.CARD2-TEXT' | translate }}
-                        </p>
-                    </article>
-                </div>
-
-                <div class="col-lg-4 col-md-6 col-12 process-column">
-                    <article class="process-card">
-                        <span class="process-number">03</span>
-                        <h3>{{ 'PAGES.LIVE-ART.PAINTING.CARD3-TITLE' | translate }}</h3>
-                        <p>
-                            {{ 'PAGES.LIVE-ART.PAINTING.CARD3-TEXT' | translate }}
-                        </p>
-                    </article>
-                </div>
-
+                }
             </div>
         </section>
 
-        <!-- BLOQUE 3: LA OBRA TERMINADA -->
+        <!-- TAMAÑOS Y RETOQUES -->
+        <section class="painting-sizes">
+            <div class="section-heading">
+                <h2>{{ 'PAGES.LIVE-ART.PAINTING.SIZES.TITLE' | translate }}</h2>
+                <p>{{ 'PAGES.LIVE-ART.PAINTING.SIZES.INTRO' | translate }}</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                @for (group of sizeGroups; track group.key) {
+                <div class="col-lg-6 col-12">
+                    <div class="sizes-card">
+                        <h3>{{ 'PAGES.LIVE-ART.PAINTING.SIZES.' + group.key + '_TITLE' | translate }}</h3>
+                        <p class="sizes-desc">{{ 'PAGES.LIVE-ART.PAINTING.SIZES.' + group.key + '_DESC' | translate }}
+                        </p>
+                        <table>
+                            <caption class="visually-hidden">
+                                {{ 'PAGES.LIVE-ART.PAINTING.SIZES.' + group.key + '_TITLE' | translate }}
+                            </caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">{{ 'PAGES.LIVE-ART.PAINTING.SIZES.COL_SIZE' | translate }}</th>
+                                    <th scope="col">{{ 'PAGES.LIVE-ART.PAINTING.SIZES.COL_NOTE' | translate }}</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @for (size of group.sizes; track size.cm) {
+                                <tr>
+                                    <th scope="row">{{ size.cm }} cm</th>
+                                    <td>{{ 'PAGES.LIVE-ART.PAINTING.SIZES.NOTES.' + size.note | translate }}</td>
+                                </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                }
+            </div>
+
+            <div class="sizes-retouch">
+                <p class="sizes-note">{{ 'PAGES.LIVE-ART.PAINTING.SIZES.NOTE' | translate }}</p>
+            </div>
+        </section>
+
+        <!-- BLOQUE 3 -->
         <section class="painting-result">
             <div class="row align-items-center g-4">
-
                 <div class="col-lg-6 col-12 result-image image-reveal">
                     <div class="image-frame image-frame-result">
-                        <img src="../../../../assets/img/service/painting/cuadro2.webp"
+                        <img src="../../../../assets/img/service/painting/cuadro2.webp" loading="lazy"
                             alt="Obra terminada de una pintura en directo para una boda">
                     </div>
                 </div>
-
                 <div class="col-lg-6 col-12 result-text">
                     <span class="section-eyebrow">{{ 'PAGES.LIVE-ART.PAINTING.BLOCK3.TITLE' | translate }}</span>
-
                     <h2>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK3.SUBTITLE' | translate }}</h2>
-
-                    <p>
-                        {{ 'PAGES.LIVE-ART.PAINTING.BLOCK3.TEXT1' | translate }}
-                    </p>
-
-                    <p>
-                        {{ 'PAGES.LIVE-ART.PAINTING.BLOCK3.TEXT2' | translate }}
-                    </p>
+                    <p>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK3.TEXT1' | translate }}</p>
+                    <p>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK3.TEXT2' | translate }}</p>
                 </div>
-
             </div>
         </section>
     </div>
-    <!-- BLOQUE 4: Marco-->
+
+    <!-- BLOQUE 4: MARCO -->
     <section class="painting-frame">
         <div class="row align-items-center g-0">
-
             <div class="col-lg-6 col-12 frame-text">
                 <span class="section-eyebrow">{{ 'PAGES.LIVE-ART.PAINTING.BLOCK4.TITLE' | translate }}</span>
-
                 <h2>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK4.SUBTITLE' | translate }}</h2>
-
-                <p>
-                    {{ 'PAGES.LIVE-ART.PAINTING.BLOCK4.TEXT1' | translate }}
-                </p>
-                <p>
-                    {{ 'PAGES.LIVE-ART.PAINTING.BLOCK4.TEXT2' | translate }}
-                </p>
-
-
+                <p>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK4.TEXT1' | translate }}</p>
+                <p>{{ 'PAGES.LIVE-ART.PAINTING.BLOCK4.TEXT2' | translate }}</p>
             </div>
             <div class="col-lg-6 col-12 frame-image image-reveal">
                 <div class="image-frame image-frame-delivery">
-                    <img src="../../../../assets/img/service/painting/cuadro3.webp"
+                    <img src="../../../../assets/img/service/painting/cuadro3.webp" loading="lazy"
                         alt="Cuadro pintado en directo y presentado con su marco">
                 </div>
             </div>
         </div>
     </section>
+
     <div class="container">
         <!-- PRESUPUESTO -->
         <section class="row g-0 budget-section"
@@ -172,22 +166,21 @@
 
         <div class="row g-0">
             <div class="col-12">
-                <img src="../../../assets/img/deco/flor1_doble.webp" alt="flor decorativa" class="img-fluid img-deco"
-                    fetchpriority="high">
+                <img src="../../../assets/img/deco/flor1_doble.webp" alt="" class="img-fluid img-deco" loading="lazy">
             </div>
         </div>
+
+        <section class="reviews-section" aria-label="Opiniones de clientes">
+            <app-reviews [servicioId]="servicioId" [maxReviews]="3"></app-reviews>
+        </section>
+
 
 
         <!-- CIERRE -->
         <section class="painting-quote">
-            <p>
-                {{ 'PAGES.LIVE-ART.PAINTING.FRASE' | translate }}
-            </p>
+            <p>{{ 'PAGES.LIVE-ART.PAINTING.FRASE' | translate }}</p>
             <span>{{ 'PAGES.LIVE-ART.PAINTING.AUTOR' | translate }}</span>
         </section>
-
     </div>
-
-
 
 </div>

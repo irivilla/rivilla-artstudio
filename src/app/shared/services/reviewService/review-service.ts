@@ -8,13 +8,19 @@ import { Review } from '../../models/review.model.js';
 export class ReviewService {
   constructor() {}
 
-getReviews() {
-    // Simulate an asynchronous operation, e.g., fetching data from an API
-    return new Promise<Review[]>((resolve) => {
-      setTimeout(() => {
+getReviews(servicioId?: number): Promise<Review[]> {
+  return new Promise<Review[]>((resolve) => {
+    setTimeout(() => {
+      if (servicioId === undefined) {
         resolve(REVIEWS);
-      }, 100); // Simulate a delay of 100ms
-    });
+        return;
+      }
 
+      const delServicio = REVIEWS.filter(review => review.servicioIds?.includes(servicioId));
+
+      // Si el servicio aún no tiene reseñas propias, mostramos las generales
+      resolve(delServicio.length > 0 ? delServicio : REVIEWS);
+    }, 100);
+  });
 }
 }
