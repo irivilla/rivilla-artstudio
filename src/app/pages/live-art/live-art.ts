@@ -3,12 +3,12 @@ import {CommonModule} from '@angular/common';
 import {TranslateModule, LangChangeEvent} from '@ngx-translate/core';
 import {Subscription} from 'rxjs';
 import { CardService } from "../../shared/components/card-service/card-service";
-import { Button } from "../../shared/components/button/button";
 import {LanguageService} from '../../shared/services/languageService/language-service';
 import { Breadcrumb } from '../../shared/components/breadcrumb/breadcrumb';
+
 @Component({
   selector: 'app-live-art',
-  imports: [CommonModule, TranslateModule, CardService, Breadcrumb ],
+  imports: [CommonModule, TranslateModule, CardService, Breadcrumb],
   templateUrl: './live-art.html',
   styleUrl: './live-art.scss'
 })
@@ -19,6 +19,9 @@ export class LiveArt implements OnInit{
 
   private langChangeSub!: Subscription;
     cards: { title: string, subtitle: string, image: string, route:string }[] = [];
+
+readonly guide = ['ILLUSTRATIONS', 'PAINTING', 'SILHOUETTES'];
+
 
 ngOnInit(): void {
     
@@ -37,6 +40,8 @@ ngOnInit(): void {
       this.defineCards();
     });
   }
+
+
 
  
    defineCards() : void { 

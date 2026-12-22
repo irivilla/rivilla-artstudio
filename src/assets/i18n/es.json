@@ -57,6 +57,16 @@
     "LIVE-ART": {
       "TITLE": "LIVE ART",
       "SUBTITLE": "Consulta nuestras opciones de arte en vivo",
+      "DISCOVER": "Descubrir",
+      "GUIDE": {
+        "TITLE": "¿No sabéis cuál elegir?",
+        "INTRO": "Según lo que imaginéis para vuestro día.",
+        "ILLUSTRATIONS": "Un recuerdo para cada invitado",
+        "PAINTING": "Una obra para los protagonistas",
+        "SILHOUETTES": "Un detalle clásico y delicado",
+        "NOTE": "Y si os gustan varios, podemos combinarlos."
+      },
+
       "ILLUSTRATIONS": {
         "TITLE": "ILUSTRACIONES",
         "SUBTITLE": "Ilustraciones personalizadas de tus invitados en vivo para bodas y eventos",

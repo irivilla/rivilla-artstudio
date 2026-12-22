@@ -82,6 +82,16 @@
         line-height: 1.5;
         text-wrap: balance;
     }
+    
+        &__cta {
+            display: inline-block;
+            margin-top: 1rem;
+            padding-bottom: 0.2rem;
+            border-bottom: 1px solid rgba(#fff, 0.8);
+            color: #fff;
+            font-size: 0.85rem;
+            letter-spacing: 0.12rem;
+        }
 
     &:focus-visible {
         outline: 3px solid $primary-dark;
@@ -143,7 +153,7 @@
 
 @media (max-width: 1023px) {
     :host {
-        transform: translateY(20rem);
+        transform: translateY(3rem);
         opacity: 0;
         transition:
             transform 0.45s ease-out,

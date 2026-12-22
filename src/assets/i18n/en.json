@@ -56,6 +56,15 @@
     "LIVE-ART": {
       "TITLE": "LIVE-ART",
       "SUBTITLE": "Check out our live art options",
+      "DISCOVER": "Discover",
+      "GUIDE": {
+        "TITLE": "Not sure which to choose?",
+        "INTRO": "It depends on what you imagine for your day.",
+        "ILLUSTRATIONS": "A keepsake for every guest",
+        "PAINTING": "A piece for the protagonists",
+        "SILHOUETTES": "A classic, delicate touch",
+        "NOTE": "And if you like more than one, we can combine them."
+      },
       "ILLUSTRATIONS": {
         "TITLE": "ILUSTRATIONS",
         "TITLE_PAGE": "LIVE ILLUSTRATIONS",

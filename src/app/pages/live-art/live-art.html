@@ -4,23 +4,40 @@
     </div>
 
     <div class="row g-0">
-
         <div class="col-12 title-live-art">
-            <h1>
-                {{ 'PAGES.LIVE-ART.TITLE' | translate }}
-            </h1>
-
-            <h3>{{ 'PAGES.LIVE-ART.SUBTITLE' | translate }}</h3>
+            <span class="section-eyebrow">{{ 'WEB.NAME' | translate }}</span>
+            <h1>{{ 'PAGES.LIVE-ART.TITLE' | translate }}</h1>
+            <p class="intro-text">{{ 'PAGES.LIVE-ART.SUBTITLE' | translate }}</p>
         </div>
     </div>
 
     <div class="row g-0 row-cards">
         <div class="col-12 card-service" *ngFor="let card of cards; let i = index">
             <app-card-service [title]="card.title" [subtitle]="card.subtitle" [imageSrc]="card.image"
-                [route]="card.route" [animationIndex]="i"></app-card-service>
+                [route]="card.route" [animationIndex]="i"
+                [ctaText]="'PAGES.LIVE-ART.DISCOVER' | translate"></app-card-service>
         </div>
     </div>
 
+    <!-- GUÍA DE ELECCIÓN -->
+    <section class="live-art-guide">
+        <h2>{{ 'PAGES.LIVE-ART.GUIDE.TITLE' | translate }}</h2>
+        <p>{{ 'PAGES.LIVE-ART.GUIDE.INTRO' | translate }}</p>
 
+        <ul class="guide-list">
+            @for (item of guide; track item) {
+            <li>
+                <span class="guide-need">{{ 'PAGES.LIVE-ART.GUIDE.' + item | translate }}</span>
+                <span class="guide-service">{{ 'PAGES.LIVE-ART.' + item + '.TITLE' | translate }}</span>
+            </li>
+            }
+        </ul>
+
+        <p class="guide-note">{{ 'PAGES.LIVE-ART.GUIDE.NOTE' | translate }}</p>
+    </section>
+
+    <div class="container d-flex justify-content-center mb-5">
+        <img src="../../../assets/img/deco/flor1_doble.webp" alt="" class="img-fluid img-deco" loading="lazy">
+    </div>
 
 </div>

@@ -3,9 +3,92 @@
 @import '../../../styles/base/typography.scss';
 
 .title-live-art {
-    text-align: center;
     margin-bottom: 2rem;
+    padding: 0 1rem;
+    text-align: center;
     color: $primary-dark;
+
+    .section-eyebrow {
+        display: block;
+        margin-bottom: 1rem;
+        color: $secondary-dark;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.2rem;
+    }
+
+    .intro-text {
+        max-width: 750px;
+        margin: 1rem auto 0;
+        color: $gray-dark;
+        font-size: 1.1rem;
+        line-height: 1.8;
+    }
+}
+
+.live-art-guide {
+    max-width: 700px;
+    margin: 4rem auto 2rem;
+    padding: 0 1rem;
+    text-align: center;
+
+    h2 {
+        color: $primary-dark;
+    }
+
+    p {
+        color: $gray-dark;
+        line-height: 1.8;
+    }
+
+    .guide-list {
+        margin: 2rem 0 1.5rem;
+        padding: 0;
+        list-style: none;
+        text-align: left;
+    }
+
+        li {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 1.1rem 0;
+            border-bottom: 1px dotted rgba($secondary-dark, 0.5);
+        }
+    
+        li:last-child {
+            border-bottom: 0;
+        }
+    
+        .guide-need {
+            color: $primary-dark;
+            font-family: $subtitle-font-family;
+            font-size: 1.2rem;
+        }
+    
+        .guide-service {
+            color: $secondary-dark;
+            font-size: 0.8rem;
+            letter-spacing: 0.15rem;
+            white-space: nowrap;
+        }
+
+    @media (max-width: 575px) {
+        margin-top: 3rem;
+
+        li {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.3rem;
+            }
+    }
+}
+
+.img-deco {
+    margin: 1rem 0 0;
+    height: auto;
+    max-width: 12rem;
 }
 
 .row-cards {
