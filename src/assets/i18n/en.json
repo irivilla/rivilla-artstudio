@@ -51,12 +51,20 @@
         "EYEBROW": "RIVILLA art studio",
         "TITLE": "LIVE ART",
         "DESCRIPTION": "Live illustration, bespoke artwork for weddings and private events in Castilla-La Mancha and Madrid"
+      },
+      "META": {
+        "TITLE": "Live Art for weddings and events | Rivilla Art Studio",
+        "DESCRIPTION": "Live illustration, bespoke artwork for weddings and private events in Castilla-La Mancha and Madrid. Rivilla Art Studio, Puertollano (Ciudad Real)."
       }
     },
     "LIVE-ART": {
       "TITLE": "LIVE-ART",
       "SUBTITLE": "Check out our live art options",
       "DISCOVER": "Discover",
+      "META": {
+        "TITLE": "Live Art for weddings and events | Rivilla Art Studio",
+        "DESCRIPTION": "Live illustration, bespoke artwork for weddings and private events in Castilla-La Mancha and Madrid. Rivilla Art Studio, Puertollano (Ciudad Real)."
+      },
       "GUIDE": {
         "TITLE": "Not sure which to choose?",
         "INTRO": "It depends on what you imagine for your day.",
@@ -70,6 +78,10 @@
         "TITLE_PAGE": "LIVE ILLUSTRATIONS",
         "SUBTITLE": "Custom illustrations of your guests live for weddings and events",
         "SUBTITLE_PAGE": "Custom illustrations handmade in watercolor of your guests",
+        "META": {
+          "TITLE": "Guest illustrations for weddings and events | Rivilla Art Studio",
+          "DESCRIPTION": "Custom illustrations of your guests live for weddings and events. Handmade in watercolor. Rivilla Art Studio, Puertollano (Ciudad Real)."
+        },
         "BLOCK1": {
           "TITLE": "ENJOY A UNIQUE EXPERIENCE",
           "SUBTITLE": "An original gift to surprise your guests",
@@ -123,6 +135,10 @@
       "PAINTING": {
         "TITLE": "PAINTINGS",
         "SUBTITLE": "Live painting sessions for weddings and events",
+        "META": {
+          "TITLE": "Live painting for weddings and events | Rivilla Art Studio",
+          "DESCRIPTION": "Live painting of the protagonists of a wedding or event, painted on canvas during the celebration. Rivilla Art Studio, Puertollano (Ciudad Real)."
+        },
         "TITLE_PAGE": "LIVE PAINTING",
         "BLOCK1": {
           "TITLE": "A REAL-TIME PAINTING EXPERIENCE",
@@ -184,6 +200,10 @@
       "SILHOUETTES": {
         "TITLE": "SILHOUETTES",
         "SUBTITLE": "Victorian-style live silhouettes for weddings and events",
+        "META": {
+          "TITLE": "Victorian silhouettes for weddings and events | Rivilla Art Studio",
+          "DESCRIPTION": "Victorian-style live silhouettes of your guests for weddings and events. Handmade with paper and black ink. Rivilla Art Studio, Puertollano (Ciudad Real)."
+        },
         "TITLE_PAGE": "VICTORIAN SILHOUETTES",
         "BLOCK1": {
           "TITLE": "AN ARTWORK WITH A STORY",

@@ -45,6 +45,7 @@
       "TITLE": "Inicio",
       "SLOGAN1": "Dos años creando recuerdos inolvidables con más de 40 bodas y eventos acompañados de mucho arte en vivo",
       "SLOGAN2": "Deja que el arte en vivo eleve tus celebraciones",
+
       "SERVICES-TITLE": "SERVICIOS DESTACADOS",
       "QUESTIONS": "PREGUNTAS FRECUENTES",
       "REVIEWS": "RESEÑAS",
@@ -52,12 +53,20 @@
         "EYEBROW": "RIVILLA art studio",
         "TITLE": "ARTE EN VIVO",
         "DESCRIPTION": "Ilustraciones personalizadas y papelería para bodas y eventos privados en Castilla-La Mancha y Madrid"
+      },
+      "META": {
+        "TITLE": "Arte para bodas y eventos | Rivilla Art Studio",
+        "DESCRIPTION": "Ilustraciones personalizadas y papelería para bodas y eventos privados en Castilla-La Mancha y Madrid. Rivilla Art Studio, Puertollano (Ciudad Real)."
       }
     },
     "LIVE-ART": {
       "TITLE": "LIVE ART",
       "SUBTITLE": "Consulta nuestras opciones de arte en vivo",
       "DISCOVER": "Descubrir",
+      "META": {
+        "TITLE": "Arte en vivo para bodas y eventos | Rivilla Art Studio",
+        "DESCRIPTION": "Ilustraciones personalizadas y obras de arte en directo para bodas y eventos privados en Castilla-La Mancha y Madrid. Rivilla Art Studio, Puertollano (Ciudad Real)."
+      },
       "GUIDE": {
         "TITLE": "¿No sabéis cuál elegir?",
         "INTRO": "Según lo que imaginéis para vuestro día.",
@@ -70,6 +79,10 @@
       "ILLUSTRATIONS": {
         "TITLE": "ILUSTRACIONES",
         "SUBTITLE": "Ilustraciones personalizadas de tus invitados en vivo para bodas y eventos",
+        "META": {
+          "TITLE": "Ilustraciones de invitados para bodas y eventos | Rivilla Art Studio",
+          "DESCRIPTION": "Ilustraciones personalizadas de tus invitados en vivo para bodas y eventos. Hechas a mano en acuarela. Rivilla Art Studio, Puertollano (Ciudad Real)."
+        },
         "TITLE_PAGE": "ILUSTRACIONES EN VIVO",
         "SUBTITLE_PAGE": "Ilustraciones personalizadas artesanales en acuarela de tus invitados",
         "BLOCK1": {
@@ -126,6 +139,10 @@
       "PAINTING": {
         "TITLE": "CUADROS",
         "SUBTITLE": "Cuadros de los protagonistas en vivo para bodas y eventos",
+        "META": {
+          "TITLE": "Cuadro en vivo para bodas y eventos | Rivilla Art Studio",
+          "DESCRIPTION": "Cuadro en vivo de los protagonistas de una boda o evento, pintado sobre lienzo en directo durante la celebración. Rivilla Art Studio, Puertollano (Ciudad Real)."
+        },
         "TITLE_PAGE": "CUADRO EN VIVO",
         "BLOCK1": {
           "TITLE": "UNA OBRA DE ARTE EN DIRECTO",
@@ -187,6 +204,10 @@
       "SILHOUETTES": {
         "TITLE": "SILUETAS",
         "SUBTITLE": "Siluetas en vivo a estilo victoriano para bodas y eventos",
+        "META": {
+          "TITLE": "Siluetas victorianas en vivo para bodas y eventos | Rivilla Art Studio",
+          "DESCRIPTION": "Siluetas victorianas en vivo de tus invitados para bodas y eventos. Hechas a mano con papel y tinta negra. Rivilla Art Studio, Puertollano (Ciudad Real)."
+        },
         "TITLE_PAGE": "SILUETAS VICTORIANAS",
         "BLOCK1": {
           "TITLE": "UN RETRATO CON HISTORIA",
