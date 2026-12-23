@@ -1,35 +1,44 @@
 <div class="wrapper">
-
     <div class="row">
         <app-breadcrumb></app-breadcrumb>
+    </div>
+
+    <div class="row g-0">
         <div class="col-12 title-invitaciones">
-            <h1>
-                {{ 'PAGES.INVITATIONS.TITLE' | translate }}
-            </h1>
-            <h3>
-                {{ 'PAGES.INVITATIONS.SUBTITLE' | translate }}
-            </h3>
+            <span class="section-eyebrow">{{ 'WEB.NAME' | translate }}</span>
+            <h1>{{ 'PAGES.INVITATIONS.TITLE' | translate }}</h1>
+            <p class="intro-text">{{ 'PAGES.INVITATIONS.SUBTITLE' | translate }}</p>
         </div>
     </div>
 
-    <div class="row justify-content-center g-4 m-1 row-cards">
-        <div class="col-5 col-sm-10 col-md-8 col-lg-6 col-xl-5 card-service" *ngFor="let card of cards">
+    <div class="row g-0 row-cards">
+        @for (card of cards; track card.route; let i = $index) {
+        <div class="col-12 card-service">
             <app-card-service [title]="card.title" [subtitle]="card.subtitle" [imageSrc]="card.image"
-                [route]="card.route"></app-card-service>
+                [route]="card.route" [animationIndex]="i"
+                [ctaText]="'PAGES.INVITATIONS.DISCOVER' | translate"></app-card-service>
         </div>
+        }
     </div>
 
-    <div class="row">
-        <div class="col-12 d-flex justify-content-center mb-5">
-            <div class="card card-contact w-50">
-                <div class="card-body">
-                    <h5 class="card-title">Card title</h5>
-                    <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
-                    <app-button class="m-2" type="primary" [text]="'BOTON'"></app-button>
-                    <app-button class="m-2" type="secondary" [text]="'BOTON 2'"></app-button>
-                </div>
-            </div>
+    <!-- GUÍA DE ELECCIÓN -->
+    <section class="invitaciones-guide">
+        <h2>{{ 'PAGES.INVITATIONS.GUIDE.TITLE' | translate }}</h2>
+        <p>{{ 'PAGES.INVITATIONS.GUIDE.INTRO' | translate }}</p>
 
-        </div>
+        <ul class="guide-list">
+            @for (item of guide; track item) {
+            <li>
+                <span class="guide-need">{{ 'PAGES.INVITATIONS.GUIDE.' + item | translate }}</span>
+                <span class="guide-service">{{ 'PAGES.INVITATIONS.' + item + '.TITLE' | translate }}</span>
+            </li>
+            }
+        </ul>
+
+        <p>{{ 'PAGES.INVITATIONS.GUIDE.NOTE' | translate }}</p>
+    </section>
+
+    <div class="container d-flex justify-content-center mb-5">
+        <img src="../../../assets/img/deco/flor1_doble.webp" alt="" class="img-fluid img-deco" loading="lazy">
     </div>
 </div>

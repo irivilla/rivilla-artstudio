@@ -227,13 +227,76 @@
     },
     "INVITATIONS": {
       "TITLE": "INVITATIONS",
+      "SUBTITLE": "Unique invitations to announce your day, on paper or online.",
+      "DISCOVER": "Discover",
+      "META": {
+        "TITLE": "Custom wedding invitations | Rivilla Art Studio",
+        "DESCRIPTION": "Custom invitations for weddings and events, on paper or online, with the artistic touch of Rivilla Art Studio. Based in Puertollano (Ciudad Real), Spain."
+      },
       "PAPER": {
         "TITLE": "PAPER",
-        "SUBTITLE": "Custom paper invitations for weddings and events"
+        "SUBTITLE": "Custom paper invitations for weddings and events",
+        "TITLE_PAGE": "PAPER INVITATIONS",
+        "INTRO": "Custom paper invitations for weddings and events",
+        "META": {
+          "TITLE": "Custom paper wedding invitations | Rivilla Art Studio",
+          "DESCRIPTION": "Custom paper wedding invitations, illustrated in watercolor and handmade. Rivilla Art Studio, Puertollano (Ciudad Real). Shipping to all of Spain."
+        },
+        "BLOCK1": {
+          "TITLE": "HANMADE",
+          "SUBTITLE": "A invitation that already tells your story",
+          "TEXT1": "We design each invitation from scratch, illustrated in watercolor and adapted to your style. We don't start from templates: we draw our own resources so the result is truly yours.",
+          "TEXT2": "We use high-quality paper and work very manually, with a lot of care, because it's the first thing your guests will know about your day."
+        },
+        "STEPS": {
+          "TITLE": "This is how we create your invitation",
+          "TITLE1": "Your identity",
+          "TEXT1": "We look for what represents you best: your story, the location, and the style of your celebration.",
+          "TITLE2": "The colors",
+          "TEXT2": "We choose the most suitable palette for your celebration.",
+          "TITLE3": "The watercolor",
+          "TEXT3": "We paint the illustration that best represents you, with resources drawn specifically for you."
+        },
+        "OPTIONS": {
+          "TITLE": "Choose your format",
+          "INTRO": "All are fully customizable. These are the options.",
+          "COL_TYPE": "Format",
+          "COL_INCLUDES": "Includes",
+          "SIMPLE_NAME": "Simple",
+          "SIMPLE_TEXT": "The illustrated invitation.",
+          "ENVELOPE_NAME": "With customized envelope",
+          "ENVELOPE_TEXT": "The invitation and a customized envelope.",
+          "MAP_NAME": "With envelope and directions",
+          "MAP_TEXT": "Customized envelope and information to reach the location.",
+          "DIECUT_NAME": "Die-cut",
+          "DIECUT_TEXT": "With a custom shape, cut following the design.",
+          "NOTE": "We ship to all of Spain. The date is reserved with a 20% deposit."
+        },
+        "TIMING": {
+          "EYEBROW": "RECOMMENDED ADVANCE BOOKING",
+          "BIG": "12 months",
+          "TEXT": "We recommend booking at least 10-12 months in advance. The paper is of high quality and the process is very manual, so each invitation deserves its time.",
+          "TIPS_TITLE": "To start off on the right foot",
+          "TIP1": "Make sure you have the date and location of the celebration clear.",
+          "TIP2": "Tell us about your style, colors, and details that represent you.",
+          "TIP3": "Calculate the number of invitations and order a few extra."
+        },
+        "GALLERY": { "TITLE": "Our Invitations" },
+        "PACK": {
+          "TEXT": "Are you also interested in the web invitation? If you order both together, you get a promotion.",
+          "LINK": "View web invitations"
+        }
       },
       "DIGITAL": {
         "TITLE": "DIGITAL",
         "SUBTITLE": "Custom web invitations for weddings and events"
+      },
+      "GUIDE": {
+        "TITLE": "Paper or digital?",
+        "INTRO": "It depends on how you want it to reach your guests.",
+        "PAPER": "Traditional and elegant, a tangible memory",
+        "DIGITAL": "Comodity and simplicity for sending",
+        "NOTE": "And if you like both, we can combine them."
       }
     },
     "CRAFT": {

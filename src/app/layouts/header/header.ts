@@ -30,6 +30,7 @@ export class Header implements OnInit, OnDestroy {
     // Estado del menú móvil
     public menuOpen = false;
     public liveArtOpen = false;
+    public invitationsOpen = false;
 
     private routerSubscription?: Subscription;
 
@@ -80,12 +81,17 @@ export class Header implements OnInit, OnDestroy {
     closeMenu(): void {
         this.menuOpen = false;
         this.liveArtOpen = false;
+        this.invitationsOpen = false;
     }
 
     // Abrir y cerrar el submenú Live Art
     toggleLiveArt(): void {
         this.liveArtOpen = !this.liveArtOpen;
     }
+ // Abrir y cerrar el submenú Invitaciones
+    toggleInvitations(): void {
+  this.invitationsOpen = !this.invitationsOpen;
+}
 
     // Cerrar el menú al pulsar Escape
     @HostListener('document:keydown.escape')

@@ -229,13 +229,76 @@
     },
     "INVITATIONS": {
       "TITLE": "INVITACIONES",
+      "SUBTITLE": "Invitaciones únicas para anunciar vuestro día, en papel o en formato web.",
+      "DISCOVER": "Descubrir",
+      "META": {
+        "TITLE": "Invitaciones de boda personalizadas | Rivilla Art Studio",
+        "DESCRIPTION": "Invitaciones personalizadas para bodas y eventos, en papel o en formato web, con la sensibilidad artística de Rivilla Art Studio. Estudio en Puertollano (Ciudad Real)."
+      },
       "PAPER": {
         "TITLE": "PAPEL",
-        "SUBTITLE": "Invitaciones personalizadas en papel para bodas y eventos"
+        "SUBTITLE": "Invitaciones de papel personalizadas para bodas y eventos",
+        "TITLE_PAGE": "INVITACIONES DE PAPEL",
+        "INTRO": "Invitaciones ilustradas en acuarela y adaptadas a vuestra historia, para que cada detalle refleje vuestra esencia.",
+        "META": {
+          "TITLE": "Invitaciones de boda de papel en acuarela | Rivilla Art Studio",
+          "DESCRIPTION": "Invitaciones de boda de papel totalmente personalizadas, ilustradas en acuarela y hechas a mano. Rivilla Art Studio, Puertollano (Ciudad Real). Envíos a toda España."
+        },
+        "BLOCK1": {
+          "TITLE": "HECHAS A MANO",
+          "SUBTITLE": "Una invitación que ya cuenta vuestra historia",
+          "TEXT1": "Diseñamos cada invitación desde cero, ilustrada en acuarela y adaptada a vuestro estilo. No partimos de plantillas: dibujamos recursos propios para que el resultado sea de verdad vuestro.",
+          "TEXT2": "Usamos papel de alta calidad y trabajamos de forma muy manual, con mucho mimo, porque es lo primero que vuestros invitados conocerán de vuestro día."
+        },
+        "STEPS": {
+          "TITLE": "Así creamos vuestra invitación",
+          "TITLE1": "Vuestra identidad",
+          "TEXT1": "Buscamos aquello que más os representa: vuestra historia, el lugar y el estilo de vuestra celebración.",
+          "TITLE2": "Los colores",
+          "TEXT2": "Elegimos la paleta más adecuada para vuestra celebración.",
+          "TITLE3": "La acuarela",
+          "TEXT3": "Pintamos la ilustración que mejor os represente, con recursos dibujados para vosotros."
+        },
+        "OPTIONS": {
+          "TITLE": "Elegid vuestro formato",
+          "INTRO": "Todas se personalizan por completo. Estas son las opciones.",
+          "COL_TYPE": "Formato",
+          "COL_INCLUDES": "Incluye",
+          "SIMPLE_NAME": "Simple",
+          "SIMPLE_TEXT": "La invitación ilustrada.",
+          "ENVELOPE_NAME": "Con sobre personalizado",
+          "ENVELOPE_TEXT": "La invitación y un sobre diseñado a juego.",
+          "MAP_NAME": "Con sobre y cómo llegar",
+          "MAP_TEXT": "Sobre personalizado y la información para llegar al lugar.",
+          "DIECUT_NAME": "Troquelada",
+          "DIECUT_TEXT": "Con forma propia, recortada siguiendo el diseño.",
+          "NOTE": "Enviamos a toda España. La fecha se reserva con un anticipo del 20 %."
+        },
+        "TIMING": {
+          "EYEBROW": "ANTELACIÓN RECOMENDADA",
+          "BIG": "12 meses",
+          "TEXT": "Os recomendamos encargarlas con al menos 10-12 meses de antelación. El papel es de alta calidad y el proceso muy manual, y cada invitación merece su tiempo.",
+          "TIPS_TITLE": "Para empezar con buen pie",
+          "TIP1": "Tened claros la fecha y el lugar de la celebración.",
+          "TIP2": "Contadnos vuestro estilo, vuestros colores y los detalles que os representan.",
+          "TIP3": "Calculad el número de invitaciones y contad alguna de más."
+        },
+        "GALLERY": { "TITLE": "Nuestras invitaciones" },
+        "PACK": {
+          "TEXT": "¿Os interesa también la invitación web? Si pedís las dos juntas, tenéis una promoción.",
+          "LINK": "Ver invitaciones web"
+        }
       },
       "DIGITAL": {
         "TITLE": "DIGITAL",
-        "SUBTITLE": "Invitaciones personalizadas en formato digital para bodas y eventos"
+        "SUBTITLE": "Invitaciones web personalizadas para bodas y eventos"
+      },
+      "GUIDE": {
+        "TITLE": "¿Papel o digital?",
+        "INTRO": "Depende de cómo queráis que lleguen a vuestros invitados.",
+        "PAPER": "Un detalle tradicional para el recuerdo",
+        "DIGITAL": "Comodidad y sencillez para el envío",
+        "NOTE": "Y si os gustan los dos, podemos combinarlos."
       }
     },
     "CRAFT": {

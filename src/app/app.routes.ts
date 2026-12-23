@@ -38,15 +38,15 @@ export const routes: Routes = [
     /* { path: 'papeleria/seating-plan',
         loadComponent: () => import('./pages/papeleria/seating-plan/seating-plan').then(m => m.SeatingPlan)
     }, */
-    /* { path: 'invitaciones', component: Invitaciones }, */
+    { path: 'invitaciones', component: Invitaciones }, 
     { path: 'invitaciones', component: Error }, 
 
-   /*  { path: 'invitaciones/papel',
+   { path: 'invitaciones/papel',
         loadComponent: () => import('./pages/invitaciones/papel/papel').then(m => m.Papel)
     },
-    { path: 'invitaciones/web',
+    /* { path: 'invitaciones/web',
         loadComponent: () => import('./pages/invitaciones/web/web').then(m => m.Web)
-    }, */
+    },  */
     /* { path: 'encargos', component: Encargos }, */
     { path: 'encargos', component: Error },
     /* { path: 'eventos', component: Events }, */

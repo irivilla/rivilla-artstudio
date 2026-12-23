@@ -76,11 +76,41 @@
                             </li>
 
                             <!-- INVITACIONES -->
-                            <li class="nav-item">
-                                <a class="nav-link menu-a" [routerLink]="'/invitaciones'" routerLinkActive="active-link"
-                                    [routerLinkActiveOptions]="{ exact: false }" (click)="closeMenu()">
-                                    {{ 'MENU.INVITATIONS' | translate }}
-                                </a>
+                            <li class="nav-item live-art-item">
+
+                                <div class="nav-link-row">
+                                    <a class="nav-link menu-a" [routerLink]="'/invitaciones'"
+                                        routerLinkActive="active-link" [routerLinkActiveOptions]="{ exact: false }"
+                                        (click)="closeMenu()">
+                                        {{ 'MENU.INVITATIONS' | translate }}
+                                    </a>
+
+                                    <button class="submenu-toggle" type="button"
+                                        aria-label="Desplegar opciones de Invitaciones"
+                                        [attr.aria-expanded]="invitationsOpen" (click)="toggleInvitations()">
+                                        <span></span>
+                                    </button>
+                                </div>
+
+                                <!-- Submenú -->
+                                <ul class="submenu" [class.submenu-open]="invitationsOpen">
+
+                                    <li>
+                                        <a [routerLink]="'/invitaciones/papel'" routerLinkActive="active-link"
+                                            (click)="closeMenu()">
+                                            {{ 'PAGES.INVITATIONS.PAPER.TITLE' | translate }}
+                                        </a>
+                                    </li>
+
+                                    <!-- Activar cuando exista la ruta /invitaciones/web
+                                    <li>
+                                        <a [routerLink]="'/invitaciones/web'" routerLinkActive="active-link" (click)="closeMenu()">
+                                            {{ 'PAGES.INVITATIONS.DIGITAL.TITLE' | translate }}
+                                        </a>
+                                    </li>
+                                    -->
+
+                                </ul>
                             </li>
 
                             <!-- PAPELERÍA -->
