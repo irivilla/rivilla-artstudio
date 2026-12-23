@@ -5,6 +5,7 @@ import {Subscription} from 'rxjs';
 import { CardService } from "../../shared/components/card-service/card-service";
 import {LanguageService} from '../../shared/services/languageService/language-service';
 import { Breadcrumb } from '../../shared/components/breadcrumb/breadcrumb';
+import { SeoService } from '../../shared/services/seoService/seo-service';
 
 @Component({
   selector: 'app-live-art',
@@ -14,7 +15,7 @@ import { Breadcrumb } from '../../shared/components/breadcrumb/breadcrumb';
 })
 export class LiveArt implements OnInit{
 
-  constructor(private languageService: LanguageService) {}
+  constructor(private languageService: LanguageService, private seo: SeoService) {}
 
 
   private langChangeSub!: Subscription;
@@ -24,12 +25,18 @@ readonly guide = ['ILLUSTRATIONS', 'PAINTING', 'SILHOUETTES'];
 
 
 ngOnInit(): void {
+  this.seo.watch({
+  key: 'PAGES.LIVE-ART.META',
+  path: '/live-art',
+  schema: { '@type': 'CollectionPage' }
+});
     
       this.defineCards();
       this.lenguageCards();
   }
 
   ngOnDestroy(): void {
+    this.seo.clear();
     if (this.langChangeSub) {
       this.langChangeSub.unsubscribe();
     }

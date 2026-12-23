@@ -4,6 +4,7 @@ import { TranslateModule } from '@ngx-translate/core';
 import { FormPresupuesto } from '../../../shared/components/form-presupuesto/form-presupuesto';
 import { Breadcrumb } from '../../../shared/components/breadcrumb/breadcrumb';
 import { CardBudget } from '../../../shared/components/card-budget/card-budget';
+import { SeoService } from '../../../shared/services/seoService/seo-service';
 
 @Component({
   selector: 'app-silhouettes',
@@ -20,8 +21,21 @@ export class Silhouettes implements AfterViewInit, OnDestroy {
 
   constructor(
     private elementRef: ElementRef,
-    @Inject(PLATFORM_ID) private platformId: Object
+    @Inject(PLATFORM_ID) private platformId: Object,
+    private seo: SeoService
   ) {}
+
+  ngOnInit(): void {
+  this.seo.watch({
+    key: 'PAGES.LIVE-ART.SILHOUETTES.META',
+    path: '/live-art/silhouettes',
+    schema: {
+      '@type': 'Service',
+      serviceType: 'Siluetas victorianas en vivo para bodas y eventos',
+      areaServed: { '@type': 'Country', name: 'España' }
+    }
+  });
+}
 
   ngAfterViewInit(): void {
     if (!isPlatformBrowser(this.platformId)) return;
@@ -44,6 +58,7 @@ export class Silhouettes implements AfterViewInit, OnDestroy {
   }
 
   ngOnDestroy(): void {
+    this.seo.clear();
     this.observer?.disconnect();
   }
 }

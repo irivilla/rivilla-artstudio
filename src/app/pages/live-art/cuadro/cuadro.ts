@@ -5,6 +5,7 @@ import { Breadcrumb } from '../../../shared/components/breadcrumb/breadcrumb';
 import { CardBudget } from '../../../shared/components/card-budget/card-budget';
 import { Reviews } from '../../../shared/components/reviews/reviews';
 import { SERVICIO_ID } from '../../../shared/data/servicios.data';
+import { SeoService } from '../../../shared/services/seoService/seo-service';
 
 @Component({
   selector: 'app-cuadro',
@@ -50,8 +51,21 @@ readonly servicioId = SERVICIO_ID.PAINTING;
 
   constructor(
     private elementRef: ElementRef,
-    @Inject(PLATFORM_ID) private platformId: Object
+    @Inject(PLATFORM_ID) private platformId: Object,
+    private seo: SeoService
   ) {}
+
+  ngOnInit(): void {
+  this.seo.watch({
+    key: 'PAGES.LIVE-ART.PAINTING.META',
+    path: '/live-art/cuadro',
+    schema: {
+      '@type': 'Service',
+      serviceType: 'Lienzo, pintura, cuadro en directo para bodas y eventos',
+      areaServed: { '@type': 'Country', name: 'España' }
+    }
+  });
+}
 
   ngAfterViewInit(): void {
     if (!isPlatformBrowser(this.platformId)) return;
@@ -74,6 +88,7 @@ readonly servicioId = SERVICIO_ID.PAINTING;
   }
 
   ngOnDestroy(): void {
+    this.seo.clear();
     this.observer?.disconnect();
   }
 }

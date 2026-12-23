@@ -1,12 +1,20 @@
 import { Inject, Injectable } from '@angular/core';
 import { DOCUMENT } from '@angular/common';
 import { Meta, Title } from '@angular/platform-browser';
+import { TranslateService } from '@ngx-translate/core';
+import { Subscription } from 'rxjs';
 
 interface SeoConfig {
   title: string;
   description: string;
-  path: string;                    // ej. '/invitaciones/papel'
+  path: string;                     // ej. '/invitaciones/papel' ('' para la home)
   schema?: Record<string, unknown>; // datos estructurados de la página
+}
+
+interface SeoWatchConfig {
+  key: string;                      // ej. 'PAGES.LIVE-ART.META' (con TITLE y DESCRIPTION dentro)
+  path: string;
+  schema?: Record<string, unknown>; // el título y la descripción se añaden solos
 }
 
 @Injectable({ providedIn: 'root' })
@@ -17,12 +25,34 @@ export class SeoService {
 
   private canonicalLink?: HTMLLinkElement;
   private structuredData?: HTMLScriptElement;
+  private watchSub?: Subscription;
 
   constructor(
     private title: Title,
     private meta: Meta,
+    private translate: TranslateService,
     @Inject(DOCUMENT) private document: Document
   ) {}
+
+  // Lee título y descripción del JSON y se actualiza al cambiar de idioma
+  watch(config: SeoWatchConfig): void {
+    this.watchSub?.unsubscribe();
+
+    const titleKey = `${config.key}.TITLE`;
+    const descriptionKey = `${config.key}.DESCRIPTION`;
+
+    this.watchSub = this.translate.stream([titleKey, descriptionKey]).subscribe(t => {
+      const title = t[titleKey];
+      const description = t[descriptionKey];
+
+      this.update({
+        title,
+        description,
+        path: config.path,
+        schema: config.schema ? { ...config.schema, name: title, description } : undefined
+      });
+    });
+  }
 
   update(config: SeoConfig): void {
     const url = `${this.siteUrl}${config.path}`;
@@ -39,6 +69,8 @@ export class SeoService {
   }
 
   clear(): void {
+    this.watchSub?.unsubscribe();
+    this.watchSub = undefined;
     this.canonicalLink?.remove();
     this.canonicalLink = undefined;
     this.structuredData?.remove();

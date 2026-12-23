@@ -15,6 +15,7 @@ import { Breadcrumb } from '../../../shared/components/breadcrumb/breadcrumb';
 import { CardBudget } from '../../../shared/components/card-budget/card-budget';
 import { Reviews } from '../../../shared/components/reviews/reviews';
 import { SERVICIO_ID } from '../../../shared/data/servicios.data';
+import { SeoService } from '../../../shared/services/seoService/seo-service';
 
 @Component({
   selector: 'app-ilustracion',
@@ -40,12 +41,25 @@ readonly servicioId = SERVICIO_ID.ILLUSTRATIONS;
   constructor(
     private languageService: LanguageService,
     private elementRef: ElementRef,
+    private seo: SeoService,
     @Inject(PLATFORM_ID) private platformId: Object
   ) {}
 
   get selectedLang(): string {
     return this.languageService.getCurrentLanguage();
   }
+
+  ngOnInit(): void {
+  this.seo.watch({
+    key: 'PAGES.LIVE-ART.ILLUSTRATIONS.META',
+    path: '/live-art/ilustracion',
+    schema: {
+      '@type': 'Service',
+      serviceType: 'Ilustración invitados en vivo para bodas y eventos',
+      areaServed: { '@type': 'Country', name: 'España' }
+    }
+  });
+}
 
   ngAfterViewInit(): void {
   if (!isPlatformBrowser(this.platformId)) return;
@@ -68,6 +82,7 @@ readonly servicioId = SERVICIO_ID.ILLUSTRATIONS;
 }
 
   ngOnDestroy(): void {
+    this.seo.clear();
     this.observer?.disconnect();
   }
 }
