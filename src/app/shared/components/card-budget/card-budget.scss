@@ -2,23 +2,91 @@
 @import '../../../../styles/fonts.scss';
 @import '../../../../styles/base/typography.scss';
 
-.card-contact{
-    margin-top: 3rem;
-    border: 0.1rem solid $primary-light;
-    width: 50%;
-    max-width: 700px;
+:host {
+    display: block;
+    width: 100%;
 }
 
-// Tablet
-@media (max-width: 991.98px) {
-    .card-contact {
-        width: 75%;
+// SECCIÓN DE PRESUPUESTO
+.budget-cta {
+    width: 100%;
+    max-width: 1040px;
+    margin: clamp(2rem, 5vw, 3.5rem) auto;
+    padding: 0 clamp(1rem, 2.5vw, 1.5rem);
+    box-sizing: border-box;
+}
+
+// FONDO ROSA
+.budget-cta__panel {
+    padding: clamp(2rem, 6vw, 4rem) clamp(1rem, 4vw, 3rem);
+    background-color: $primary-light;
+}
+
+// TARJETA DE PAPEL (doble marco, como las tablas de precios)
+.budget-cta__frame {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: clamp(2.5rem, 5vw, 4rem) clamp(1.5rem, 5vw, 4rem);
+    border: 1px solid rgba($secondary-dark, 0.45);
+    outline: 1px solid $primary-light;
+    outline-offset: -0.5rem;
+    background-color: $white;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+// TÍTULO
+.budget-cta__frame h2 {
+    max-width: 520px;
+    margin: 0 auto;
+    color: $primary-dark;
+    font-family: $title-font-family;
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    font-weight: normal;
+    line-height: 1.2;
+    text-wrap: balance;
+
+    &::after {
+        content: '';
+        display: block;
+        width: 38px;
+        height: 1px;
+        margin: 1.2rem auto 1rem;
+        background-color: $primary;
     }
 }
 
-// Móvil
+// DESCRIPCIÓN
+.budget-cta__description {
+    max-width: 480px;
+    margin: 0 auto;
+    color: $gray-dark;
+    font-family: $base-font-family;
+    font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+    line-height: 1.8;
+    text-wrap: balance;
+}
+
+// BOTÓN
+.budget-cta__button {
+    display: inline-block;
+    margin-top: 2rem;
+}
+
+// MÓVIL
 @media (max-width: 575.98px) {
-    .card-contact {
-        width: 90%;
+    .budget-cta {
+        padding: 0 0.75rem;
+    }
+
+    .budget-cta__frame {
+        outline-offset: -0.35rem;
+    }
+
+    .budget-cta__button {
+        margin-top: 1.5rem;
     }
 }

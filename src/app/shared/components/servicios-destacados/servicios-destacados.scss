@@ -1,0 +1,161 @@
+@import '../../../../styles/colors.scss';
+@import '../../../../styles/fonts.scss';
+@import '../../../../styles/base/frame.scss';
+
+:host {
+    display: block;
+    width: 100%;
+}
+
+// CABECERA
+.services-showcase__header {
+    max-width: 640px;
+    margin: 0 auto 2.5rem;
+    padding: 0 1.25rem;
+    text-align: center;
+
+    h2 {
+        margin-bottom: 1rem;
+        color: $primary-dark;
+    }
+
+    p {
+        margin: 0;
+        color: $gray-dark;
+        line-height: 1.8;
+    }
+}
+
+// LISTA (escritorio: tarjetas centradas, hasta 3 por fila)
+.services-showcase__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3rem 2rem;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    list-style: none;
+}
+
+.service-card {
+    display: flex;
+    flex: 0 0 calc((100% - 4rem) / 3);
+    min-width: 0;
+}
+
+.service-card__link {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    color: inherit;
+    text-align: center;
+    text-decoration: none;
+
+    &:focus-visible {
+        outline: 2px solid $primary-dark;
+        outline-offset: 6px;
+    }
+}
+
+// FOTOGRAFÍA
+.service-card__frame {
+    @include image-frame;
+}
+
+.service-card__image {
+    overflow: hidden;
+
+    img {
+        transition: transform 0.8s ease;
+    }
+}
+
+// CONTENIDO
+.service-card__content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 1.25rem;
+
+    h3 {
+        margin: 0 0 0.5rem;
+        color: $primary-dark;
+        text-wrap: balance;
+    }
+
+    p {
+        max-width: 300px;
+        margin: 0 0 1rem;
+        color: $gray-dark;
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+}
+
+.service-card__cta {
+    margin-top: auto; // alinea todos los "Descubrir" abajo
+    padding-bottom: 0.2rem;
+    border-bottom: 1px solid rgba($secondary-dark, 0.6);
+    color: $primary-dark;
+    font-size: 0.8rem;
+    letter-spacing: 0.15rem;
+    transition: border-color 0.3s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .service-card__link:hover {
+        .service-card__image img {
+            transform: scale(1.05);
+        }
+
+        .service-card__cta {
+            border-bottom-color: $primary-dark;
+        }
+    }
+}
+
+// TABLET Y MÓVIL: carrusel que se arrastra
+@media (max-width: 991.98px) {
+    .services-showcase__list {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 1.25rem;
+        max-width: none;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-padding-inline: 1.5rem;
+        scrollbar-width: none;
+        padding: 0.5rem 1.5rem 1.5rem; // aire para que no se corten las sombras
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    .service-card {
+        flex: 0 0 min(42%, 320px);
+        scroll-snap-align: start;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .services-showcase__header {
+        margin-bottom: 1.5rem;
+    }
+
+    .service-card {
+        flex-basis: 76%;
+    }
+
+    // la siguiente tarjeta asoma por el lado
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .service-card__image img,
+    .service-card__cta {
+        transition: none;
+    }
+}

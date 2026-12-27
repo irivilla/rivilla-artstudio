@@ -1,0 +1,30 @@
+<section class="services-showcase" aria-labelledby="servicios-destacados-title">
+
+    <header class="services-showcase__header">
+        <h2 id="servicios-destacados-title">{{ 'SERVICIOS-DESTACADOS.TITLE' | translate }}</h2>
+        <p>{{ 'SERVICIOS-DESTACADOS.DESCRIPTION' | translate }}</p>
+    </header>
+
+    <ul class="services-showcase__list">
+        @for (card of cards; track card.id) {
+        <li class="service-card">
+            <a class="service-card__link" [routerLink]="card.route">
+
+                <div class="service-card__frame">
+                    <div class="service-card__image">
+                        <img [src]="card.imageSrc" alt="" width="600" height="800" loading="lazy" decoding="async">
+                    </div>
+                </div>
+
+                <div class="service-card__content">
+                    <h4>{{ card.titleKey | translate }}</h4>
+                    <p>{{ card.descriptionKey | translate }}</p>
+                    <span class="service-card__cta">{{ 'BUTTON.DISCOVER' | translate }}</span>
+                </div>
+
+            </a>
+        </li>
+        }
+    </ul>
+
+</section>

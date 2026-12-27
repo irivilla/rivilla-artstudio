@@ -1,22 +1,21 @@
 import { Component } from '@angular/core';
-import {CommonModule} from '@angular/common';
-import {TranslateModule} from '@ngx-translate/core';
-import {Button} from '../button/button';
-import {Router} from '@angular/router';
-import {LanguageService} from '../../services/languageService/language-service';
+import { TranslateModule } from '@ngx-translate/core';
+import { Router } from '@angular/router';
+
+import { Button } from '../button/button';
 
 @Component({
-  selector: 'app-card-budget',
-  imports: [CommonModule, TranslateModule, Button],
-  templateUrl: './card-budget.html',
-  styleUrl: './card-budget.scss'
+    selector: 'app-card-budget',
+    imports: [TranslateModule, Button],
+    templateUrl: './card-budget.html',
+    styleUrl: './card-budget.scss'
 })
 export class CardBudget {
 
-  constructor(private router: Router) {}
+    constructor(private router: Router) {}
 
-     navigateToContact(): void {
-    this.router.navigate(['/contact']);
-  }
+    navigateToContact(): void {
+        this.router.navigate(['/contact']);
+    }
 
 }

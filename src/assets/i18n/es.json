@@ -46,7 +46,6 @@
       "SLOGAN1": "Dos años creando recuerdos inolvidables con más de 40 bodas y eventos acompañados de mucho arte en vivo",
       "SLOGAN2": "Deja que el arte en vivo eleve tus celebraciones",
 
-      "SERVICES-TITLE": "SERVICIOS DESTACADOS",
       "QUESTIONS": "PREGUNTAS FRECUENTES",
       "REVIEWS": "RESEÑAS",
       "HERO": {
@@ -472,8 +471,12 @@
     }
   },
   "CARD-BUDGET": {
-    "TITLE": "SOLICITA TU PRESUPUESTO",
-    "SUBTITLE": "Rellena el formulario y nos pondremos en contacto contigo lo antes posible"
+    "TITLE": "Pedid vuestro presupuesto",
+    "SUBTITLE": "Contadnos vuestra idea y os responderemos lo antes posible."
+  },
+  "SERVICIOS-DESTACADOS": {
+    "TITLE": "SERVICIOS DESTACADOS",
+    "DESCRIPTION": "Descubre nuestros servicios más populares y solicita información para tu evento"
   },
   "FORM-PRESUPUESTO": {
     "TITLE": "Formulario de presupuesto",
@@ -510,6 +513,8 @@
     "SUBMIT": "ENVIAR",
     "CLEAR": "LIMPIAR",
     "CONTACT": "CONTACTO",
-    "REQUEST-INFO": "SOLICITA INFORMACIÓN"
+    "REQUEST-INFO": "SOLICITA INFORMACIÓN",
+    "REQUEST-BUDGET": "Solicita presupuesto",
+    "DISCOVER": "DESCUBRIR"
   }
 }

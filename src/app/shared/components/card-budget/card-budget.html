@@ -1,13 +1,23 @@
-<div class="row g-0">
-    <div class="col-12 d-flex justify-content-center align-content-center mb-5">
-        <div class="card card-contact">
-            <div class="card-body">
-                <h3 class="card-title">{{ 'CARD-BUDGET.TITLE' | translate }}</h3>
-                <p class="card-text">{{ 'CARD-BUDGET.SUBTITLE' | translate }}</p>
-                <app-button class="m-2" type="primary" [text]="'BUTTON.CONTACT' | translate"
-                    (click)="navigateToContact()"></app-button>
-            </div>
+<section class="budget-cta" aria-labelledby="budget-cta-title">
+
+    <div class="budget-cta__panel">
+
+        <div class="budget-cta__frame">
+
+            <h2 id="budget-cta-title">
+                {{ 'CARD-BUDGET.TITLE' | translate }}
+            </h2>
+
+            <p class="budget-cta__description">
+                {{ 'CARD-BUDGET.SUBTITLE' | translate }}
+            </p>
+
+            <app-button class="budget-cta__button" type="primary" [text]="'BUTTON.REQUEST-BUDGET' | translate"
+                (click)="navigateToContact()">
+            </app-button>
+
         </div>
 
     </div>
-</div>
+
+</section>

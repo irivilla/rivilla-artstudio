@@ -12,33 +12,19 @@
         </section>
 
         <app-deco-divider flower="double" />
-        <!-- SERVICIOS -->
-        <section class="home-section" aria-labelledby="home-services-title">
-            <h2 id="home-services-title" class="section-title">
-                {{ 'PAGES.HOME.SERVICES-TITLE' | translate }}
-            </h2>
 
-            <div class="row justify-content-center g-4">
-                @for (card of cards; track card.route; let i = $index) {
-                <div class="col-12 col-md-6 col-lg-4 card-photo-home">
-                    <app-card-photo [title]="card.title" [imageSrc]="card.image" [route]="card.route"
-                        [animationIndex]="i"></app-card-photo>
-                </div>
-                }
-            </div>
+        <!-- SERVICIOS DESTACADOS-->
+        <section class="home-section" aria-labelledby="home-services-title">
+            <app-servicios-destacados></app-servicios-destacados>
         </section>
+
+        <!-- PRESUPUESTO -->
+
+        <app-card-budget></app-card-budget>
 
         <!-- RESEÑAS -->
         <section class="home-section" aria-labelledby="home-reviews-title">
-            <h2 id="home-reviews-title" class="section-title">
-                {{ 'PAGES.HOME.REVIEWS' | translate }}
-            </h2>
-
-            <div class="row d-flex justify-content-center g-0">
-                <div class="col-xl-10 col-lg-8 col-md-10 col-sm-12">
-                    <app-reviews></app-reviews>
-                </div>
-            </div>
+            <app-reviews></app-reviews>
         </section>
 
         <app-deco-divider flower="single" />
@@ -63,13 +49,6 @@
 
         <app-deco-divider flower="double" />
 
-        <!-- PRESUPUESTO -->
-        <section class="home-section row g-0"
-            aria-label="Información y presupuesto para arte en vivo en bodas y eventos">
-            <div class="col-12">
-                <app-card-budget></app-card-budget>
-            </div>
-        </section>
 
     </main>
 </div>
