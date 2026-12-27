@@ -1,0 +1,46 @@
+@import '../../../../styles/colors.scss';
+
+:host {
+    display: block;
+    margin: 3rem 0;
+}
+
+.deco-divider {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+
+    &::before,
+    &::after {
+        content: '';
+        flex: 1;
+        height: 1px;
+    }
+
+    &::before {
+        background: linear-gradient(to right, transparent, rgba($secondary-dark, 0.5));
+    }
+
+    &::after {
+        background: linear-gradient(to left, transparent, rgba($secondary-dark, 0.5));
+    }
+
+        img {
+            flex: 0 0 auto;
+            width: auto;
+            height: clamp(3.5rem, 15vw, 7rem);
+        }
+}
+
+@media (max-width: 575.98px) {
+    :host {
+        margin: 2rem 0;
+    }
+
+    .deco-divider {
+        gap: 1rem;
+    }
+}

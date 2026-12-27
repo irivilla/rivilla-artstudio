@@ -6,13 +6,14 @@ import { Subscription } from 'rxjs';
 import { CardService } from '../../shared/components/card-service/card-service';
 import { Breadcrumb } from '../../shared/components/breadcrumb/breadcrumb';
 import { LanguageService } from '../../shared/services/languageService/language-service';
+import { DecoDivider } from '../../shared/components/deco-divider/deco-divider';
 
 // TODO: sustituir por el dominio real (idealmente en environment.ts)
 const SITE_URL = 'https://TU-DOMINIO.com';
 
 @Component({
   selector: 'app-invitaciones',
-  imports: [TranslateModule, CardService, Breadcrumb],
+  imports: [TranslateModule, CardService, Breadcrumb, DecoDivider],
   templateUrl: './invitaciones.html',
   styleUrl: './invitaciones.scss'
 })

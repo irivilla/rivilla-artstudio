@@ -1,101 +1,74 @@
 <div class="container-fluid container-home">
     <app-home-hero></app-home-hero>
-    <!--  <app-carrousel></app-carrousel> -->
 
     <main class="container-fluid container-home__content">
 
-        <div class="row g-0">
-            <div class="col-12 logo-header img-fluid">
-                <img src="../../../assets/img/logo/logo1.webp"
-                    alt="RIVILLA art studio, ilustración artística y arte en vivo para bodas y eventos"
-                    fetchpriority="high">
-            </div>
-        </div>
-
-        <div class="row g-0">
-            <div class="col-12 slogan-header">
-                <h6>
-                    {{ 'PAGES.HOME.SLOGAN1' | translate }}
-                </h6>
-
-                <p>
-                    "{{ 'PAGES.HOME.SLOGAN2' | translate }}"
-                </p>
-            </div>
-        </div>
-
-        <div class="row g-0">
-            <div class="col-12">
-                <img src="../../../assets/img/deco/flor1_doble.webp" alt="flor decorativa"
-                    class="img-fluid img-deco-home" fetchpriority="high">
-            </div>
-        </div>
-
-        <section class="row g-0" aria-label="Información y presupuesto para arte en vivo en bodas y eventos">
-            <div class="col-12">
-                <app-card-budget></app-card-budget>
-            </div>
+        <!-- PRESENTACIÓN -->
+        <section class="home-intro">
+            <img class="home-intro__logo" src="../../../assets/img/logo/logo1.webp" loading="lazy"
+                alt="RIVILLA art studio, ilustración artística y arte en vivo para bodas y eventos">
+            <p class="home-intro__quote">«{{ 'PAGES.HOME.SLOGAN2' | translate }}»</p>
+            <p class="home-intro__proof">{{ 'PAGES.HOME.SLOGAN1' | translate }}</p>
         </section>
 
-        <section aria-labelledby="home-services-title">
-            <div class="row mt-5 g-0">
-                <div class="col-12 mb-3">
-                    <h2 id="home-services-title">
-                        {{ 'PAGES.HOME.SERVICES-TITLE' | translate }}
-                    </h2>
-                </div>
-            </div>
+        <app-deco-divider flower="double" />
+        <!-- SERVICIOS -->
+        <section class="home-section" aria-labelledby="home-services-title">
+            <h2 id="home-services-title" class="section-title">
+                {{ 'PAGES.HOME.SERVICES-TITLE' | translate }}
+            </h2>
 
             <div class="row justify-content-center g-4">
-                <div class="col-12 col-md-6 col-lg-4 card-photo-home" *ngFor="let card of cards; let i = index">
+                @for (card of cards; track card.route; let i = $index) {
+                <div class="col-12 col-md-6 col-lg-4 card-photo-home">
                     <app-card-photo [title]="card.title" [imageSrc]="card.image" [route]="card.route"
                         [animationIndex]="i"></app-card-photo>
                 </div>
+                }
             </div>
         </section>
 
-        <div class="row g-0 ">
-            <div class="col-12 ">
-                <img src="../../../assets/img/deco/flor2.webp" alt="flor decorativa" class="img-fluid img-deco-home"
-                    fetchpriority="high">
-            </div>
-        </div>
+        <!-- RESEÑAS -->
+        <section class="home-section" aria-labelledby="home-reviews-title">
+            <h2 id="home-reviews-title" class="section-title">
+                {{ 'PAGES.HOME.REVIEWS' | translate }}
+            </h2>
 
-        <section aria-labelledby="home-questions-title">
-            <div class="row mt-5">
-                <div class="col-12 mb-3">
-                    <h2 id="home-questions-title">
-                        {{ 'PAGES.HOME.QUESTIONS' | translate }}
-                    </h2>
-                </div>
-            </div>
-
-            <div class="row d-flex justify-content-center">
-                <div class="col-10 col-lg-8">
-                    <app-accordion></app-accordion>
-                </div>
-            </div>
-        </section>
-
-        <section aria-labelledby="home-reviews-title">
-
-
-            <div class="row d-flex justify-content-center mb-3">
+            <div class="row d-flex justify-content-center g-0">
                 <div class="col-xl-10 col-lg-8 col-md-10 col-sm-12">
                     <app-reviews></app-reviews>
                 </div>
             </div>
         </section>
 
-        <div class="row g-0">
-            <div class="col-12">
-                <img src="../../../assets/img/deco/flor1_doble.webp" alt="flor decorativa"
-                    class="img-fluid img-deco-home" fetchpriority="high">
-            </div>
-        </div>
+        <app-deco-divider flower="single" />
 
-        <section aria-labelledby="conoce a nuestro equipo">
+        <!-- EQUIPO -->
+        <section class="home-section">
             <app-conocenos></app-conocenos>
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <section class="home-section" aria-labelledby="home-questions-title">
+            <h2 id="home-questions-title" class="section-title">
+                {{ 'PAGES.HOME.QUESTIONS' | translate }}
+            </h2>
+
+            <div class="row d-flex justify-content-center g-0">
+                <div class="col-10 col-lg-8">
+                    <app-accordion></app-accordion>
+                </div>
+            </div>
+        </section>
+
+        <app-deco-divider flower="double" />
+
+        <!-- PRESUPUESTO -->
+        <section class="home-section row g-0"
+            aria-label="Información y presupuesto para arte en vivo en bodas y eventos">
+            <div class="col-12">
+                <app-card-budget></app-card-budget>
+            </div>
         </section>
 
     </main>

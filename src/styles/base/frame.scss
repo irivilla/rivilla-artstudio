@@ -1,0 +1,29 @@
+@import '../colors.scss';
+
+@mixin image-frame {
+    position: relative;
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+    padding: 0.75rem;
+    border: 1px solid rgba($secondary-dark, 0.45);
+    background-color: $white;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0.35rem;
+        border: 1px solid rgba($primary-light, 0.8);
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+    }
+}

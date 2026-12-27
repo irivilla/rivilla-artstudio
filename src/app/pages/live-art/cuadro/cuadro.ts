@@ -6,10 +6,11 @@ import { CardBudget } from '../../../shared/components/card-budget/card-budget';
 import { Reviews } from '../../../shared/components/reviews/reviews';
 import { SERVICIO_ID } from '../../../shared/data/servicios.data';
 import { SeoService } from '../../../shared/services/seoService/seo-service';
+import { DecoDivider } from '../../../shared/components/deco-divider/deco-divider';
 
 @Component({
   selector: 'app-cuadro',
-  imports: [CardBudget, Breadcrumb, TranslateModule, Reviews],
+  imports: [CardBudget, Breadcrumb, TranslateModule, Reviews, DecoDivider],
   templateUrl: './cuadro.html',
   styleUrl: './cuadro.scss'
 })

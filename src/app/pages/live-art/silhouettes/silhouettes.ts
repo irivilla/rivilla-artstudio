@@ -5,10 +5,11 @@ import { FormPresupuesto } from '../../../shared/components/form-presupuesto/for
 import { Breadcrumb } from '../../../shared/components/breadcrumb/breadcrumb';
 import { CardBudget } from '../../../shared/components/card-budget/card-budget';
 import { SeoService } from '../../../shared/services/seoService/seo-service';
+import { DecoDivider } from '../../../shared/components/deco-divider/deco-divider';
 
 @Component({
   selector: 'app-silhouettes',
-  imports: [FormPresupuesto, Breadcrumb, CardBudget, TranslateModule],
+  imports: [FormPresupuesto, Breadcrumb, CardBudget, TranslateModule, DecoDivider],
   templateUrl: './silhouettes.html',
   styleUrl: './silhouettes.scss'
 })

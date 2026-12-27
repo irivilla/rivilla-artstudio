@@ -1,6 +1,5 @@
-<!-- card foto completa y texto superpuesto -->
-<div class="card card-photo" (click)="navigate()">
-    <img [src]="imageSrc" class="card-img" alt="servicios boda " />
+<a class="card card-photo" [routerLink]="route">
+    <img [src]="imageSrc" class="card-img" alt="" loading="lazy" />
     <div class="hover-control">
         <div class="cuadrado-title">
             <div class="cuadrado-border">
@@ -8,4 +7,4 @@
             </div>
         </div>
     </div>
-</div>
+</a>

@@ -1,7 +1,6 @@
 import { CommonModule } from '@angular/common';
 import {Component,  OnInit} from '@angular/core';
 import {TranslateModule} from '@ngx-translate/core';
-import { Carrousel } from "../../shared/components/carrousel/carrousel";
 import { CardPhoto } from "../../shared/components/card-photo/card-photo";
 import { Subscription } from 'rxjs';
 import { Reviews } from "../../shared/components/reviews/reviews";
@@ -10,11 +9,12 @@ import {LanguageService} from '../../shared/services/languageService/language-se
 import { CardBudget } from '../../shared/components/card-budget/card-budget';
 import { Conocenos } from '../comun/conocenos/conocenos';
 import { HomeHero } from '../../shared/components/home-hero/home-hero';
+import { DecoDivider } from '../../shared/components/deco-divider/deco-divider';
 
 
 @Component({
   selector: 'app-home',
-  imports: [CommonModule, TranslateModule, Carrousel, CardPhoto, Reviews, Accordion, CardBudget, Conocenos, HomeHero],
+  imports: [CommonModule, TranslateModule, CardPhoto, Reviews, Accordion, CardBudget, Conocenos, HomeHero,DecoDivider],
   templateUrl: './home.html',
   styleUrl: './home.scss'
 })
@@ -62,8 +62,8 @@ get selectedLang(): string {
       'PAGES.CRAFT.MENU.TITLE'
     ]).subscribe(translations => {
       this.cards = [
-        { title: translations['PAGES.LIVE-ART.ILLUSTRATIONS.TITLE'], image: '../../../assets/img/card/card-ilustracion.webp', route: 'live-art/ilustracion' },
-        { title: translations['PAGES.LIVE-ART.PAINTING.TITLE'], image: '../../../assets/img/card/card-cuadro.webp',route: 'live-art/cuadro'  },
+        { title: translations['PAGES.LIVE-ART.ILLUSTRATIONS.TITLE'], image: '../../../assets/img/card/card-ilustracion.webp',route: '/live-art/ilustracion'},
+        { title: translations['PAGES.LIVE-ART.PAINTING.TITLE'], image: '../../../assets/img/card/card-cuadro.webp',route: '/live-art/cuadro'  },
         { title: translations['PAGES.INVITATIONS.TITLE'], image: '../../../assets/img/card/card-invitacion.webp', route: '/invitaciones/papel' },
        /*  { title: translations['PAGES.CRAFT.SEATING-PLAN.TITLE'], image: '../../../assets/img/card/card-relleno.webp', route: 'papeleria/seating-plan' },
         { title: translations['PAGES.COMMISSIONS.TITLE'], image: '../../../assets/img/card/card-encargo.webp', route: '/encargos'  },

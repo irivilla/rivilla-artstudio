@@ -6,10 +6,11 @@ import { CardService } from "../../shared/components/card-service/card-service";
 import {LanguageService} from '../../shared/services/languageService/language-service';
 import { Breadcrumb } from '../../shared/components/breadcrumb/breadcrumb';
 import { SeoService } from '../../shared/services/seoService/seo-service';
+import { DecoDivider } from '../../shared/components/deco-divider/deco-divider';
 
 @Component({
   selector: 'app-live-art',
-  imports: [CommonModule, TranslateModule, CardService, Breadcrumb],
+  imports: [CommonModule, TranslateModule, CardService, Breadcrumb, DecoDivider],
   templateUrl: './live-art.html',
   styleUrl: './live-art.scss'
 })

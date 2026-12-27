@@ -1,4 +1,5 @@
 @import '../../../styles/colors.scss';
+@import '../../../styles/fonts.scss';
 
 .row {
     display: flex;
@@ -6,80 +7,84 @@
     margin-right: -15px;
     margin-left: 0px;
 }
-.container-home{
 
+.container-home {
     text-align: center;
     padding: 0;
-    margin: 0 ;
-    
-       
-       
+    margin: 0;
 }
 
 .container-home__content {
-
     width: 100%;
     max-width: 1320px; // Bootstrap XXL
     margin: 0 auto;
-
     padding: 0;
-  
-
 }
 
-.logo-header{
-   
-    padding: 2rem 0;
-    display: flex;
-        justify-content: center;
-        align-content: center;
-    
-    //para que no se corte la imagnen y aparezca completa
-    img {
+// PRESENTACIÓN
+.home-intro {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 0;
+
+    &__logo {
+        display: block;
         width: 100%;
-            min-width: 7%;
-            max-width: 9rem;
-            height: auto;
-        
-    }
-    
-    
-}
-
-.img-deco-home{
-  
-    padding: 0;
-    margin: 2rem 0 0 0 ;
-    height: auto;
-    max-height: 60%;
-    min-height: 30%;
-  
-}
-
-
-.slogan-header{
-    margin-top: 1rem;
-    p{color: $primary-dark;
-
-    }
-    
-
-}
-
-
- /* más pequeño que LG */
- @media (max-width: 991.98px) {
-.logo-header {
-    img{    
-        width: 20%;
+        max-width: clamp(6rem, 20vw, 9rem);
         height: auto;
+        margin: 0 auto 2rem;
     }
-       
+
+    &__quote {
+        margin-bottom: 1.5rem;
+        color: $primary-dark;
+        font-family: $subtitle-font-family;
+        font-size: clamp(1.4rem, 4vw, 2rem);
+        font-style: italic;
+        line-height: 1.4;
     }
-        .row-cards {
-            margin: 1rem 8rem 3rem 8rem;
-        }
+
+    &__proof {
+        margin: 0;
+        color: $gray-dark;
+        line-height: 1.8;
+    }
+}
 
 
 
- }
+// SECCIONES
+.home-section {
+    margin-top: 3rem;
+}
+
+.section-title {
+    margin-bottom: 2rem;
+    color: $primary-dark;
+}
+
+// MÓVIL Y TABLET
+@media (max-width: 991.98px) {
+    .container-home {
+        overflow-x: clip;
+    }
+
+    .row-cards {
+        margin: 1rem 8rem 3rem 8rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .home-intro {
+        padding-top: 2rem;
+    }
+
+    .deco-divider {
+        gap: 1rem;
+        margin: 2rem auto;
+    }
+
+    .home-section {
+        margin-top: 2rem;
+    }
+}

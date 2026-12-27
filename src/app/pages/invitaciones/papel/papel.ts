@@ -7,13 +7,14 @@ import { Breadcrumb } from '../../../shared/components/breadcrumb/breadcrumb';
 import { CardBudget } from '../../../shared/components/card-budget/card-budget';
 import { LanguageService } from '../../../shared/services/languageService/language-service';
 import { SeoService } from '../../../shared/services/seoService/seo-service';
+import { DecoDivider } from '../../../shared/components/deco-divider/deco-divider';
 // Activar con las reseñas:
 // import { Reviews } from '../../../shared/components/reviews/reviews';
 // import { SERVICIO_ID } from '../../../shared/data/servicios.data';
 
 @Component({
   selector: 'app-papel',
-  imports: [TranslateModule, RouterLink, Breadcrumb, CardBudget /*, Reviews */],
+  imports: [TranslateModule, RouterLink, Breadcrumb, CardBudget, DecoDivider /*, Reviews */],
   templateUrl: './papel.html',
   styleUrl: './papel.scss'
 })
