@@ -31,7 +31,7 @@ export class ServiciosDestacados {
             id: 'illustrations',
           titleKey: 'PAGES.LIVE-ART.ILLUSTRATIONS.TITLE',
           descriptionKey: 'PAGES.LIVE-ART.ILLUSTRATIONS.SUBTITLE',
-            imageSrc: '/assets/img/card/card-ilustracion.webp',
+            imageSrc: '../../../../assets/img/service/illustration/card_destacados.webp',
             route: '/live-art/ilustracion'
         },
 
@@ -39,7 +39,7 @@ export class ServiciosDestacados {
             id: 'painting',
             titleKey: 'PAGES.LIVE-ART.PAINTING.TITLE',
             descriptionKey: 'PAGES.LIVE-ART.PAINTING.SUBTITLE',
-            imageSrc: '/assets/img/card/card-cuadro.webp',
+            imageSrc: '../../../../assets/img/service/painting/card_destacados.webp',
             route: '/live-art/cuadro'
         },
 
@@ -47,7 +47,7 @@ export class ServiciosDestacados {
             id: 'invitations',
         titleKey: 'PAGES.INVITATIONS.PAPER.TITLE',
             descriptionKey: 'PAGES.INVITATIONS.PAPER.SUBTITLE',
-            imageSrc: '/assets/img/card/card-invitacion.webp',
+            imageSrc: '../../../../assets/img/service/invitationPaper/card_destacados.webp',
             route: '/invitaciones/papel'
         }
 
